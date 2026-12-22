@@ -1,0 +1,7295 @@
+{
+ "meta": {
+  "mod": "Create",
+  "version": "6.0.10",
+  "minecraft": "1.21.1",
+  "source_tag": "mc1.21.1-6.0.10",
+  "source_commit": "ac0c444d9828da3453ae8cc65338e8de063286fb",
+  "source_head_seen": "ac0c444d9828da3453ae8cc65338e8de063286fb",
+  "jar": "create-1.21.1-6.0.10.jar",
+  "generated_by": "tools/inventory.py"
+ },
+ "counts": {
+  "blocks": 643,
+  "items": 687,
+  "block_entities": 114,
+  "entity_types": 9,
+  "menu_types": 14,
+  "fluids": 4,
+  "display_sources": 26,
+  "display_targets": 4,
+  "recipe_types": 19
+ },
+ "areas": {
+  "Kinetics": {
+   "blocks": 42,
+   "items": 63
+  },
+  "Materials": {
+   "blocks": 0,
+   "items": 56
+  },
+  "Logistics": {
+   "blocks": 75,
+   "items": 59
+  },
+  "Fluids": {
+   "blocks": 33,
+   "items": 29
+  },
+  "Contraptions": {
+   "blocks": 72,
+   "items": 53
+  },
+  "Schematics": {
+   "blocks": 2,
+   "items": 5
+  },
+  "Curiosities": {
+   "blocks": 22,
+   "items": 30
+  },
+  "Palettes": {
+   "blocks": 397,
+   "items": 392
+  }
+ },
+ "blocks": [
+  {
+   "id": "create:acacia_window",
+   "name": "Acacia Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:acacia_window_pane",
+   "name": "Acacia Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:adjustable_chain_gearshift",
+   "name": "Adjustable Chain Gearshift",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:analog_lever",
+   "name": "Analog Lever",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_alloy_block",
+   "name": "Block of Andesite Alloy",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_bars",
+   "name": "Andesite Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_belt_funnel",
+   "name": "Andesite Belt Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_casing",
+   "name": "Andesite Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:andesite_door",
+   "name": "Andesite Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_encased_cogwheel",
+   "name": "Andesite Encased Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_encased_large_cogwheel",
+   "name": "Andesite Encased Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_encased_shaft",
+   "name": "Andesite Encased Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_funnel",
+   "name": "Andesite Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_ladder",
+   "name": "Andesite Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_pillar",
+   "name": "Andesite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_scaffolding",
+   "name": "Andesite Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_table_cloth",
+   "name": "Andesite Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_tunnel",
+   "name": "Andesite Tunnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:asurine",
+   "name": "Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:asurine_pillar",
+   "name": "Asurine Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:bamboo_window",
+   "name": "Bamboo Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:bamboo_window_pane",
+   "name": "Bamboo Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:basin",
+   "name": "Basin",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:belt",
+   "name": "Belt",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:birch_window",
+   "name": "Birch Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:birch_window_pane",
+   "name": "Birch Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:black_nixie_tube",
+   "name": "Black Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:black_postbox",
+   "name": "Black Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:black_sail",
+   "name": "Black Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:black_seat",
+   "name": "Black Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:black_table_cloth",
+   "name": "Black Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:black_toolbox",
+   "name": "Black Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:black_valve_handle",
+   "name": "Black Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:blaze_burner",
+   "name": "Blaze Burner",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:blue_nixie_tube",
+   "name": "Blue Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:blue_postbox",
+   "name": "Blue Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:blue_sail",
+   "name": "Blue Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:blue_seat",
+   "name": "Blue Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:blue_table_cloth",
+   "name": "Blue Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:blue_toolbox",
+   "name": "Blue Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:blue_valve_handle",
+   "name": "Blue Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:bound_cardboard_block",
+   "name": "Bound Block of Cardboard",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_bars",
+   "name": "Brass Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_belt_funnel",
+   "name": "Brass Belt Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brass_block",
+   "name": "Block of Brass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_casing",
+   "name": "Brass Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:brass_door",
+   "name": "Brass Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_encased_cogwheel",
+   "name": "Brass Encased Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_encased_large_cogwheel",
+   "name": "Brass Encased Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_encased_shaft",
+   "name": "Brass Encased Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_funnel",
+   "name": "Brass Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brass_ladder",
+   "name": "Brass Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_scaffolding",
+   "name": "Brass Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_table_cloth",
+   "name": "Brass Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brass_tunnel",
+   "name": "Brass Tunnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brown_nixie_tube",
+   "name": "Brown Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brown_postbox",
+   "name": "Brown Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brown_sail",
+   "name": "Brown Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:brown_seat",
+   "name": "Brown Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:brown_table_cloth",
+   "name": "Brown Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brown_toolbox",
+   "name": "Brown Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:brown_valve_handle",
+   "name": "Brown Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:calcite_pillar",
+   "name": "Calcite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cardboard_block",
+   "name": "Block of Cardboard",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cart_assembler",
+   "name": "Cart Assembler",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:chain_conveyor",
+   "name": "Chain Conveyor",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cherry_window",
+   "name": "Cherry Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cherry_window_pane",
+   "name": "Cherry Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:chocolate",
+   "name": "Chocolate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:chute",
+   "name": "Chute",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:clipboard",
+   "name": "Clipboard",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:clockwork_bearing",
+   "name": "Clockwork Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:clutch",
+   "name": "Clutch",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cogwheel",
+   "name": "Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:content_observer",
+   "name": "Smart Observer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:contraption_controls",
+   "name": "Contraption Controls",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:controller_rail",
+   "name": "Controller Rail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:controls",
+   "name": "Train Controls",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:copper_backtank",
+   "name": "Copper Backtank",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:copper_bars",
+   "name": "Copper Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_casing",
+   "name": "Copper Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:copper_door",
+   "name": "Copper Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_ladder",
+   "name": "Copper Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_scaffolding",
+   "name": "Copper Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_shingle_slab",
+   "name": "Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_shingle_stairs",
+   "name": "Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_shingles",
+   "name": "Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_table_cloth",
+   "name": "Copper Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:copper_tile_slab",
+   "name": "Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_tile_stairs",
+   "name": "Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_tiles",
+   "name": "Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_valve_handle",
+   "name": "Copper Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:copycat_bars",
+   "name": "Copycat Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copycat_base",
+   "name": "Copycat Base",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copycat_panel",
+   "name": "Copycat Panel",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copycat_step",
+   "name": "Copycat Step",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:creative_crate",
+   "name": "Creative Crate",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:creative_fluid_tank",
+   "name": "Creative Fluid Tank",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:creative_motor",
+   "name": "Creative Motor",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:crimsite",
+   "name": "Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimsite_pillar",
+   "name": "Crimsite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimson_window",
+   "name": "Crimson Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimson_window_pane",
+   "name": "Crimson Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crushing_wheel",
+   "name": "Crushing Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:crushing_wheel_controller",
+   "name": "Crushing Wheel Controller",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cuckoo_clock",
+   "name": "Cuckoo Clock",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cut_andesite",
+   "name": "Cut Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_slab",
+   "name": "Cut Andesite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_stairs",
+   "name": "Cut Andesite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_wall",
+   "name": "Cut Andesite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_bricks",
+   "name": "Cut Andesite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_slab",
+   "name": "Cut Andesite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_stairs",
+   "name": "Cut Andesite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_wall",
+   "name": "Cut Andesite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine",
+   "name": "Cut Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_slab",
+   "name": "Cut Asurine Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_stairs",
+   "name": "Cut Asurine Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_wall",
+   "name": "Cut Asurine Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_bricks",
+   "name": "Cut Asurine Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_slab",
+   "name": "Cut Asurine Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_stairs",
+   "name": "Cut Asurine Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_wall",
+   "name": "Cut Asurine Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite",
+   "name": "Cut Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_slab",
+   "name": "Cut Calcite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_stairs",
+   "name": "Cut Calcite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_wall",
+   "name": "Cut Calcite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_bricks",
+   "name": "Cut Calcite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_slab",
+   "name": "Cut Calcite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_stairs",
+   "name": "Cut Calcite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_wall",
+   "name": "Cut Calcite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite",
+   "name": "Cut Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_slab",
+   "name": "Cut Crimsite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_stairs",
+   "name": "Cut Crimsite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_wall",
+   "name": "Cut Crimsite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_bricks",
+   "name": "Cut Crimsite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_slab",
+   "name": "Cut Crimsite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_stairs",
+   "name": "Cut Crimsite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_wall",
+   "name": "Cut Crimsite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate",
+   "name": "Cut Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_slab",
+   "name": "Cut Deepslate Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_stairs",
+   "name": "Cut Deepslate Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_wall",
+   "name": "Cut Deepslate Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_bricks",
+   "name": "Cut Deepslate Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_slab",
+   "name": "Cut Deepslate Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_stairs",
+   "name": "Cut Deepslate Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_wall",
+   "name": "Cut Deepslate Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite",
+   "name": "Cut Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_slab",
+   "name": "Cut Diorite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_stairs",
+   "name": "Cut Diorite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_wall",
+   "name": "Cut Diorite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_bricks",
+   "name": "Cut Diorite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_slab",
+   "name": "Cut Diorite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_stairs",
+   "name": "Cut Diorite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_wall",
+   "name": "Cut Diorite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone",
+   "name": "Cut Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_slab",
+   "name": "Cut Dripstone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_stairs",
+   "name": "Cut Dripstone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_wall",
+   "name": "Cut Dripstone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_bricks",
+   "name": "Cut Dripstone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_slab",
+   "name": "Cut Dripstone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_stairs",
+   "name": "Cut Dripstone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_wall",
+   "name": "Cut Dripstone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite",
+   "name": "Cut Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_slab",
+   "name": "Cut Granite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_stairs",
+   "name": "Cut Granite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_wall",
+   "name": "Cut Granite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_bricks",
+   "name": "Cut Granite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_slab",
+   "name": "Cut Granite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_stairs",
+   "name": "Cut Granite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_wall",
+   "name": "Cut Granite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone",
+   "name": "Cut Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_slab",
+   "name": "Cut Limestone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_stairs",
+   "name": "Cut Limestone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_wall",
+   "name": "Cut Limestone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_bricks",
+   "name": "Cut Limestone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_slab",
+   "name": "Cut Limestone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_stairs",
+   "name": "Cut Limestone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_wall",
+   "name": "Cut Limestone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum",
+   "name": "Cut Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_slab",
+   "name": "Cut Ochrum Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_stairs",
+   "name": "Cut Ochrum Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_wall",
+   "name": "Cut Ochrum Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_bricks",
+   "name": "Cut Ochrum Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_slab",
+   "name": "Cut Ochrum Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_stairs",
+   "name": "Cut Ochrum Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_wall",
+   "name": "Cut Ochrum Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia",
+   "name": "Cut Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_slab",
+   "name": "Cut Scorchia Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_stairs",
+   "name": "Cut Scorchia Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_wall",
+   "name": "Cut Scorchia Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_bricks",
+   "name": "Cut Scorchia Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_slab",
+   "name": "Cut Scorchia Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_stairs",
+   "name": "Cut Scorchia Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_wall",
+   "name": "Cut Scorchia Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria",
+   "name": "Cut Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_slab",
+   "name": "Cut Scoria Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_stairs",
+   "name": "Cut Scoria Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_wall",
+   "name": "Cut Scoria Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_bricks",
+   "name": "Cut Scoria Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_slab",
+   "name": "Cut Scoria Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_stairs",
+   "name": "Cut Scoria Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_wall",
+   "name": "Cut Scoria Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff",
+   "name": "Cut Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_slab",
+   "name": "Cut Tuff Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_stairs",
+   "name": "Cut Tuff Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_wall",
+   "name": "Cut Tuff Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_bricks",
+   "name": "Cut Tuff Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_slab",
+   "name": "Cut Tuff Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_stairs",
+   "name": "Cut Tuff Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_wall",
+   "name": "Cut Tuff Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium",
+   "name": "Cut Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_slab",
+   "name": "Cut Veridium Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_stairs",
+   "name": "Cut Veridium Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_wall",
+   "name": "Cut Veridium Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_bricks",
+   "name": "Cut Veridium Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_slab",
+   "name": "Cut Veridium Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_stairs",
+   "name": "Cut Veridium Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_wall",
+   "name": "Cut Veridium Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cyan_nixie_tube",
+   "name": "Cyan Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:cyan_postbox",
+   "name": "Cyan Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:cyan_sail",
+   "name": "Cyan Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:cyan_seat",
+   "name": "Cyan Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:cyan_table_cloth",
+   "name": "Cyan Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cyan_toolbox",
+   "name": "Cyan Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:cyan_valve_handle",
+   "name": "Cyan Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:dark_oak_window",
+   "name": "Dark Oak Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:dark_oak_window_pane",
+   "name": "Dark Oak Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deepslate_pillar",
+   "name": "Deepslate Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deepslate_zinc_ore",
+   "name": "Deepslate Zinc Ore",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deployer",
+   "name": "Deployer",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:depot",
+   "name": "Depot",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:desk_bell",
+   "name": "Desk Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:diorite_pillar",
+   "name": "Diorite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:display_board",
+   "name": "Display Board",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:display_link",
+   "name": "Display Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:dripstone_pillar",
+   "name": "Dripstone Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:elevator_contact",
+   "name": "Elevator Contact",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:elevator_pulley",
+   "name": "Elevator Pulley",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:encased_chain_drive",
+   "name": "Encased Chain Drive",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:encased_fan",
+   "name": "Encased Fan",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:encased_fluid_pipe",
+   "name": "Encased Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:experience_block",
+   "name": "Block of Experience",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_shingle_slab",
+   "name": "Exposed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_shingle_stairs",
+   "name": "Exposed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_shingles",
+   "name": "Exposed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tile_slab",
+   "name": "Exposed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tile_stairs",
+   "name": "Exposed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tiles",
+   "name": "Exposed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:factory_gauge",
+   "name": "Factory Gauge",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:fake_track",
+   "name": "Track Marker for Maps",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:fluid_pipe",
+   "name": "Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:fluid_tank",
+   "name": "Fluid Tank",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:fluid_valve",
+   "name": "Fluid Valve",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:flywheel",
+   "name": "Flywheel",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:framed_glass",
+   "name": "Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_door",
+   "name": "Framed Glass Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_pane",
+   "name": "Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_trapdoor",
+   "name": "Framed Glass Trapdoor",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:gantry_carriage",
+   "name": "Gantry Carriage",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gantry_shaft",
+   "name": "Gantry Shaft",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gearbox",
+   "name": "Gearbox",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:gearshift",
+   "name": "Gearshift",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:glass_fluid_pipe",
+   "name": "Glass Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:granite_pillar",
+   "name": "Granite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:gray_nixie_tube",
+   "name": "Gray Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:gray_postbox",
+   "name": "Gray Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:gray_sail",
+   "name": "Gray Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gray_seat",
+   "name": "Gray Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gray_table_cloth",
+   "name": "Gray Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:gray_toolbox",
+   "name": "Gray Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:gray_valve_handle",
+   "name": "Gray Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:green_nixie_tube",
+   "name": "Green Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:green_postbox",
+   "name": "Green Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:green_sail",
+   "name": "Green Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:green_seat",
+   "name": "Green Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:green_table_cloth",
+   "name": "Green Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:green_toolbox",
+   "name": "Green Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:green_valve_handle",
+   "name": "Green Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:hand_crank",
+   "name": "Hand Crank",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:haunted_bell",
+   "name": "Haunted Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:honey",
+   "name": "Honey",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:horizontal_framed_glass",
+   "name": "Horizontal Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:horizontal_framed_glass_pane",
+   "name": "Horizontal Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:hose_pulley",
+   "name": "Hose Pulley",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:industrial_iron_block",
+   "name": "Block of Industrial Iron",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:industrial_iron_window",
+   "name": "Industrial Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:industrial_iron_window_pane",
+   "name": "Industrial Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:item_drain",
+   "name": "Item Drain",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:item_hatch",
+   "name": "Item Hatch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:item_vault",
+   "name": "Item Vault",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:jungle_window",
+   "name": "Jungle Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:jungle_window_pane",
+   "name": "Jungle Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:large_bogey",
+   "name": "Large Bogey",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:large_cogwheel",
+   "name": "Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:large_water_wheel",
+   "name": "Large Water Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:layered_andesite",
+   "name": "Layered Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_asurine",
+   "name": "Layered Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_calcite",
+   "name": "Layered Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_crimsite",
+   "name": "Layered Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_deepslate",
+   "name": "Layered Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_diorite",
+   "name": "Layered Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_dripstone",
+   "name": "Layered Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_granite",
+   "name": "Layered Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_limestone",
+   "name": "Layered Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_ochrum",
+   "name": "Layered Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_scorchia",
+   "name": "Layered Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_scoria",
+   "name": "Layered Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_tuff",
+   "name": "Layered Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_veridium",
+   "name": "Layered Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:lectern_controller",
+   "name": "Lectern Controller",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_blue_nixie_tube",
+   "name": "Light Blue Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_blue_postbox",
+   "name": "Light Blue Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_blue_sail",
+   "name": "Light Blue Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_blue_seat",
+   "name": "Light Blue Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_blue_table_cloth",
+   "name": "Light Blue Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:light_blue_toolbox",
+   "name": "Light Blue Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:light_blue_valve_handle",
+   "name": "Light Blue Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:light_gray_nixie_tube",
+   "name": "Light Gray Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_gray_postbox",
+   "name": "Light Gray Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_gray_sail",
+   "name": "Light Gray Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_gray_seat",
+   "name": "Light Gray Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_gray_table_cloth",
+   "name": "Light Gray Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:light_gray_toolbox",
+   "name": "Light Gray Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:light_gray_valve_handle",
+   "name": "Light Gray Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:lime_nixie_tube",
+   "name": "Lime Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:lime_postbox",
+   "name": "Lime Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:lime_sail",
+   "name": "Lime Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:lime_seat",
+   "name": "Lime Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:lime_table_cloth",
+   "name": "Lime Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:lime_toolbox",
+   "name": "Lime Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:lime_valve_handle",
+   "name": "Lime Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:limestone",
+   "name": "Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:limestone_pillar",
+   "name": "Limestone Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:linear_chassis",
+   "name": "Linear Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:lit_blaze_burner",
+   "name": "Lit Blaze Burner",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:magenta_nixie_tube",
+   "name": "Magenta Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:magenta_postbox",
+   "name": "Magenta Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:magenta_sail",
+   "name": "Magenta Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:magenta_seat",
+   "name": "Magenta Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:magenta_table_cloth",
+   "name": "Magenta Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:magenta_toolbox",
+   "name": "Magenta Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:magenta_valve_handle",
+   "name": "Magenta Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:mangrove_window",
+   "name": "Mangrove Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:mangrove_window_pane",
+   "name": "Mangrove Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:mechanical_arm",
+   "name": "Mechanical Arm",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:mechanical_bearing",
+   "name": "Mechanical Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_crafter",
+   "name": "Mechanical Crafter",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_drill",
+   "name": "Mechanical Drill",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_harvester",
+   "name": "Mechanical Harvester",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_mixer",
+   "name": "Mechanical Mixer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:mechanical_piston",
+   "name": "Mechanical Piston",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_piston_head",
+   "name": "Mechanical Piston Head",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_plough",
+   "name": "Mechanical Plough",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_press",
+   "name": "Mechanical Press",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:mechanical_pump",
+   "name": "Mechanical Pump",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:mechanical_roller",
+   "name": "Mechanical Roller",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_saw",
+   "name": "Mechanical Saw",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:metal_bracket",
+   "name": "Metal Bracket",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:metal_girder",
+   "name": "Metal Girder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:metal_girder_encased_shaft",
+   "name": "Metal Girder Encased Shaft",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:millstone",
+   "name": "Millstone",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:minecart_anchor",
+   "name": "Minecart Anchor",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mysterious_cuckoo_clock",
+   "name": "Cuckoo Clock",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:netherite_backtank",
+   "name": "Netherite Backtank",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:nixie_tube",
+   "name": "Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:nozzle",
+   "name": "Nozzle",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:oak_window",
+   "name": "Oak Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oak_window_pane",
+   "name": "Oak Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ochrum",
+   "name": "Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ochrum_pillar",
+   "name": "Ochrum Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:orange_postbox",
+   "name": "Orange Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:orange_sail",
+   "name": "Orange Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:orange_seat",
+   "name": "Orange Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:orange_table_cloth",
+   "name": "Orange Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:orange_toolbox",
+   "name": "Orange Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:orange_valve_handle",
+   "name": "Orange Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:ornate_iron_window",
+   "name": "Ornate Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ornate_iron_window_pane",
+   "name": "Ornate Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingle_slab",
+   "name": "Oxidized Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingle_stairs",
+   "name": "Oxidized Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingles",
+   "name": "Oxidized Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tile_slab",
+   "name": "Oxidized Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tile_stairs",
+   "name": "Oxidized Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tiles",
+   "name": "Oxidized Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:package_frogport",
+   "name": "Package Frogport",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:packager",
+   "name": "Packager",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:peculiar_bell",
+   "name": "Peculiar Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:pink_nixie_tube",
+   "name": "Pink Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pink_postbox",
+   "name": "Pink Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pink_sail",
+   "name": "Pink Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:pink_seat",
+   "name": "Pink Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:pink_table_cloth",
+   "name": "Pink Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:pink_toolbox",
+   "name": "Pink Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:pink_valve_handle",
+   "name": "Pink Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:piston_extension_pole",
+   "name": "Piston Extension Pole",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:placard",
+   "name": "Placard",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:polished_cut_andesite",
+   "name": "Polished Cut Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_slab",
+   "name": "Polished Cut Andesite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_stairs",
+   "name": "Polished Cut Andesite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_wall",
+   "name": "Polished Cut Andesite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine",
+   "name": "Polished Cut Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_slab",
+   "name": "Polished Cut Asurine Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_stairs",
+   "name": "Polished Cut Asurine Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_wall",
+   "name": "Polished Cut Asurine Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite",
+   "name": "Polished Cut Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_slab",
+   "name": "Polished Cut Calcite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_stairs",
+   "name": "Polished Cut Calcite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_wall",
+   "name": "Polished Cut Calcite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite",
+   "name": "Polished Cut Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_slab",
+   "name": "Polished Cut Crimsite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_stairs",
+   "name": "Polished Cut Crimsite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_wall",
+   "name": "Polished Cut Crimsite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate",
+   "name": "Polished Cut Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_slab",
+   "name": "Polished Cut Deepslate Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_stairs",
+   "name": "Polished Cut Deepslate Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_wall",
+   "name": "Polished Cut Deepslate Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite",
+   "name": "Polished Cut Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_slab",
+   "name": "Polished Cut Diorite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_stairs",
+   "name": "Polished Cut Diorite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_wall",
+   "name": "Polished Cut Diorite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone",
+   "name": "Polished Cut Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_slab",
+   "name": "Polished Cut Dripstone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_stairs",
+   "name": "Polished Cut Dripstone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_wall",
+   "name": "Polished Cut Dripstone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite",
+   "name": "Polished Cut Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_slab",
+   "name": "Polished Cut Granite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_stairs",
+   "name": "Polished Cut Granite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_wall",
+   "name": "Polished Cut Granite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone",
+   "name": "Polished Cut Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_slab",
+   "name": "Polished Cut Limestone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_stairs",
+   "name": "Polished Cut Limestone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_wall",
+   "name": "Polished Cut Limestone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum",
+   "name": "Polished Cut Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_slab",
+   "name": "Polished Cut Ochrum Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_stairs",
+   "name": "Polished Cut Ochrum Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_wall",
+   "name": "Polished Cut Ochrum Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia",
+   "name": "Polished Cut Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_slab",
+   "name": "Polished Cut Scorchia Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_stairs",
+   "name": "Polished Cut Scorchia Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_wall",
+   "name": "Polished Cut Scorchia Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria",
+   "name": "Polished Cut Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_slab",
+   "name": "Polished Cut Scoria Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_stairs",
+   "name": "Polished Cut Scoria Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_wall",
+   "name": "Polished Cut Scoria Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff",
+   "name": "Polished Cut Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_slab",
+   "name": "Polished Cut Tuff Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_stairs",
+   "name": "Polished Cut Tuff Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_wall",
+   "name": "Polished Cut Tuff Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium",
+   "name": "Polished Cut Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_slab",
+   "name": "Polished Cut Veridium Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_stairs",
+   "name": "Polished Cut Veridium Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_wall",
+   "name": "Polished Cut Veridium Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:portable_fluid_interface",
+   "name": "Portable Fluid Interface",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:portable_storage_interface",
+   "name": "Portable Storage Interface",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:powered_latch",
+   "name": "Powered Latch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:powered_shaft",
+   "name": "Powered Shaft",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:powered_toggle_latch",
+   "name": "Powered Toggle Latch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pulley_magnet",
+   "name": "Pulley Magnet",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:pulse_extender",
+   "name": "Pulse Extender",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pulse_repeater",
+   "name": "Pulse Repeater",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pulse_timer",
+   "name": "Pulse Timer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:purple_nixie_tube",
+   "name": "Purple Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:purple_postbox",
+   "name": "Purple Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:purple_sail",
+   "name": "Purple Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:purple_seat",
+   "name": "Purple Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:purple_table_cloth",
+   "name": "Purple Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:purple_toolbox",
+   "name": "Purple Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:purple_valve_handle",
+   "name": "Purple Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:radial_chassis",
+   "name": "Radial Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:railway_casing",
+   "name": "Train Casing",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:raw_zinc_block",
+   "name": "Block of Raw Zinc",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:red_nixie_tube",
+   "name": "Red Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:red_postbox",
+   "name": "Red Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:red_sail",
+   "name": "Red Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:red_seat",
+   "name": "Red Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:red_table_cloth",
+   "name": "Red Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:red_toolbox",
+   "name": "Red Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:red_valve_handle",
+   "name": "Red Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:redstone_contact",
+   "name": "Redstone Contact",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:redstone_link",
+   "name": "Redstone Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:redstone_requester",
+   "name": "Redstone Requester",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:refined_radiance_casing",
+   "name": "Radiant Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:repackager",
+   "name": "Re-Packager",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:rope",
+   "name": "Rope",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:rope_pulley",
+   "name": "Rope Pulley",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:rose_quartz_block",
+   "name": "Block of Rose Quartz",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:rose_quartz_lamp",
+   "name": "Rose Quartz Lamp",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:rose_quartz_tiles",
+   "name": "Rose Quartz Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:rotation_speed_controller",
+   "name": "Rotation Speed Controller",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sail_frame",
+   "name": "Windmill Sail Frame",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:schematic_table",
+   "name": "Schematic Table",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:schematicannon",
+   "name": "Schematicannon",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:scorchia",
+   "name": "Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scorchia_pillar",
+   "name": "Scorchia Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scoria",
+   "name": "Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scoria_pillar",
+   "name": "Scoria Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:secondary_linear_chassis",
+   "name": "Secondary Linear Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sequenced_gearshift",
+   "name": "Sequenced Gearshift",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:shadow_steel_casing",
+   "name": "Shadow Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:shaft",
+   "name": "Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:small_andesite_brick_slab",
+   "name": "Small Andesite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_brick_stairs",
+   "name": "Small Andesite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_brick_wall",
+   "name": "Small Andesite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_bricks",
+   "name": "Small Andesite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_slab",
+   "name": "Small Asurine Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_stairs",
+   "name": "Small Asurine Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_wall",
+   "name": "Small Asurine Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_bricks",
+   "name": "Small Asurine Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_bogey",
+   "name": "Small Bogey",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:small_calcite_brick_slab",
+   "name": "Small Calcite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_brick_stairs",
+   "name": "Small Calcite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_brick_wall",
+   "name": "Small Calcite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_bricks",
+   "name": "Small Calcite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_slab",
+   "name": "Small Crimsite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_stairs",
+   "name": "Small Crimsite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_wall",
+   "name": "Small Crimsite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_bricks",
+   "name": "Small Crimsite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_slab",
+   "name": "Small Deepslate Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_stairs",
+   "name": "Small Deepslate Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_wall",
+   "name": "Small Deepslate Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_bricks",
+   "name": "Small Deepslate Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_slab",
+   "name": "Small Diorite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_stairs",
+   "name": "Small Diorite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_wall",
+   "name": "Small Diorite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_bricks",
+   "name": "Small Diorite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_slab",
+   "name": "Small Dripstone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_stairs",
+   "name": "Small Dripstone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_wall",
+   "name": "Small Dripstone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_bricks",
+   "name": "Small Dripstone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_slab",
+   "name": "Small Granite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_stairs",
+   "name": "Small Granite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_wall",
+   "name": "Small Granite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_bricks",
+   "name": "Small Granite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_slab",
+   "name": "Small Limestone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_stairs",
+   "name": "Small Limestone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_wall",
+   "name": "Small Limestone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_bricks",
+   "name": "Small Limestone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_slab",
+   "name": "Small Ochrum Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_stairs",
+   "name": "Small Ochrum Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_wall",
+   "name": "Small Ochrum Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_bricks",
+   "name": "Small Ochrum Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_rose_quartz_tiles",
+   "name": "Small Rose Quartz Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_slab",
+   "name": "Small Scorchia Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_stairs",
+   "name": "Small Scorchia Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_wall",
+   "name": "Small Scorchia Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_bricks",
+   "name": "Small Scorchia Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_slab",
+   "name": "Small Scoria Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_stairs",
+   "name": "Small Scoria Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_wall",
+   "name": "Small Scoria Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_bricks",
+   "name": "Small Scoria Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_slab",
+   "name": "Small Tuff Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_stairs",
+   "name": "Small Tuff Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_wall",
+   "name": "Small Tuff Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_bricks",
+   "name": "Small Tuff Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_slab",
+   "name": "Small Veridium Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_stairs",
+   "name": "Small Veridium Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_wall",
+   "name": "Small Veridium Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_bricks",
+   "name": "Small Veridium Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:smart_chute",
+   "name": "Smart Chute",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:smart_fluid_pipe",
+   "name": "Smart Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:speedometer",
+   "name": "Speedometer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:spout",
+   "name": "Spout",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:spruce_window",
+   "name": "Spruce Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:spruce_window_pane",
+   "name": "Spruce Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:steam_engine",
+   "name": "Steam Engine",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:steam_whistle",
+   "name": "Steam Whistle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:steam_whistle_extension",
+   "name": "Steam Whistle Extension",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:sticker",
+   "name": "Sticker",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sticky_mechanical_piston",
+   "name": "Sticky Mechanical Piston",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:stock_link",
+   "name": "Stock Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stock_ticker",
+   "name": "Stock Ticker",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stockpile_switch",
+   "name": "Threshold Switch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stressometer",
+   "name": "Stressometer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:tiled_glass",
+   "name": "Tiled Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:tiled_glass_pane",
+   "name": "Tiled Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:track",
+   "name": "Train Track",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_observer",
+   "name": "Train Observer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_signal",
+   "name": "Train Signal",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_station",
+   "name": "Train Station",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:train_door",
+   "name": "Train Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:train_trapdoor",
+   "name": "Train Trapdoor",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:tuff_pillar",
+   "name": "Tuff Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:turntable",
+   "name": "Turntable",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:veridium",
+   "name": "Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:veridium_pillar",
+   "name": "Veridium Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:vertical_framed_glass",
+   "name": "Vertical Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:vertical_framed_glass_pane",
+   "name": "Vertical Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:warped_window",
+   "name": "Warped Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:warped_window_pane",
+   "name": "Warped Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:water_wheel",
+   "name": "Water Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:water_wheel_structure",
+   "name": "Large Water Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:waxed_copper_shingle_slab",
+   "name": "Waxed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_shingle_stairs",
+   "name": "Waxed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_shingles",
+   "name": "Waxed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tile_slab",
+   "name": "Waxed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tile_stairs",
+   "name": "Waxed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tiles",
+   "name": "Waxed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingle_slab",
+   "name": "Waxed Exposed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingle_stairs",
+   "name": "Waxed Exposed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingles",
+   "name": "Waxed Exposed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tile_slab",
+   "name": "Waxed Exposed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tile_stairs",
+   "name": "Waxed Exposed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tiles",
+   "name": "Waxed Exposed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingle_slab",
+   "name": "Waxed Oxidized Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingle_stairs",
+   "name": "Waxed Oxidized Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingles",
+   "name": "Waxed Oxidized Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tile_slab",
+   "name": "Waxed Oxidized Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tile_stairs",
+   "name": "Waxed Oxidized Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tiles",
+   "name": "Waxed Oxidized Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingle_slab",
+   "name": "Waxed Weathered Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingle_stairs",
+   "name": "Waxed Weathered Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingles",
+   "name": "Waxed Weathered Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tile_slab",
+   "name": "Waxed Weathered Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tile_stairs",
+   "name": "Waxed Weathered Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tiles",
+   "name": "Waxed Weathered Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingle_slab",
+   "name": "Weathered Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingle_stairs",
+   "name": "Weathered Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingles",
+   "name": "Weathered Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tile_slab",
+   "name": "Weathered Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tile_stairs",
+   "name": "Weathered Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tiles",
+   "name": "Weathered Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_block",
+   "name": "Block of Weathered Iron",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_window",
+   "name": "Weathered Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_window_pane",
+   "name": "Weathered Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weighted_ejector",
+   "name": "Weighted Ejector",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:white_nixie_tube",
+   "name": "White Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:white_postbox",
+   "name": "White Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:white_sail",
+   "name": "Windmill Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:white_seat",
+   "name": "White Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:white_table_cloth",
+   "name": "White Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:white_toolbox",
+   "name": "White Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:white_valve_handle",
+   "name": "White Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:windmill_bearing",
+   "name": "Windmill Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:wooden_bracket",
+   "name": "Wooden Bracket",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:yellow_nixie_tube",
+   "name": "Yellow Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:yellow_postbox",
+   "name": "Yellow Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:yellow_sail",
+   "name": "Yellow Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:yellow_seat",
+   "name": "Yellow Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:yellow_table_cloth",
+   "name": "Yellow Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:yellow_toolbox",
+   "name": "Yellow Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:yellow_valve_handle",
+   "name": "Yellow Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:zinc_block",
+   "name": "Block of Zinc",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:zinc_ore",
+   "name": "Zinc Ore",
+   "area": "Palettes"
+  }
+ ],
+ "items": [
+  {
+   "id": "create:acacia_window",
+   "name": "Acacia Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:acacia_window_pane",
+   "name": "Acacia Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:adjustable_chain_gearshift",
+   "name": "Adjustable Chain Gearshift",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:analog_lever",
+   "name": "Analog Lever",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_alloy",
+   "name": "Andesite Alloy",
+   "area": "Materials"
+  },
+  {
+   "id": "create:andesite_alloy_block",
+   "name": "Block of Andesite Alloy",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_bars",
+   "name": "Andesite Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_casing",
+   "name": "Andesite Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:andesite_door",
+   "name": "Andesite Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_encased_cogwheel",
+   "name": "Andesite Encased Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_encased_large_cogwheel",
+   "name": "Andesite Encased Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_encased_shaft",
+   "name": "Andesite Encased Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:andesite_funnel",
+   "name": "Andesite Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_ladder",
+   "name": "Andesite Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_pillar",
+   "name": "Andesite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_scaffolding",
+   "name": "Andesite Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:andesite_table_cloth",
+   "name": "Andesite Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:andesite_tunnel",
+   "name": "Andesite Tunnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:asurine",
+   "name": "Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:asurine_pillar",
+   "name": "Asurine Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:attribute_filter",
+   "name": "Attribute Filter",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:bamboo_window",
+   "name": "Bamboo Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:bamboo_window_pane",
+   "name": "Bamboo Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:bar_of_chocolate",
+   "name": "Bar of Chocolate",
+   "area": "Materials"
+  },
+  {
+   "id": "create:basin",
+   "name": "Basin",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:belt_connector",
+   "name": "Mechanical Belt",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:birch_window",
+   "name": "Birch Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:birch_window_pane",
+   "name": "Birch Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:black_postbox",
+   "name": "Black Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:black_seat",
+   "name": "Black Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:black_table_cloth",
+   "name": "Black Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:black_toolbox",
+   "name": "Black Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:black_valve_handle",
+   "name": "Black Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:blaze_burner",
+   "name": "Blaze Burner",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:blaze_cake",
+   "name": "Blaze Cake",
+   "area": "Materials"
+  },
+  {
+   "id": "create:blaze_cake_base",
+   "name": "Blaze Cake Base",
+   "area": "Materials"
+  },
+  {
+   "id": "create:blue_postbox",
+   "name": "Blue Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:blue_seat",
+   "name": "Blue Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:blue_table_cloth",
+   "name": "Blue Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:blue_toolbox",
+   "name": "Blue Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:blue_valve_handle",
+   "name": "Blue Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:bound_cardboard_block",
+   "name": "Bound Block of Cardboard",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_bars",
+   "name": "Brass Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_block",
+   "name": "Block of Brass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_casing",
+   "name": "Brass Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:brass_door",
+   "name": "Brass Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_encased_cogwheel",
+   "name": "Brass Encased Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_encased_large_cogwheel",
+   "name": "Brass Encased Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_encased_shaft",
+   "name": "Brass Encased Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:brass_funnel",
+   "name": "Brass Funnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brass_hand",
+   "name": "Brass Hand",
+   "area": "Materials"
+  },
+  {
+   "id": "create:brass_ingot",
+   "name": "Brass Ingot",
+   "area": "Materials"
+  },
+  {
+   "id": "create:brass_ladder",
+   "name": "Brass Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_nugget",
+   "name": "Brass Nugget",
+   "area": "Materials"
+  },
+  {
+   "id": "create:brass_scaffolding",
+   "name": "Brass Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brass_sheet",
+   "name": "Brass Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:brass_table_cloth",
+   "name": "Brass Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brass_tunnel",
+   "name": "Brass Tunnel",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brown_postbox",
+   "name": "Brown Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:brown_seat",
+   "name": "Brown Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:brown_table_cloth",
+   "name": "Brown Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:brown_toolbox",
+   "name": "Brown Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:brown_valve_handle",
+   "name": "Brown Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:builders_tea",
+   "name": "Builder's Tea",
+   "area": "Materials"
+  },
+  {
+   "id": "create:calcite_pillar",
+   "name": "Calcite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cardboard",
+   "name": "Cardboard",
+   "area": "Materials"
+  },
+  {
+   "id": "create:cardboard_block",
+   "name": "Block of Cardboard",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cardboard_boots",
+   "name": "Cardboard Boots",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cardboard_chestplate",
+   "name": "Cardboard Chestplate",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cardboard_helmet",
+   "name": "Cardboard Helmet",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cardboard_leggings",
+   "name": "Cardboard Leggings",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cardboard_sword",
+   "name": "Cardboard Sword",
+   "area": "Materials"
+  },
+  {
+   "id": "create:cart_assembler",
+   "name": "Cart Assembler",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:chain_conveyor",
+   "name": "Chain Conveyor",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cherry_window",
+   "name": "Cherry Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cherry_window_pane",
+   "name": "Cherry Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:chest_minecart_contraption",
+   "name": "Chest Minecart Contraption",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:chocolate_bucket",
+   "name": "Chocolate Bucket",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:chocolate_glazed_berries",
+   "name": "Chocolate Glazed Berries",
+   "area": "Materials"
+  },
+  {
+   "id": "create:chromatic_compound",
+   "name": "Chromatic Compound",
+   "area": "Materials"
+  },
+  {
+   "id": "create:chute",
+   "name": "Chute",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cinder_flour",
+   "name": "Cinder Flour",
+   "area": "Materials"
+  },
+  {
+   "id": "create:clipboard",
+   "name": "Clipboard",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:clockwork_bearing",
+   "name": "Clockwork Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:clutch",
+   "name": "Clutch",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cogwheel",
+   "name": "Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:content_observer",
+   "name": "Smart Observer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:contraption_controls",
+   "name": "Contraption Controls",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:controller_rail",
+   "name": "Controller Rail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:controls",
+   "name": "Train Controls",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:copper_backtank",
+   "name": "Copper Backtank",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:copper_backtank_placeable",
+   "name": "Copper Backtank Placeable",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:copper_bars",
+   "name": "Copper Bars",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_casing",
+   "name": "Copper Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:copper_diving_boots",
+   "name": "Copper Diving Boots",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:copper_diving_helmet",
+   "name": "Copper Diving Helmet",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:copper_door",
+   "name": "Copper Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_ladder",
+   "name": "Copper Ladder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_nugget",
+   "name": "Copper Nugget",
+   "area": "Materials"
+  },
+  {
+   "id": "create:copper_scaffolding",
+   "name": "Copper Scaffolding",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_sheet",
+   "name": "Copper Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:copper_shingle_slab",
+   "name": "Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_shingle_stairs",
+   "name": "Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_shingles",
+   "name": "Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_table_cloth",
+   "name": "Copper Table Cover",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:copper_tile_slab",
+   "name": "Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_tile_stairs",
+   "name": "Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_tiles",
+   "name": "Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copper_valve_handle",
+   "name": "Copper Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:copycat_panel",
+   "name": "Copycat Panel",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:copycat_step",
+   "name": "Copycat Step",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crafter_slot_cover",
+   "name": "Crafter Slot Cover",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crafting_blueprint",
+   "name": "Crafting Blueprint",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:creative_blaze_cake",
+   "name": "Creative Blaze Cake",
+   "area": "Materials"
+  },
+  {
+   "id": "create:creative_crate",
+   "name": "Creative Crate",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:creative_fluid_tank",
+   "name": "Creative Fluid Tank",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:creative_motor",
+   "name": "Creative Motor",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:crimsite",
+   "name": "Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimsite_pillar",
+   "name": "Crimsite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimson_window",
+   "name": "Crimson Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crimson_window_pane",
+   "name": "Crimson Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:crushed_raw_aluminum",
+   "name": "Crushed Raw Aluminum",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_copper",
+   "name": "Crushed Raw Copper",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_gold",
+   "name": "Crushed Raw Gold",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_iron",
+   "name": "Crushed Raw Iron",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_lead",
+   "name": "Crushed Raw Lead",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_nickel",
+   "name": "Crushed Raw Nickel",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_osmium",
+   "name": "Crushed Raw Osmium",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_platinum",
+   "name": "Crushed Raw Platinum",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_quicksilver",
+   "name": "Crushed Raw Quicksilver",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_silver",
+   "name": "Crushed Raw Silver",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_tin",
+   "name": "Crushed Raw Tin",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_uranium",
+   "name": "Crushed Raw Uranium",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushed_raw_zinc",
+   "name": "Crushed Raw Zinc",
+   "area": "Materials"
+  },
+  {
+   "id": "create:crushing_wheel",
+   "name": "Crushing Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cuckoo_clock",
+   "name": "Cuckoo Clock",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:cut_andesite",
+   "name": "Cut Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_slab",
+   "name": "Cut Andesite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_stairs",
+   "name": "Cut Andesite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_brick_wall",
+   "name": "Cut Andesite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_bricks",
+   "name": "Cut Andesite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_slab",
+   "name": "Cut Andesite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_stairs",
+   "name": "Cut Andesite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_andesite_wall",
+   "name": "Cut Andesite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine",
+   "name": "Cut Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_slab",
+   "name": "Cut Asurine Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_stairs",
+   "name": "Cut Asurine Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_brick_wall",
+   "name": "Cut Asurine Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_bricks",
+   "name": "Cut Asurine Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_slab",
+   "name": "Cut Asurine Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_stairs",
+   "name": "Cut Asurine Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_asurine_wall",
+   "name": "Cut Asurine Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite",
+   "name": "Cut Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_slab",
+   "name": "Cut Calcite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_stairs",
+   "name": "Cut Calcite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_brick_wall",
+   "name": "Cut Calcite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_bricks",
+   "name": "Cut Calcite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_slab",
+   "name": "Cut Calcite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_stairs",
+   "name": "Cut Calcite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_calcite_wall",
+   "name": "Cut Calcite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite",
+   "name": "Cut Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_slab",
+   "name": "Cut Crimsite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_stairs",
+   "name": "Cut Crimsite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_brick_wall",
+   "name": "Cut Crimsite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_bricks",
+   "name": "Cut Crimsite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_slab",
+   "name": "Cut Crimsite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_stairs",
+   "name": "Cut Crimsite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_crimsite_wall",
+   "name": "Cut Crimsite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate",
+   "name": "Cut Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_slab",
+   "name": "Cut Deepslate Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_stairs",
+   "name": "Cut Deepslate Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_brick_wall",
+   "name": "Cut Deepslate Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_bricks",
+   "name": "Cut Deepslate Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_slab",
+   "name": "Cut Deepslate Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_stairs",
+   "name": "Cut Deepslate Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_deepslate_wall",
+   "name": "Cut Deepslate Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite",
+   "name": "Cut Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_slab",
+   "name": "Cut Diorite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_stairs",
+   "name": "Cut Diorite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_brick_wall",
+   "name": "Cut Diorite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_bricks",
+   "name": "Cut Diorite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_slab",
+   "name": "Cut Diorite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_stairs",
+   "name": "Cut Diorite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_diorite_wall",
+   "name": "Cut Diorite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone",
+   "name": "Cut Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_slab",
+   "name": "Cut Dripstone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_stairs",
+   "name": "Cut Dripstone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_brick_wall",
+   "name": "Cut Dripstone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_bricks",
+   "name": "Cut Dripstone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_slab",
+   "name": "Cut Dripstone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_stairs",
+   "name": "Cut Dripstone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_dripstone_wall",
+   "name": "Cut Dripstone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite",
+   "name": "Cut Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_slab",
+   "name": "Cut Granite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_stairs",
+   "name": "Cut Granite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_brick_wall",
+   "name": "Cut Granite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_bricks",
+   "name": "Cut Granite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_slab",
+   "name": "Cut Granite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_stairs",
+   "name": "Cut Granite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_granite_wall",
+   "name": "Cut Granite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone",
+   "name": "Cut Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_slab",
+   "name": "Cut Limestone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_stairs",
+   "name": "Cut Limestone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_brick_wall",
+   "name": "Cut Limestone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_bricks",
+   "name": "Cut Limestone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_slab",
+   "name": "Cut Limestone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_stairs",
+   "name": "Cut Limestone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_limestone_wall",
+   "name": "Cut Limestone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum",
+   "name": "Cut Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_slab",
+   "name": "Cut Ochrum Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_stairs",
+   "name": "Cut Ochrum Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_brick_wall",
+   "name": "Cut Ochrum Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_bricks",
+   "name": "Cut Ochrum Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_slab",
+   "name": "Cut Ochrum Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_stairs",
+   "name": "Cut Ochrum Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_ochrum_wall",
+   "name": "Cut Ochrum Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia",
+   "name": "Cut Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_slab",
+   "name": "Cut Scorchia Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_stairs",
+   "name": "Cut Scorchia Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_brick_wall",
+   "name": "Cut Scorchia Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_bricks",
+   "name": "Cut Scorchia Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_slab",
+   "name": "Cut Scorchia Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_stairs",
+   "name": "Cut Scorchia Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scorchia_wall",
+   "name": "Cut Scorchia Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria",
+   "name": "Cut Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_slab",
+   "name": "Cut Scoria Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_stairs",
+   "name": "Cut Scoria Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_brick_wall",
+   "name": "Cut Scoria Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_bricks",
+   "name": "Cut Scoria Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_slab",
+   "name": "Cut Scoria Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_stairs",
+   "name": "Cut Scoria Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_scoria_wall",
+   "name": "Cut Scoria Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff",
+   "name": "Cut Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_slab",
+   "name": "Cut Tuff Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_stairs",
+   "name": "Cut Tuff Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_brick_wall",
+   "name": "Cut Tuff Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_bricks",
+   "name": "Cut Tuff Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_slab",
+   "name": "Cut Tuff Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_stairs",
+   "name": "Cut Tuff Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_tuff_wall",
+   "name": "Cut Tuff Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium",
+   "name": "Cut Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_slab",
+   "name": "Cut Veridium Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_stairs",
+   "name": "Cut Veridium Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_brick_wall",
+   "name": "Cut Veridium Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_bricks",
+   "name": "Cut Veridium Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_slab",
+   "name": "Cut Veridium Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_stairs",
+   "name": "Cut Veridium Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cut_veridium_wall",
+   "name": "Cut Veridium Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cyan_postbox",
+   "name": "Cyan Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:cyan_seat",
+   "name": "Cyan Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:cyan_table_cloth",
+   "name": "Cyan Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:cyan_toolbox",
+   "name": "Cyan Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:cyan_valve_handle",
+   "name": "Cyan Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:dark_oak_window",
+   "name": "Dark Oak Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:dark_oak_window_pane",
+   "name": "Dark Oak Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deepslate_pillar",
+   "name": "Deepslate Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deepslate_zinc_ore",
+   "name": "Deepslate Zinc Ore",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:deployer",
+   "name": "Deployer",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:depot",
+   "name": "Depot",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:desk_bell",
+   "name": "Desk Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:diorite_pillar",
+   "name": "Diorite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:display_board",
+   "name": "Display Board",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:display_link",
+   "name": "Display Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:dough",
+   "name": "Dough",
+   "area": "Materials"
+  },
+  {
+   "id": "create:dripstone_pillar",
+   "name": "Dripstone Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:electron_tube",
+   "name": "Electron Tube",
+   "area": "Materials"
+  },
+  {
+   "id": "create:elevator_contact",
+   "name": "Elevator Contact",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:elevator_pulley",
+   "name": "Elevator Pulley",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:empty_blaze_burner",
+   "name": "Empty Blaze Burner",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:empty_schematic",
+   "name": "Empty Schematic",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:encased_chain_drive",
+   "name": "Encased Chain Drive",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:encased_fan",
+   "name": "Encased Fan",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:experience_block",
+   "name": "Block of Experience",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:experience_nugget",
+   "name": "Nugget of Experience",
+   "area": "Materials"
+  },
+  {
+   "id": "create:exposed_copper_shingle_slab",
+   "name": "Exposed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_shingle_stairs",
+   "name": "Exposed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_shingles",
+   "name": "Exposed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tile_slab",
+   "name": "Exposed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tile_stairs",
+   "name": "Exposed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:exposed_copper_tiles",
+   "name": "Exposed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:extendo_grip",
+   "name": "Extendo Grip",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:factory_gauge",
+   "name": "Factory Gauge",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:filter",
+   "name": "List Filter",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:fluid_pipe",
+   "name": "Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:fluid_tank",
+   "name": "Fluid Tank",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:fluid_valve",
+   "name": "Fluid Valve",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:flywheel",
+   "name": "Flywheel",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:framed_glass",
+   "name": "Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_door",
+   "name": "Framed Glass Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_pane",
+   "name": "Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:framed_glass_trapdoor",
+   "name": "Framed Glass Trapdoor",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:furnace_minecart_contraption",
+   "name": "Furnace Minecart Contraption",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:gantry_carriage",
+   "name": "Gantry Carriage",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gantry_shaft",
+   "name": "Gantry Shaft",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gearbox",
+   "name": "Gearbox",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:gearshift",
+   "name": "Gearshift",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:goggles",
+   "name": "Engineer's Goggles",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:golden_sheet",
+   "name": "Golden Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:granite_pillar",
+   "name": "Granite Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:gray_postbox",
+   "name": "Gray Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:gray_seat",
+   "name": "Gray Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:gray_table_cloth",
+   "name": "Gray Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:gray_toolbox",
+   "name": "Gray Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:gray_valve_handle",
+   "name": "Gray Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:green_postbox",
+   "name": "Green Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:green_seat",
+   "name": "Green Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:green_table_cloth",
+   "name": "Green Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:green_toolbox",
+   "name": "Green Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:green_valve_handle",
+   "name": "Green Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:hand_crank",
+   "name": "Hand Crank",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:handheld_worldshaper",
+   "name": "Creative Worldshaper",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:haunted_bell",
+   "name": "Haunted Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:honey_bucket",
+   "name": "Honey Bucket",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:honeyed_apple",
+   "name": "Honeyed Apple",
+   "area": "Materials"
+  },
+  {
+   "id": "create:horizontal_framed_glass",
+   "name": "Horizontal Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:horizontal_framed_glass_pane",
+   "name": "Horizontal Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:hose_pulley",
+   "name": "Hose Pulley",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:incomplete_precision_mechanism",
+   "name": "Incomplete Precision Mechanism",
+   "area": "Materials"
+  },
+  {
+   "id": "create:incomplete_track",
+   "name": "Incomplete Track",
+   "area": "Materials"
+  },
+  {
+   "id": "create:industrial_iron_block",
+   "name": "Block of Industrial Iron",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:industrial_iron_window",
+   "name": "Industrial Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:industrial_iron_window_pane",
+   "name": "Industrial Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:iron_sheet",
+   "name": "Iron Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:item_drain",
+   "name": "Item Drain",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:item_hatch",
+   "name": "Item Hatch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:item_vault",
+   "name": "Item Vault",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:jungle_window",
+   "name": "Jungle Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:jungle_window_pane",
+   "name": "Jungle Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:large_cogwheel",
+   "name": "Large Cogwheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:large_water_wheel",
+   "name": "Large Water Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:layered_andesite",
+   "name": "Layered Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_asurine",
+   "name": "Layered Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_calcite",
+   "name": "Layered Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_crimsite",
+   "name": "Layered Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_deepslate",
+   "name": "Layered Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_diorite",
+   "name": "Layered Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_dripstone",
+   "name": "Layered Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_granite",
+   "name": "Layered Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_limestone",
+   "name": "Layered Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_ochrum",
+   "name": "Layered Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_scorchia",
+   "name": "Layered Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_scoria",
+   "name": "Layered Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_tuff",
+   "name": "Layered Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:layered_veridium",
+   "name": "Layered Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:light_blue_postbox",
+   "name": "Light Blue Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_blue_seat",
+   "name": "Light Blue Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_blue_table_cloth",
+   "name": "Light Blue Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:light_blue_toolbox",
+   "name": "Light Blue Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:light_blue_valve_handle",
+   "name": "Light Blue Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:light_gray_postbox",
+   "name": "Light Gray Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:light_gray_seat",
+   "name": "Light Gray Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:light_gray_table_cloth",
+   "name": "Light Gray Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:light_gray_toolbox",
+   "name": "Light Gray Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:light_gray_valve_handle",
+   "name": "Light Gray Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:lime_postbox",
+   "name": "Lime Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:lime_seat",
+   "name": "Lime Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:lime_table_cloth",
+   "name": "Lime Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:lime_toolbox",
+   "name": "Lime Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:lime_valve_handle",
+   "name": "Lime Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:limestone",
+   "name": "Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:limestone_pillar",
+   "name": "Limestone Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:linear_chassis",
+   "name": "Linear Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:linked_controller",
+   "name": "Linked Controller",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:magenta_postbox",
+   "name": "Magenta Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:magenta_seat",
+   "name": "Magenta Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:magenta_table_cloth",
+   "name": "Magenta Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:magenta_toolbox",
+   "name": "Magenta Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:magenta_valve_handle",
+   "name": "Magenta Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:mangrove_window",
+   "name": "Mangrove Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:mangrove_window_pane",
+   "name": "Mangrove Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:mechanical_arm",
+   "name": "Mechanical Arm",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:mechanical_bearing",
+   "name": "Mechanical Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_crafter",
+   "name": "Mechanical Crafter",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_drill",
+   "name": "Mechanical Drill",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_harvester",
+   "name": "Mechanical Harvester",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_mixer",
+   "name": "Mechanical Mixer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:mechanical_piston",
+   "name": "Mechanical Piston",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_plough",
+   "name": "Mechanical Plough",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_press",
+   "name": "Mechanical Press",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:mechanical_pump",
+   "name": "Mechanical Pump",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:mechanical_roller",
+   "name": "Mechanical Roller",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:mechanical_saw",
+   "name": "Mechanical Saw",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:metal_bracket",
+   "name": "Metal Bracket",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:metal_girder",
+   "name": "Metal Girder",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:millstone",
+   "name": "Millstone",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:minecart_contraption",
+   "name": "Minecart Contraption",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:minecart_coupling",
+   "name": "Minecart Coupling",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:mysterious_cuckoo_clock",
+   "name": "Cuckoo Clock",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:netherite_backtank",
+   "name": "Netherite Backtank",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:netherite_backtank_placeable",
+   "name": "Netherite Backtank Placeable",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:netherite_diving_boots",
+   "name": "Netherite Diving Boots",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:netherite_diving_helmet",
+   "name": "Netherite Diving Helmet",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:nixie_tube",
+   "name": "Nixie Tube",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:nozzle",
+   "name": "Nozzle",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:oak_window",
+   "name": "Oak Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oak_window_pane",
+   "name": "Oak Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ochrum",
+   "name": "Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ochrum_pillar",
+   "name": "Ochrum Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:orange_postbox",
+   "name": "Orange Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:orange_seat",
+   "name": "Orange Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:orange_table_cloth",
+   "name": "Orange Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:orange_toolbox",
+   "name": "Orange Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:orange_valve_handle",
+   "name": "Orange Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:ornate_iron_window",
+   "name": "Ornate Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:ornate_iron_window_pane",
+   "name": "Ornate Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingle_slab",
+   "name": "Oxidized Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingle_stairs",
+   "name": "Oxidized Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_shingles",
+   "name": "Oxidized Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tile_slab",
+   "name": "Oxidized Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tile_stairs",
+   "name": "Oxidized Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:oxidized_copper_tiles",
+   "name": "Oxidized Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:package",
+   "name": "Cardboard Package",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:package_filter",
+   "name": "Package Filter",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:package_frogport",
+   "name": "Package Frogport",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:packager",
+   "name": "Packager",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:peculiar_bell",
+   "name": "Peculiar Bell",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:pink_postbox",
+   "name": "Pink Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pink_seat",
+   "name": "Pink Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:pink_table_cloth",
+   "name": "Pink Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:pink_toolbox",
+   "name": "Pink Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:pink_valve_handle",
+   "name": "Pink Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:piston_extension_pole",
+   "name": "Piston Extension Pole",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:placard",
+   "name": "Placard",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:polished_cut_andesite",
+   "name": "Polished Cut Andesite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_slab",
+   "name": "Polished Cut Andesite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_stairs",
+   "name": "Polished Cut Andesite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_andesite_wall",
+   "name": "Polished Cut Andesite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine",
+   "name": "Polished Cut Asurine",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_slab",
+   "name": "Polished Cut Asurine Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_stairs",
+   "name": "Polished Cut Asurine Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_asurine_wall",
+   "name": "Polished Cut Asurine Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite",
+   "name": "Polished Cut Calcite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_slab",
+   "name": "Polished Cut Calcite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_stairs",
+   "name": "Polished Cut Calcite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_calcite_wall",
+   "name": "Polished Cut Calcite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite",
+   "name": "Polished Cut Crimsite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_slab",
+   "name": "Polished Cut Crimsite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_stairs",
+   "name": "Polished Cut Crimsite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_crimsite_wall",
+   "name": "Polished Cut Crimsite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate",
+   "name": "Polished Cut Deepslate",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_slab",
+   "name": "Polished Cut Deepslate Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_stairs",
+   "name": "Polished Cut Deepslate Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_deepslate_wall",
+   "name": "Polished Cut Deepslate Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite",
+   "name": "Polished Cut Diorite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_slab",
+   "name": "Polished Cut Diorite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_stairs",
+   "name": "Polished Cut Diorite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_diorite_wall",
+   "name": "Polished Cut Diorite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone",
+   "name": "Polished Cut Dripstone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_slab",
+   "name": "Polished Cut Dripstone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_stairs",
+   "name": "Polished Cut Dripstone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_dripstone_wall",
+   "name": "Polished Cut Dripstone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite",
+   "name": "Polished Cut Granite",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_slab",
+   "name": "Polished Cut Granite Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_stairs",
+   "name": "Polished Cut Granite Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_granite_wall",
+   "name": "Polished Cut Granite Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone",
+   "name": "Polished Cut Limestone",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_slab",
+   "name": "Polished Cut Limestone Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_stairs",
+   "name": "Polished Cut Limestone Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_limestone_wall",
+   "name": "Polished Cut Limestone Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum",
+   "name": "Polished Cut Ochrum",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_slab",
+   "name": "Polished Cut Ochrum Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_stairs",
+   "name": "Polished Cut Ochrum Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_ochrum_wall",
+   "name": "Polished Cut Ochrum Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia",
+   "name": "Polished Cut Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_slab",
+   "name": "Polished Cut Scorchia Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_stairs",
+   "name": "Polished Cut Scorchia Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scorchia_wall",
+   "name": "Polished Cut Scorchia Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria",
+   "name": "Polished Cut Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_slab",
+   "name": "Polished Cut Scoria Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_stairs",
+   "name": "Polished Cut Scoria Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_scoria_wall",
+   "name": "Polished Cut Scoria Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff",
+   "name": "Polished Cut Tuff",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_slab",
+   "name": "Polished Cut Tuff Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_stairs",
+   "name": "Polished Cut Tuff Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_tuff_wall",
+   "name": "Polished Cut Tuff Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium",
+   "name": "Polished Cut Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_slab",
+   "name": "Polished Cut Veridium Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_stairs",
+   "name": "Polished Cut Veridium Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_cut_veridium_wall",
+   "name": "Polished Cut Veridium Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:polished_rose_quartz",
+   "name": "Polished Rose Quartz",
+   "area": "Materials"
+  },
+  {
+   "id": "create:portable_fluid_interface",
+   "name": "Portable Fluid Interface",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:portable_storage_interface",
+   "name": "Portable Storage Interface",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:potato_cannon",
+   "name": "Potato Cannon",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:powdered_obsidian",
+   "name": "Powdered Obsidian",
+   "area": "Materials"
+  },
+  {
+   "id": "create:powered_latch",
+   "name": "Powered Latch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:powered_toggle_latch",
+   "name": "Powered Toggle Latch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:precision_mechanism",
+   "name": "Precision Mechanism",
+   "area": "Materials"
+  },
+  {
+   "id": "create:propeller",
+   "name": "Propeller",
+   "area": "Materials"
+  },
+  {
+   "id": "create:pulp",
+   "name": "Pulp",
+   "area": "Materials"
+  },
+  {
+   "id": "create:pulse_extender",
+   "name": "Pulse Extender",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pulse_repeater",
+   "name": "Pulse Repeater",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:pulse_timer",
+   "name": "Pulse Timer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:purple_postbox",
+   "name": "Purple Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:purple_seat",
+   "name": "Purple Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:purple_table_cloth",
+   "name": "Purple Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:purple_toolbox",
+   "name": "Purple Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:purple_valve_handle",
+   "name": "Purple Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:radial_chassis",
+   "name": "Radial Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:railway_casing",
+   "name": "Train Casing",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:rare_package",
+   "name": "Rare Package",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:raw_zinc",
+   "name": "Raw Zinc",
+   "area": "Materials"
+  },
+  {
+   "id": "create:raw_zinc_block",
+   "name": "Block of Raw Zinc",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:red_postbox",
+   "name": "Red Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:red_sand_paper",
+   "name": "Red Sand Paper",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:red_seat",
+   "name": "Red Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:red_table_cloth",
+   "name": "Red Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:red_toolbox",
+   "name": "Red Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:red_valve_handle",
+   "name": "Red Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:redstone_contact",
+   "name": "Redstone Contact",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:redstone_link",
+   "name": "Redstone Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:redstone_requester",
+   "name": "Redstone Requester",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:refined_radiance",
+   "name": "Refined Radiance",
+   "area": "Materials"
+  },
+  {
+   "id": "create:refined_radiance_casing",
+   "name": "Radiant Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:repackager",
+   "name": "Re-Packager",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:rope_pulley",
+   "name": "Rope Pulley",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:rose_quartz",
+   "name": "Rose Quartz",
+   "area": "Materials"
+  },
+  {
+   "id": "create:rose_quartz_block",
+   "name": "Block of Rose Quartz",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:rose_quartz_lamp",
+   "name": "Rose Quartz Lamp",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:rose_quartz_tiles",
+   "name": "Rose Quartz Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:rotation_speed_controller",
+   "name": "Rotation Speed Controller",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sail_frame",
+   "name": "Windmill Sail Frame",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sand_paper",
+   "name": "Sand Paper",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:schedule",
+   "name": "Train Schedule",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:schematic",
+   "name": "Schematic",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:schematic_and_quill",
+   "name": "Schematic And Quill",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:schematic_table",
+   "name": "Schematic Table",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:schematicannon",
+   "name": "Schematicannon",
+   "area": "Schematics"
+  },
+  {
+   "id": "create:scorchia",
+   "name": "Scorchia",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scorchia_pillar",
+   "name": "Scorchia Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scoria",
+   "name": "Scoria",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:scoria_pillar",
+   "name": "Scoria Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:secondary_linear_chassis",
+   "name": "Secondary Linear Chassis",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sequenced_gearshift",
+   "name": "Sequenced Gearshift",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:shadow_steel",
+   "name": "Shadow Steel",
+   "area": "Materials"
+  },
+  {
+   "id": "create:shadow_steel_casing",
+   "name": "Shadow Casing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:shaft",
+   "name": "Shaft",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:shopping_list",
+   "name": "Shopping List",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:small_andesite_brick_slab",
+   "name": "Small Andesite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_brick_stairs",
+   "name": "Small Andesite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_brick_wall",
+   "name": "Small Andesite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_andesite_bricks",
+   "name": "Small Andesite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_slab",
+   "name": "Small Asurine Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_stairs",
+   "name": "Small Asurine Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_brick_wall",
+   "name": "Small Asurine Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_asurine_bricks",
+   "name": "Small Asurine Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_brick_slab",
+   "name": "Small Calcite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_brick_stairs",
+   "name": "Small Calcite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_brick_wall",
+   "name": "Small Calcite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_calcite_bricks",
+   "name": "Small Calcite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_slab",
+   "name": "Small Crimsite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_stairs",
+   "name": "Small Crimsite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_brick_wall",
+   "name": "Small Crimsite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_crimsite_bricks",
+   "name": "Small Crimsite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_slab",
+   "name": "Small Deepslate Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_stairs",
+   "name": "Small Deepslate Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_brick_wall",
+   "name": "Small Deepslate Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_deepslate_bricks",
+   "name": "Small Deepslate Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_slab",
+   "name": "Small Diorite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_stairs",
+   "name": "Small Diorite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_brick_wall",
+   "name": "Small Diorite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_diorite_bricks",
+   "name": "Small Diorite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_slab",
+   "name": "Small Dripstone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_stairs",
+   "name": "Small Dripstone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_brick_wall",
+   "name": "Small Dripstone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_dripstone_bricks",
+   "name": "Small Dripstone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_slab",
+   "name": "Small Granite Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_stairs",
+   "name": "Small Granite Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_brick_wall",
+   "name": "Small Granite Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_granite_bricks",
+   "name": "Small Granite Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_slab",
+   "name": "Small Limestone Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_stairs",
+   "name": "Small Limestone Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_brick_wall",
+   "name": "Small Limestone Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_limestone_bricks",
+   "name": "Small Limestone Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_slab",
+   "name": "Small Ochrum Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_stairs",
+   "name": "Small Ochrum Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_brick_wall",
+   "name": "Small Ochrum Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_ochrum_bricks",
+   "name": "Small Ochrum Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_rose_quartz_tiles",
+   "name": "Small Rose Quartz Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_slab",
+   "name": "Small Scorchia Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_stairs",
+   "name": "Small Scorchia Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_brick_wall",
+   "name": "Small Scorchia Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scorchia_bricks",
+   "name": "Small Scorchia Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_slab",
+   "name": "Small Scoria Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_stairs",
+   "name": "Small Scoria Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_brick_wall",
+   "name": "Small Scoria Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_scoria_bricks",
+   "name": "Small Scoria Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_slab",
+   "name": "Small Tuff Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_stairs",
+   "name": "Small Tuff Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_brick_wall",
+   "name": "Small Tuff Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_tuff_bricks",
+   "name": "Small Tuff Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_slab",
+   "name": "Small Veridium Brick Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_stairs",
+   "name": "Small Veridium Brick Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_brick_wall",
+   "name": "Small Veridium Brick Wall",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:small_veridium_bricks",
+   "name": "Small Veridium Bricks",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:smart_chute",
+   "name": "Smart Chute",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:smart_fluid_pipe",
+   "name": "Smart Fluid Pipe",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:speedometer",
+   "name": "Speedometer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:spout",
+   "name": "Spout",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:spruce_window",
+   "name": "Spruce Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:spruce_window_pane",
+   "name": "Spruce Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:steam_engine",
+   "name": "Steam Engine",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:steam_whistle",
+   "name": "Steam Whistle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:sticker",
+   "name": "Sticker",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:sticky_mechanical_piston",
+   "name": "Sticky Mechanical Piston",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:stock_link",
+   "name": "Stock Link",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stock_ticker",
+   "name": "Stock Ticker",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stockpile_switch",
+   "name": "Threshold Switch",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:stressometer",
+   "name": "Stressometer",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:sturdy_sheet",
+   "name": "Sturdy Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:super_glue",
+   "name": "Super Glue",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:sweet_roll",
+   "name": "Sweet Roll",
+   "area": "Materials"
+  },
+  {
+   "id": "create:tiled_glass",
+   "name": "Tiled Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:tiled_glass_pane",
+   "name": "Tiled Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:track",
+   "name": "Train Track",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_observer",
+   "name": "Train Observer",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_signal",
+   "name": "Train Signal",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:track_station",
+   "name": "Train Station",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:train_door",
+   "name": "Train Door",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:train_trapdoor",
+   "name": "Train Trapdoor",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:transmitter",
+   "name": "Transmitter",
+   "area": "Materials"
+  },
+  {
+   "id": "create:tree_fertilizer",
+   "name": "Tree Fertilizer",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:tuff_pillar",
+   "name": "Tuff Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:turntable",
+   "name": "Turntable",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:unprocessed_obsidian_sheet",
+   "name": "Unprocessed Obsidian Sheet",
+   "area": "Materials"
+  },
+  {
+   "id": "create:veridium",
+   "name": "Veridium",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:veridium_pillar",
+   "name": "Veridium Pillar",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:vertical_framed_glass",
+   "name": "Vertical Framed Glass",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:vertical_framed_glass_pane",
+   "name": "Vertical Framed Glass Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:vertical_gearbox",
+   "name": "Vertical Gearbox",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:wand_of_symmetry",
+   "name": "Wand Of Symmetry",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:warped_window",
+   "name": "Warped Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:warped_window_pane",
+   "name": "Warped Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:water_wheel",
+   "name": "Water Wheel",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:waxed_copper_shingle_slab",
+   "name": "Waxed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_shingle_stairs",
+   "name": "Waxed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_shingles",
+   "name": "Waxed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tile_slab",
+   "name": "Waxed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tile_stairs",
+   "name": "Waxed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_copper_tiles",
+   "name": "Waxed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingle_slab",
+   "name": "Waxed Exposed Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingle_stairs",
+   "name": "Waxed Exposed Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_shingles",
+   "name": "Waxed Exposed Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tile_slab",
+   "name": "Waxed Exposed Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tile_stairs",
+   "name": "Waxed Exposed Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_exposed_copper_tiles",
+   "name": "Waxed Exposed Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingle_slab",
+   "name": "Waxed Oxidized Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingle_stairs",
+   "name": "Waxed Oxidized Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_shingles",
+   "name": "Waxed Oxidized Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tile_slab",
+   "name": "Waxed Oxidized Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tile_stairs",
+   "name": "Waxed Oxidized Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_oxidized_copper_tiles",
+   "name": "Waxed Oxidized Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingle_slab",
+   "name": "Waxed Weathered Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingle_stairs",
+   "name": "Waxed Weathered Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_shingles",
+   "name": "Waxed Weathered Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tile_slab",
+   "name": "Waxed Weathered Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tile_stairs",
+   "name": "Waxed Weathered Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:waxed_weathered_copper_tiles",
+   "name": "Waxed Weathered Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingle_slab",
+   "name": "Weathered Copper Shingle Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingle_stairs",
+   "name": "Weathered Copper Shingle Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_shingles",
+   "name": "Weathered Copper Shingles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tile_slab",
+   "name": "Weathered Copper Tile Slab",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tile_stairs",
+   "name": "Weathered Copper Tile Stairs",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_copper_tiles",
+   "name": "Weathered Copper Tiles",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_block",
+   "name": "Block of Weathered Iron",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_window",
+   "name": "Weathered Iron Window",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weathered_iron_window_pane",
+   "name": "Weathered Iron Window Pane",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:weighted_ejector",
+   "name": "Weighted Ejector",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:wheat_flour",
+   "name": "Wheat Flour",
+   "area": "Materials"
+  },
+  {
+   "id": "create:whisk",
+   "name": "Whisk",
+   "area": "Materials"
+  },
+  {
+   "id": "create:white_postbox",
+   "name": "White Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:white_sail",
+   "name": "Windmill Sail",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:white_seat",
+   "name": "White Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:white_table_cloth",
+   "name": "White Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:white_toolbox",
+   "name": "White Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:white_valve_handle",
+   "name": "White Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:windmill_bearing",
+   "name": "Windmill Bearing",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:wooden_bracket",
+   "name": "Wooden Bracket",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:wrench",
+   "name": "Wrench",
+   "area": "Kinetics"
+  },
+  {
+   "id": "create:yellow_postbox",
+   "name": "Yellow Postbox",
+   "area": "Logistics"
+  },
+  {
+   "id": "create:yellow_seat",
+   "name": "Yellow Seat",
+   "area": "Contraptions"
+  },
+  {
+   "id": "create:yellow_table_cloth",
+   "name": "Yellow Table Cloth",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:yellow_toolbox",
+   "name": "Yellow Toolbox",
+   "area": "Curiosities"
+  },
+  {
+   "id": "create:yellow_valve_handle",
+   "name": "Yellow Valve Handle",
+   "area": "Fluids"
+  },
+  {
+   "id": "create:zinc_block",
+   "name": "Block of Zinc",
+   "area": "Palettes"
+  },
+  {
+   "id": "create:zinc_ingot",
+   "name": "Zinc Ingot",
+   "area": "Materials"
+  },
+  {
+   "id": "create:zinc_nugget",
+   "name": "Zinc Nugget",
+   "area": "Materials"
+  },
+  {
+   "id": "create:zinc_ore",
+   "name": "Zinc Ore",
+   "area": "Palettes"
+  }
+ ],
+ "block_entities": [
+  {
+   "id": "create:adjustable_chain_gearshift"
+  },
+  {
+   "id": "create:analog_lever"
+  },
+  {
+   "id": "create:andesite_tunnel"
+  },
+  {
+   "id": "create:backtank"
+  },
+  {
+   "id": "create:basin"
+  },
+  {
+   "id": "create:belt"
+  },
+  {
+   "id": "create:blaze_heater"
+  },
+  {
+   "id": "create:bogey"
+  },
+  {
+   "id": "create:brass_tunnel"
+  },
+  {
+   "id": "create:cart_assembler"
+  },
+  {
+   "id": "create:chain_conveyor"
+  },
+  {
+   "id": "create:chassis"
+  },
+  {
+   "id": "create:chute"
+  },
+  {
+   "id": "create:clipboard"
+  },
+  {
+   "id": "create:clockwork_bearing"
+  },
+  {
+   "id": "create:clutch"
+  },
+  {
+   "id": "create:content_observer"
+  },
+  {
+   "id": "create:contraption_controls"
+  },
+  {
+   "id": "create:copycat"
+  },
+  {
+   "id": "create:creative_crate"
+  },
+  {
+   "id": "create:creative_fluid_tank"
+  },
+  {
+   "id": "create:crushing_wheel"
+  },
+  {
+   "id": "create:crushing_wheel_controller"
+  },
+  {
+   "id": "create:cuckoo_clock"
+  },
+  {
+   "id": "create:cursed_bell"
+  },
+  {
+   "id": "create:deployer"
+  },
+  {
+   "id": "create:depot"
+  },
+  {
+   "id": "create:desk_bell"
+  },
+  {
+   "id": "create:display_link"
+  },
+  {
+   "id": "create:drill"
+  },
+  {
+   "id": "create:elevator_contact"
+  },
+  {
+   "id": "create:elevator_pulley"
+  },
+  {
+   "id": "create:encased_cogwheel"
+  },
+  {
+   "id": "create:encased_fan"
+  },
+  {
+   "id": "create:encased_fluid_pipe"
+  },
+  {
+   "id": "create:encased_large_cogwheel"
+  },
+  {
+   "id": "create:encased_shaft"
+  },
+  {
+   "id": "create:factory_panel"
+  },
+  {
+   "id": "create:fake_track"
+  },
+  {
+   "id": "create:flap_display"
+  },
+  {
+   "id": "create:fluid_pipe"
+  },
+  {
+   "id": "create:fluid_tank"
+  },
+  {
+   "id": "create:fluid_valve"
+  },
+  {
+   "id": "create:flywheel"
+  },
+  {
+   "id": "create:funnel"
+  },
+  {
+   "id": "create:gantry_pinion"
+  },
+  {
+   "id": "create:gantry_shaft"
+  },
+  {
+   "id": "create:gearbox"
+  },
+  {
+   "id": "create:gearshift"
+  },
+  {
+   "id": "create:glass_fluid_pipe"
+  },
+  {
+   "id": "create:hand_crank"
+  },
+  {
+   "id": "create:harvester"
+  },
+  {
+   "id": "create:hose_pulley"
+  },
+  {
+   "id": "create:item_drain"
+  },
+  {
+   "id": "create:item_hatch"
+  },
+  {
+   "id": "create:item_vault"
+  },
+  {
+   "id": "create:large_water_wheel"
+  },
+  {
+   "id": "create:lectern_controller"
+  },
+  {
+   "id": "create:mechanical_arm"
+  },
+  {
+   "id": "create:mechanical_bearing"
+  },
+  {
+   "id": "create:mechanical_crafter"
+  },
+  {
+   "id": "create:mechanical_mixer"
+  },
+  {
+   "id": "create:mechanical_piston"
+  },
+  {
+   "id": "create:mechanical_press"
+  },
+  {
+   "id": "create:mechanical_pump"
+  },
+  {
+   "id": "create:mechanical_roller"
+  },
+  {
+   "id": "create:millstone"
+  },
+  {
+   "id": "create:motor"
+  },
+  {
+   "id": "create:nixie_tube"
+  },
+  {
+   "id": "create:nozzle"
+  },
+  {
+   "id": "create:package_frogport"
+  },
+  {
+   "id": "create:package_postbox"
+  },
+  {
+   "id": "create:packager"
+  },
+  {
+   "id": "create:packager_link"
+  },
+  {
+   "id": "create:peculiar_bell"
+  },
+  {
+   "id": "create:placard"
+  },
+  {
+   "id": "create:portable_fluid_interface"
+  },
+  {
+   "id": "create:portable_storage_interface"
+  },
+  {
+   "id": "create:powered_shaft"
+  },
+  {
+   "id": "create:pulse_extender"
+  },
+  {
+   "id": "create:pulse_repeater"
+  },
+  {
+   "id": "create:pulse_timer"
+  },
+  {
+   "id": "create:redstone_link"
+  },
+  {
+   "id": "create:redstone_requester"
+  },
+  {
+   "id": "create:repackager"
+  },
+  {
+   "id": "create:rope_pulley"
+  },
+  {
+   "id": "create:rotation_speed_controller"
+  },
+  {
+   "id": "create:saw"
+  },
+  {
+   "id": "create:schematic_table"
+  },
+  {
+   "id": "create:schematicannon"
+  },
+  {
+   "id": "create:sequenced_gearshift"
+  },
+  {
+   "id": "create:simple_kinetic"
+  },
+  {
+   "id": "create:sliding_door"
+  },
+  {
+   "id": "create:smart_chute"
+  },
+  {
+   "id": "create:smart_fluid_pipe"
+  },
+  {
+   "id": "create:speedometer"
+  },
+  {
+   "id": "create:spout"
+  },
+  {
+   "id": "create:steam_engine"
+  },
+  {
+   "id": "create:steam_whistle"
+  },
+  {
+   "id": "create:sticker"
+  },
+  {
+   "id": "create:stock_ticker"
+  },
+  {
+   "id": "create:stockpile_switch"
+  },
+  {
+   "id": "create:stressometer"
+  },
+  {
+   "id": "create:table_cloth"
+  },
+  {
+   "id": "create:toolbox"
+  },
+  {
+   "id": "create:track"
+  },
+  {
+   "id": "create:track_observer"
+  },
+  {
+   "id": "create:track_signal"
+  },
+  {
+   "id": "create:track_station"
+  },
+  {
+   "id": "create:turntable"
+  },
+  {
+   "id": "create:valve_handle"
+  },
+  {
+   "id": "create:water_wheel"
+  },
+  {
+   "id": "create:weighted_ejector"
+  },
+  {
+   "id": "create:windmill_bearing"
+  }
+ ],
+ "entity_types": [
+  {
+   "id": "create:carriage_contraption"
+  },
+  {
+   "id": "create:contraption"
+  },
+  {
+   "id": "create:crafting_blueprint"
+  },
+  {
+   "id": "create:gantry_contraption"
+  },
+  {
+   "id": "create:package"
+  },
+  {
+   "id": "create:potato_projectile"
+  },
+  {
+   "id": "create:seat"
+  },
+  {
+   "id": "create:stationary_contraption"
+  },
+  {
+   "id": "create:super_glue"
+  }
+ ],
+ "menu_types": [
+  {
+   "id": "create:attribute_filter"
+  },
+  {
+   "id": "create:crafting_blueprint"
+  },
+  {
+   "id": "create:factory_panel_set_item"
+  },
+  {
+   "id": "create:filter"
+  },
+  {
+   "id": "create:linked_controller"
+  },
+  {
+   "id": "create:package_filter"
+  },
+  {
+   "id": "create:package_port"
+  },
+  {
+   "id": "create:redstone_requester"
+  },
+  {
+   "id": "create:schedule"
+  },
+  {
+   "id": "create:schematic_table"
+  },
+  {
+   "id": "create:schematicannon"
+  },
+  {
+   "id": "create:stock_keeper_category"
+  },
+  {
+   "id": "create:stock_keeper_request"
+  },
+  {
+   "id": "create:toolbox"
+  }
+ ],
+ "fluids": [
+  {
+   "id": "create:chocolate"
+  },
+  {
+   "id": "create:honey"
+  },
+  {
+   "id": "create:potion"
+  },
+  {
+   "id": "create:tea"
+  }
+ ],
+ "display_sources": [
+  {
+   "id": "create:accumulate_items"
+  },
+  {
+   "id": "create:boiler"
+  },
+  {
+   "id": "create:computer"
+  },
+  {
+   "id": "create:count_fluids"
+  },
+  {
+   "id": "create:count_items"
+  },
+  {
+   "id": "create:current_floor"
+  },
+  {
+   "id": "create:death_count"
+  },
+  {
+   "id": "create:enchant_power"
+  },
+  {
+   "id": "create:entity_name"
+  },
+  {
+   "id": "create:fill_level"
+  },
+  {
+   "id": "create:gauge_status"
+  },
+  {
+   "id": "create:item_names"
+  },
+  {
+   "id": "create:item_throughput"
+  },
+  {
+   "id": "create:kinetic_speed"
+  },
+  {
+   "id": "create:kinetic_stress"
+  },
+  {
+   "id": "create:list_fluids"
+  },
+  {
+   "id": "create:list_items"
+  },
+  {
+   "id": "create:nixie_tube"
+  },
+  {
+   "id": "create:observed_train_name"
+  },
+  {
+   "id": "create:read_package_address"
+  },
+  {
+   "id": "create:redstone_power"
+  },
+  {
+   "id": "create:scoreboard"
+  },
+  {
+   "id": "create:station_summary"
+  },
+  {
+   "id": "create:stopwatch"
+  },
+  {
+   "id": "create:time_of_day"
+  },
+  {
+   "id": "create:train_status"
+  }
+ ],
+ "display_targets": [
+  {
+   "id": "create:display_board"
+  },
+  {
+   "id": "create:lectern"
+  },
+  {
+   "id": "create:nixie_tube"
+  },
+  {
+   "id": "create:sign"
+  }
+ ],
+ "recipe_types": [
+  {
+   "id": "create:conversion"
+  },
+  {
+   "id": "create:crushing"
+  },
+  {
+   "id": "create:cutting"
+  },
+  {
+   "id": "create:milling"
+  },
+  {
+   "id": "create:basin"
+  },
+  {
+   "id": "create:mixing"
+  },
+  {
+   "id": "create:compacting"
+  },
+  {
+   "id": "create:pressing"
+  },
+  {
+   "id": "create:sandpaper_polishing"
+  },
+  {
+   "id": "create:splashing"
+  },
+  {
+   "id": "create:haunting"
+  },
+  {
+   "id": "create:deploying"
+  },
+  {
+   "id": "create:filling"
+  },
+  {
+   "id": "create:emptying"
+  },
+  {
+   "id": "create:item_application"
+  },
+  {
+   "id": "create:mechanical_crafting"
+  },
+  {
+   "id": "create:sequenced_assembly"
+  },
+  {
+   "id": "create:toolbox_dyeing"
+  },
+  {
+   "id": "create:item_copying"
+  }
+ ]
+}

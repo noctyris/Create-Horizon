@@ -1,0 +1,1593 @@
+# Checklist de couverture — Create 6.0.10
+
+Source : Create `mc1.21.1-6.0.10` (`ac0c444d9828`).
+Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en jeu.
+
+## Résumé
+
+| Type | Nombre |
+|---|---:|
+| blocks | 643 |
+| items | 687 |
+| block_entities | 114 |
+| entity_types | 9 |
+| menu_types | 14 |
+| fluids | 4 |
+| display_sources | 26 |
+| display_targets | 4 |
+| recipe_types | 19 |
+
+## Blocs (643)
+
+### Kinetics (42)
+- [ ] `block:create:adjustable_chain_gearshift` — Adjustable Chain Gearshift
+- [ ] `block:create:andesite_encased_cogwheel` — Andesite Encased Cogwheel
+- [ ] `block:create:andesite_encased_large_cogwheel` — Andesite Encased Large Cogwheel
+- [ ] `block:create:andesite_encased_shaft` — Andesite Encased Shaft
+- [ ] `block:create:basin` — Basin
+- [ ] `block:create:belt` — Belt
+- [ ] `block:create:blaze_burner` — Blaze Burner
+- [ ] `block:create:brass_encased_cogwheel` — Brass Encased Cogwheel
+- [ ] `block:create:brass_encased_large_cogwheel` — Brass Encased Large Cogwheel
+- [ ] `block:create:brass_encased_shaft` — Brass Encased Shaft
+- [ ] `block:create:chain_conveyor` — Chain Conveyor
+- [ ] `block:create:chute` — Chute
+- [ ] `block:create:clutch` — Clutch
+- [ ] `block:create:cogwheel` — Cogwheel
+- [ ] `block:create:creative_motor` — Creative Motor
+- [ ] `block:create:crushing_wheel` — Crushing Wheel
+- [ ] `block:create:crushing_wheel_controller` — Crushing Wheel Controller
+- [ ] `block:create:cuckoo_clock` — Cuckoo Clock
+- [ ] `block:create:depot` — Depot
+- [ ] `block:create:encased_chain_drive` — Encased Chain Drive
+- [ ] `block:create:encased_fan` — Encased Fan
+- [ ] `block:create:gearbox` — Gearbox
+- [ ] `block:create:gearshift` — Gearshift
+- [ ] `block:create:hand_crank` — Hand Crank
+- [ ] `block:create:large_cogwheel` — Large Cogwheel
+- [ ] `block:create:large_water_wheel` — Large Water Wheel
+- [ ] `block:create:lit_blaze_burner` — Lit Blaze Burner
+- [ ] `block:create:mechanical_mixer` — Mechanical Mixer
+- [ ] `block:create:mechanical_press` — Mechanical Press
+- [ ] `block:create:metal_bracket` — Metal Bracket
+- [ ] `block:create:millstone` — Millstone
+- [ ] `block:create:mysterious_cuckoo_clock` — Cuckoo Clock
+- [ ] `block:create:nozzle` — Nozzle
+- [ ] `block:create:shaft` — Shaft
+- [ ] `block:create:smart_chute` — Smart Chute
+- [ ] `block:create:speedometer` — Speedometer
+- [ ] `block:create:stressometer` — Stressometer
+- [ ] `block:create:turntable` — Turntable
+- [ ] `block:create:water_wheel` — Water Wheel
+- [ ] `block:create:water_wheel_structure` — Large Water Wheel
+- [ ] `block:create:weighted_ejector` — Weighted Ejector
+- [ ] `block:create:wooden_bracket` — Wooden Bracket
+
+### Logistics (75)
+- [ ] `block:create:analog_lever` — Analog Lever
+- [ ] `block:create:andesite_belt_funnel` — Andesite Belt Funnel
+- [ ] `block:create:andesite_funnel` — Andesite Funnel
+- [ ] `block:create:andesite_table_cloth` — Andesite Table Cover
+- [ ] `block:create:andesite_tunnel` — Andesite Tunnel
+- [ ] `block:create:black_nixie_tube` — Black Nixie Tube
+- [ ] `block:create:black_postbox` — Black Postbox
+- [ ] `block:create:blue_nixie_tube` — Blue Nixie Tube
+- [ ] `block:create:blue_postbox` — Blue Postbox
+- [ ] `block:create:brass_belt_funnel` — Brass Belt Funnel
+- [ ] `block:create:brass_funnel` — Brass Funnel
+- [ ] `block:create:brass_table_cloth` — Brass Table Cover
+- [ ] `block:create:brass_tunnel` — Brass Tunnel
+- [ ] `block:create:brown_nixie_tube` — Brown Nixie Tube
+- [ ] `block:create:brown_postbox` — Brown Postbox
+- [ ] `block:create:content_observer` — Smart Observer
+- [ ] `block:create:controls` — Train Controls
+- [ ] `block:create:copper_table_cloth` — Copper Table Cover
+- [ ] `block:create:creative_crate` — Creative Crate
+- [ ] `block:create:cyan_nixie_tube` — Cyan Nixie Tube
+- [ ] `block:create:cyan_postbox` — Cyan Postbox
+- [ ] `block:create:display_board` — Display Board
+- [ ] `block:create:display_link` — Display Link
+- [ ] `block:create:factory_gauge` — Factory Gauge
+- [ ] `block:create:fake_track` — Track Marker for Maps
+- [ ] `block:create:gray_nixie_tube` — Gray Nixie Tube
+- [ ] `block:create:gray_postbox` — Gray Postbox
+- [ ] `block:create:green_nixie_tube` — Green Nixie Tube
+- [ ] `block:create:green_postbox` — Green Postbox
+- [ ] `block:create:item_hatch` — Item Hatch
+- [ ] `block:create:item_vault` — Item Vault
+- [ ] `block:create:large_bogey` — Large Bogey
+- [ ] `block:create:lectern_controller` — Lectern Controller
+- [ ] `block:create:light_blue_nixie_tube` — Light Blue Nixie Tube
+- [ ] `block:create:light_blue_postbox` — Light Blue Postbox
+- [ ] `block:create:light_gray_nixie_tube` — Light Gray Nixie Tube
+- [ ] `block:create:light_gray_postbox` — Light Gray Postbox
+- [ ] `block:create:lime_nixie_tube` — Lime Nixie Tube
+- [ ] `block:create:lime_postbox` — Lime Postbox
+- [ ] `block:create:magenta_nixie_tube` — Magenta Nixie Tube
+- [ ] `block:create:magenta_postbox` — Magenta Postbox
+- [ ] `block:create:mechanical_arm` — Mechanical Arm
+- [ ] `block:create:nixie_tube` — Nixie Tube
+- [ ] `block:create:orange_postbox` — Orange Postbox
+- [ ] `block:create:package_frogport` — Package Frogport
+- [ ] `block:create:packager` — Packager
+- [ ] `block:create:pink_nixie_tube` — Pink Nixie Tube
+- [ ] `block:create:pink_postbox` — Pink Postbox
+- [ ] `block:create:placard` — Placard
+- [ ] `block:create:powered_latch` — Powered Latch
+- [ ] `block:create:powered_toggle_latch` — Powered Toggle Latch
+- [ ] `block:create:pulse_extender` — Pulse Extender
+- [ ] `block:create:pulse_repeater` — Pulse Repeater
+- [ ] `block:create:pulse_timer` — Pulse Timer
+- [ ] `block:create:purple_nixie_tube` — Purple Nixie Tube
+- [ ] `block:create:purple_postbox` — Purple Postbox
+- [ ] `block:create:railway_casing` — Train Casing
+- [ ] `block:create:red_nixie_tube` — Red Nixie Tube
+- [ ] `block:create:red_postbox` — Red Postbox
+- [ ] `block:create:redstone_link` — Redstone Link
+- [ ] `block:create:redstone_requester` — Redstone Requester
+- [ ] `block:create:repackager` — Re-Packager
+- [ ] `block:create:rose_quartz_lamp` — Rose Quartz Lamp
+- [ ] `block:create:small_bogey` — Small Bogey
+- [ ] `block:create:stock_link` — Stock Link
+- [ ] `block:create:stock_ticker` — Stock Ticker
+- [ ] `block:create:stockpile_switch` — Threshold Switch
+- [ ] `block:create:track` — Train Track
+- [ ] `block:create:track_observer` — Train Observer
+- [ ] `block:create:track_signal` — Train Signal
+- [ ] `block:create:track_station` — Train Station
+- [ ] `block:create:white_nixie_tube` — White Nixie Tube
+- [ ] `block:create:white_postbox` — White Postbox
+- [ ] `block:create:yellow_nixie_tube` — Yellow Nixie Tube
+- [ ] `block:create:yellow_postbox` — Yellow Postbox
+
+### Fluids (33)
+- [ ] `block:create:black_valve_handle` — Black Valve Handle
+- [ ] `block:create:blue_valve_handle` — Blue Valve Handle
+- [ ] `block:create:brown_valve_handle` — Brown Valve Handle
+- [ ] `block:create:copper_valve_handle` — Copper Valve Handle
+- [ ] `block:create:creative_fluid_tank` — Creative Fluid Tank
+- [ ] `block:create:cyan_valve_handle` — Cyan Valve Handle
+- [ ] `block:create:encased_fluid_pipe` — Encased Fluid Pipe
+- [ ] `block:create:fluid_pipe` — Fluid Pipe
+- [ ] `block:create:fluid_tank` — Fluid Tank
+- [ ] `block:create:fluid_valve` — Fluid Valve
+- [ ] `block:create:glass_fluid_pipe` — Glass Fluid Pipe
+- [ ] `block:create:gray_valve_handle` — Gray Valve Handle
+- [ ] `block:create:green_valve_handle` — Green Valve Handle
+- [ ] `block:create:hose_pulley` — Hose Pulley
+- [ ] `block:create:item_drain` — Item Drain
+- [ ] `block:create:light_blue_valve_handle` — Light Blue Valve Handle
+- [ ] `block:create:light_gray_valve_handle` — Light Gray Valve Handle
+- [ ] `block:create:lime_valve_handle` — Lime Valve Handle
+- [ ] `block:create:magenta_valve_handle` — Magenta Valve Handle
+- [ ] `block:create:mechanical_pump` — Mechanical Pump
+- [ ] `block:create:orange_valve_handle` — Orange Valve Handle
+- [ ] `block:create:pink_valve_handle` — Pink Valve Handle
+- [ ] `block:create:portable_fluid_interface` — Portable Fluid Interface
+- [ ] `block:create:powered_shaft` — Powered Shaft
+- [ ] `block:create:purple_valve_handle` — Purple Valve Handle
+- [ ] `block:create:red_valve_handle` — Red Valve Handle
+- [ ] `block:create:smart_fluid_pipe` — Smart Fluid Pipe
+- [ ] `block:create:spout` — Spout
+- [ ] `block:create:steam_engine` — Steam Engine
+- [ ] `block:create:steam_whistle` — Steam Whistle
+- [ ] `block:create:steam_whistle_extension` — Steam Whistle Extension
+- [ ] `block:create:white_valve_handle` — White Valve Handle
+- [ ] `block:create:yellow_valve_handle` — Yellow Valve Handle
+
+### Contraptions (72)
+- [ ] `block:create:andesite_casing` — Andesite Casing
+- [ ] `block:create:black_sail` — Black Sail
+- [ ] `block:create:black_seat` — Black Seat
+- [ ] `block:create:blue_sail` — Blue Sail
+- [ ] `block:create:blue_seat` — Blue Seat
+- [ ] `block:create:brass_casing` — Brass Casing
+- [ ] `block:create:brown_sail` — Brown Sail
+- [ ] `block:create:brown_seat` — Brown Seat
+- [ ] `block:create:cart_assembler` — Cart Assembler
+- [ ] `block:create:clockwork_bearing` — Clockwork Bearing
+- [ ] `block:create:contraption_controls` — Contraption Controls
+- [ ] `block:create:controller_rail` — Controller Rail
+- [ ] `block:create:copper_casing` — Copper Casing
+- [ ] `block:create:cyan_sail` — Cyan Sail
+- [ ] `block:create:cyan_seat` — Cyan Seat
+- [ ] `block:create:deployer` — Deployer
+- [ ] `block:create:elevator_contact` — Elevator Contact
+- [ ] `block:create:elevator_pulley` — Elevator Pulley
+- [ ] `block:create:flywheel` — Flywheel
+- [ ] `block:create:gantry_carriage` — Gantry Carriage
+- [ ] `block:create:gantry_shaft` — Gantry Shaft
+- [ ] `block:create:gray_sail` — Gray Sail
+- [ ] `block:create:gray_seat` — Gray Seat
+- [ ] `block:create:green_sail` — Green Sail
+- [ ] `block:create:green_seat` — Green Seat
+- [ ] `block:create:light_blue_sail` — Light Blue Sail
+- [ ] `block:create:light_blue_seat` — Light Blue Seat
+- [ ] `block:create:light_gray_sail` — Light Gray Sail
+- [ ] `block:create:light_gray_seat` — Light Gray Seat
+- [ ] `block:create:lime_sail` — Lime Sail
+- [ ] `block:create:lime_seat` — Lime Seat
+- [ ] `block:create:linear_chassis` — Linear Chassis
+- [ ] `block:create:magenta_sail` — Magenta Sail
+- [ ] `block:create:magenta_seat` — Magenta Seat
+- [ ] `block:create:mechanical_bearing` — Mechanical Bearing
+- [ ] `block:create:mechanical_crafter` — Mechanical Crafter
+- [ ] `block:create:mechanical_drill` — Mechanical Drill
+- [ ] `block:create:mechanical_harvester` — Mechanical Harvester
+- [ ] `block:create:mechanical_piston` — Mechanical Piston
+- [ ] `block:create:mechanical_piston_head` — Mechanical Piston Head
+- [ ] `block:create:mechanical_plough` — Mechanical Plough
+- [ ] `block:create:mechanical_roller` — Mechanical Roller
+- [ ] `block:create:mechanical_saw` — Mechanical Saw
+- [ ] `block:create:minecart_anchor` — Minecart Anchor
+- [ ] `block:create:orange_sail` — Orange Sail
+- [ ] `block:create:orange_seat` — Orange Seat
+- [ ] `block:create:pink_sail` — Pink Sail
+- [ ] `block:create:pink_seat` — Pink Seat
+- [ ] `block:create:piston_extension_pole` — Piston Extension Pole
+- [ ] `block:create:portable_storage_interface` — Portable Storage Interface
+- [ ] `block:create:pulley_magnet` — Pulley Magnet
+- [ ] `block:create:purple_sail` — Purple Sail
+- [ ] `block:create:purple_seat` — Purple Seat
+- [ ] `block:create:radial_chassis` — Radial Chassis
+- [ ] `block:create:red_sail` — Red Sail
+- [ ] `block:create:red_seat` — Red Seat
+- [ ] `block:create:redstone_contact` — Redstone Contact
+- [ ] `block:create:refined_radiance_casing` — Radiant Casing
+- [ ] `block:create:rope` — Rope
+- [ ] `block:create:rope_pulley` — Rope Pulley
+- [ ] `block:create:rotation_speed_controller` — Rotation Speed Controller
+- [ ] `block:create:sail_frame` — Windmill Sail Frame
+- [ ] `block:create:secondary_linear_chassis` — Secondary Linear Chassis
+- [ ] `block:create:sequenced_gearshift` — Sequenced Gearshift
+- [ ] `block:create:shadow_steel_casing` — Shadow Casing
+- [ ] `block:create:sticker` — Sticker
+- [ ] `block:create:sticky_mechanical_piston` — Sticky Mechanical Piston
+- [ ] `block:create:white_sail` — Windmill Sail
+- [ ] `block:create:white_seat` — White Seat
+- [ ] `block:create:windmill_bearing` — Windmill Bearing
+- [ ] `block:create:yellow_sail` — Yellow Sail
+- [ ] `block:create:yellow_seat` — Yellow Seat
+
+### Schematics (2)
+- [ ] `block:create:schematic_table` — Schematic Table
+- [ ] `block:create:schematicannon` — Schematicannon
+
+### Curiosities (22)
+- [ ] `block:create:black_toolbox` — Black Toolbox
+- [ ] `block:create:blue_toolbox` — Blue Toolbox
+- [ ] `block:create:brown_toolbox` — Brown Toolbox
+- [ ] `block:create:clipboard` — Clipboard
+- [ ] `block:create:copper_backtank` — Copper Backtank
+- [ ] `block:create:cyan_toolbox` — Cyan Toolbox
+- [ ] `block:create:desk_bell` — Desk Bell
+- [ ] `block:create:gray_toolbox` — Gray Toolbox
+- [ ] `block:create:green_toolbox` — Green Toolbox
+- [ ] `block:create:haunted_bell` — Haunted Bell
+- [ ] `block:create:light_blue_toolbox` — Light Blue Toolbox
+- [ ] `block:create:light_gray_toolbox` — Light Gray Toolbox
+- [ ] `block:create:lime_toolbox` — Lime Toolbox
+- [ ] `block:create:magenta_toolbox` — Magenta Toolbox
+- [ ] `block:create:netherite_backtank` — Netherite Backtank
+- [ ] `block:create:orange_toolbox` — Orange Toolbox
+- [ ] `block:create:peculiar_bell` — Peculiar Bell
+- [ ] `block:create:pink_toolbox` — Pink Toolbox
+- [ ] `block:create:purple_toolbox` — Purple Toolbox
+- [ ] `block:create:red_toolbox` — Red Toolbox
+- [ ] `block:create:white_toolbox` — White Toolbox
+- [ ] `block:create:yellow_toolbox` — Yellow Toolbox
+
+### Palettes (397)
+- [ ] `block:create:acacia_window` — Acacia Window
+- [ ] `block:create:acacia_window_pane` — Acacia Window Pane
+- [ ] `block:create:andesite_alloy_block` — Block of Andesite Alloy
+- [ ] `block:create:andesite_bars` — Andesite Bars
+- [ ] `block:create:andesite_door` — Andesite Door
+- [ ] `block:create:andesite_ladder` — Andesite Ladder
+- [ ] `block:create:andesite_pillar` — Andesite Pillar
+- [ ] `block:create:andesite_scaffolding` — Andesite Scaffolding
+- [ ] `block:create:asurine` — Asurine
+- [ ] `block:create:asurine_pillar` — Asurine Pillar
+- [ ] `block:create:bamboo_window` — Bamboo Window
+- [ ] `block:create:bamboo_window_pane` — Bamboo Window Pane
+- [ ] `block:create:birch_window` — Birch Window
+- [ ] `block:create:birch_window_pane` — Birch Window Pane
+- [ ] `block:create:black_table_cloth` — Black Table Cloth
+- [ ] `block:create:blue_table_cloth` — Blue Table Cloth
+- [ ] `block:create:bound_cardboard_block` — Bound Block of Cardboard
+- [ ] `block:create:brass_bars` — Brass Bars
+- [ ] `block:create:brass_block` — Block of Brass
+- [ ] `block:create:brass_door` — Brass Door
+- [ ] `block:create:brass_ladder` — Brass Ladder
+- [ ] `block:create:brass_scaffolding` — Brass Scaffolding
+- [ ] `block:create:brown_table_cloth` — Brown Table Cloth
+- [ ] `block:create:calcite_pillar` — Calcite Pillar
+- [ ] `block:create:cardboard_block` — Block of Cardboard
+- [ ] `block:create:cherry_window` — Cherry Window
+- [ ] `block:create:cherry_window_pane` — Cherry Window Pane
+- [ ] `block:create:chocolate` — Chocolate
+- [ ] `block:create:copper_bars` — Copper Bars
+- [ ] `block:create:copper_door` — Copper Door
+- [ ] `block:create:copper_ladder` — Copper Ladder
+- [ ] `block:create:copper_scaffolding` — Copper Scaffolding
+- [ ] `block:create:copper_shingle_slab` — Copper Shingle Slab
+- [ ] `block:create:copper_shingle_stairs` — Copper Shingle Stairs
+- [ ] `block:create:copper_shingles` — Copper Shingles
+- [ ] `block:create:copper_tile_slab` — Copper Tile Slab
+- [ ] `block:create:copper_tile_stairs` — Copper Tile Stairs
+- [ ] `block:create:copper_tiles` — Copper Tiles
+- [ ] `block:create:copycat_bars` — Copycat Bars
+- [ ] `block:create:copycat_base` — Copycat Base
+- [ ] `block:create:copycat_panel` — Copycat Panel
+- [ ] `block:create:copycat_step` — Copycat Step
+- [ ] `block:create:crimsite` — Crimsite
+- [ ] `block:create:crimsite_pillar` — Crimsite Pillar
+- [ ] `block:create:crimson_window` — Crimson Window
+- [ ] `block:create:crimson_window_pane` — Crimson Window Pane
+- [ ] `block:create:cut_andesite` — Cut Andesite
+- [ ] `block:create:cut_andesite_brick_slab` — Cut Andesite Brick Slab
+- [ ] `block:create:cut_andesite_brick_stairs` — Cut Andesite Brick Stairs
+- [ ] `block:create:cut_andesite_brick_wall` — Cut Andesite Brick Wall
+- [ ] `block:create:cut_andesite_bricks` — Cut Andesite Bricks
+- [ ] `block:create:cut_andesite_slab` — Cut Andesite Slab
+- [ ] `block:create:cut_andesite_stairs` — Cut Andesite Stairs
+- [ ] `block:create:cut_andesite_wall` — Cut Andesite Wall
+- [ ] `block:create:cut_asurine` — Cut Asurine
+- [ ] `block:create:cut_asurine_brick_slab` — Cut Asurine Brick Slab
+- [ ] `block:create:cut_asurine_brick_stairs` — Cut Asurine Brick Stairs
+- [ ] `block:create:cut_asurine_brick_wall` — Cut Asurine Brick Wall
+- [ ] `block:create:cut_asurine_bricks` — Cut Asurine Bricks
+- [ ] `block:create:cut_asurine_slab` — Cut Asurine Slab
+- [ ] `block:create:cut_asurine_stairs` — Cut Asurine Stairs
+- [ ] `block:create:cut_asurine_wall` — Cut Asurine Wall
+- [ ] `block:create:cut_calcite` — Cut Calcite
+- [ ] `block:create:cut_calcite_brick_slab` — Cut Calcite Brick Slab
+- [ ] `block:create:cut_calcite_brick_stairs` — Cut Calcite Brick Stairs
+- [ ] `block:create:cut_calcite_brick_wall` — Cut Calcite Brick Wall
+- [ ] `block:create:cut_calcite_bricks` — Cut Calcite Bricks
+- [ ] `block:create:cut_calcite_slab` — Cut Calcite Slab
+- [ ] `block:create:cut_calcite_stairs` — Cut Calcite Stairs
+- [ ] `block:create:cut_calcite_wall` — Cut Calcite Wall
+- [ ] `block:create:cut_crimsite` — Cut Crimsite
+- [ ] `block:create:cut_crimsite_brick_slab` — Cut Crimsite Brick Slab
+- [ ] `block:create:cut_crimsite_brick_stairs` — Cut Crimsite Brick Stairs
+- [ ] `block:create:cut_crimsite_brick_wall` — Cut Crimsite Brick Wall
+- [ ] `block:create:cut_crimsite_bricks` — Cut Crimsite Bricks
+- [ ] `block:create:cut_crimsite_slab` — Cut Crimsite Slab
+- [ ] `block:create:cut_crimsite_stairs` — Cut Crimsite Stairs
+- [ ] `block:create:cut_crimsite_wall` — Cut Crimsite Wall
+- [ ] `block:create:cut_deepslate` — Cut Deepslate
+- [ ] `block:create:cut_deepslate_brick_slab` — Cut Deepslate Brick Slab
+- [ ] `block:create:cut_deepslate_brick_stairs` — Cut Deepslate Brick Stairs
+- [ ] `block:create:cut_deepslate_brick_wall` — Cut Deepslate Brick Wall
+- [ ] `block:create:cut_deepslate_bricks` — Cut Deepslate Bricks
+- [ ] `block:create:cut_deepslate_slab` — Cut Deepslate Slab
+- [ ] `block:create:cut_deepslate_stairs` — Cut Deepslate Stairs
+- [ ] `block:create:cut_deepslate_wall` — Cut Deepslate Wall
+- [ ] `block:create:cut_diorite` — Cut Diorite
+- [ ] `block:create:cut_diorite_brick_slab` — Cut Diorite Brick Slab
+- [ ] `block:create:cut_diorite_brick_stairs` — Cut Diorite Brick Stairs
+- [ ] `block:create:cut_diorite_brick_wall` — Cut Diorite Brick Wall
+- [ ] `block:create:cut_diorite_bricks` — Cut Diorite Bricks
+- [ ] `block:create:cut_diorite_slab` — Cut Diorite Slab
+- [ ] `block:create:cut_diorite_stairs` — Cut Diorite Stairs
+- [ ] `block:create:cut_diorite_wall` — Cut Diorite Wall
+- [ ] `block:create:cut_dripstone` — Cut Dripstone
+- [ ] `block:create:cut_dripstone_brick_slab` — Cut Dripstone Brick Slab
+- [ ] `block:create:cut_dripstone_brick_stairs` — Cut Dripstone Brick Stairs
+- [ ] `block:create:cut_dripstone_brick_wall` — Cut Dripstone Brick Wall
+- [ ] `block:create:cut_dripstone_bricks` — Cut Dripstone Bricks
+- [ ] `block:create:cut_dripstone_slab` — Cut Dripstone Slab
+- [ ] `block:create:cut_dripstone_stairs` — Cut Dripstone Stairs
+- [ ] `block:create:cut_dripstone_wall` — Cut Dripstone Wall
+- [ ] `block:create:cut_granite` — Cut Granite
+- [ ] `block:create:cut_granite_brick_slab` — Cut Granite Brick Slab
+- [ ] `block:create:cut_granite_brick_stairs` — Cut Granite Brick Stairs
+- [ ] `block:create:cut_granite_brick_wall` — Cut Granite Brick Wall
+- [ ] `block:create:cut_granite_bricks` — Cut Granite Bricks
+- [ ] `block:create:cut_granite_slab` — Cut Granite Slab
+- [ ] `block:create:cut_granite_stairs` — Cut Granite Stairs
+- [ ] `block:create:cut_granite_wall` — Cut Granite Wall
+- [ ] `block:create:cut_limestone` — Cut Limestone
+- [ ] `block:create:cut_limestone_brick_slab` — Cut Limestone Brick Slab
+- [ ] `block:create:cut_limestone_brick_stairs` — Cut Limestone Brick Stairs
+- [ ] `block:create:cut_limestone_brick_wall` — Cut Limestone Brick Wall
+- [ ] `block:create:cut_limestone_bricks` — Cut Limestone Bricks
+- [ ] `block:create:cut_limestone_slab` — Cut Limestone Slab
+- [ ] `block:create:cut_limestone_stairs` — Cut Limestone Stairs
+- [ ] `block:create:cut_limestone_wall` — Cut Limestone Wall
+- [ ] `block:create:cut_ochrum` — Cut Ochrum
+- [ ] `block:create:cut_ochrum_brick_slab` — Cut Ochrum Brick Slab
+- [ ] `block:create:cut_ochrum_brick_stairs` — Cut Ochrum Brick Stairs
+- [ ] `block:create:cut_ochrum_brick_wall` — Cut Ochrum Brick Wall
+- [ ] `block:create:cut_ochrum_bricks` — Cut Ochrum Bricks
+- [ ] `block:create:cut_ochrum_slab` — Cut Ochrum Slab
+- [ ] `block:create:cut_ochrum_stairs` — Cut Ochrum Stairs
+- [ ] `block:create:cut_ochrum_wall` — Cut Ochrum Wall
+- [ ] `block:create:cut_scorchia` — Cut Scorchia
+- [ ] `block:create:cut_scorchia_brick_slab` — Cut Scorchia Brick Slab
+- [ ] `block:create:cut_scorchia_brick_stairs` — Cut Scorchia Brick Stairs
+- [ ] `block:create:cut_scorchia_brick_wall` — Cut Scorchia Brick Wall
+- [ ] `block:create:cut_scorchia_bricks` — Cut Scorchia Bricks
+- [ ] `block:create:cut_scorchia_slab` — Cut Scorchia Slab
+- [ ] `block:create:cut_scorchia_stairs` — Cut Scorchia Stairs
+- [ ] `block:create:cut_scorchia_wall` — Cut Scorchia Wall
+- [ ] `block:create:cut_scoria` — Cut Scoria
+- [ ] `block:create:cut_scoria_brick_slab` — Cut Scoria Brick Slab
+- [ ] `block:create:cut_scoria_brick_stairs` — Cut Scoria Brick Stairs
+- [ ] `block:create:cut_scoria_brick_wall` — Cut Scoria Brick Wall
+- [ ] `block:create:cut_scoria_bricks` — Cut Scoria Bricks
+- [ ] `block:create:cut_scoria_slab` — Cut Scoria Slab
+- [ ] `block:create:cut_scoria_stairs` — Cut Scoria Stairs
+- [ ] `block:create:cut_scoria_wall` — Cut Scoria Wall
+- [ ] `block:create:cut_tuff` — Cut Tuff
+- [ ] `block:create:cut_tuff_brick_slab` — Cut Tuff Brick Slab
+- [ ] `block:create:cut_tuff_brick_stairs` — Cut Tuff Brick Stairs
+- [ ] `block:create:cut_tuff_brick_wall` — Cut Tuff Brick Wall
+- [ ] `block:create:cut_tuff_bricks` — Cut Tuff Bricks
+- [ ] `block:create:cut_tuff_slab` — Cut Tuff Slab
+- [ ] `block:create:cut_tuff_stairs` — Cut Tuff Stairs
+- [ ] `block:create:cut_tuff_wall` — Cut Tuff Wall
+- [ ] `block:create:cut_veridium` — Cut Veridium
+- [ ] `block:create:cut_veridium_brick_slab` — Cut Veridium Brick Slab
+- [ ] `block:create:cut_veridium_brick_stairs` — Cut Veridium Brick Stairs
+- [ ] `block:create:cut_veridium_brick_wall` — Cut Veridium Brick Wall
+- [ ] `block:create:cut_veridium_bricks` — Cut Veridium Bricks
+- [ ] `block:create:cut_veridium_slab` — Cut Veridium Slab
+- [ ] `block:create:cut_veridium_stairs` — Cut Veridium Stairs
+- [ ] `block:create:cut_veridium_wall` — Cut Veridium Wall
+- [ ] `block:create:cyan_table_cloth` — Cyan Table Cloth
+- [ ] `block:create:dark_oak_window` — Dark Oak Window
+- [ ] `block:create:dark_oak_window_pane` — Dark Oak Window Pane
+- [ ] `block:create:deepslate_pillar` — Deepslate Pillar
+- [ ] `block:create:deepslate_zinc_ore` — Deepslate Zinc Ore
+- [ ] `block:create:diorite_pillar` — Diorite Pillar
+- [ ] `block:create:dripstone_pillar` — Dripstone Pillar
+- [ ] `block:create:experience_block` — Block of Experience
+- [ ] `block:create:exposed_copper_shingle_slab` — Exposed Copper Shingle Slab
+- [ ] `block:create:exposed_copper_shingle_stairs` — Exposed Copper Shingle Stairs
+- [ ] `block:create:exposed_copper_shingles` — Exposed Copper Shingles
+- [ ] `block:create:exposed_copper_tile_slab` — Exposed Copper Tile Slab
+- [ ] `block:create:exposed_copper_tile_stairs` — Exposed Copper Tile Stairs
+- [ ] `block:create:exposed_copper_tiles` — Exposed Copper Tiles
+- [ ] `block:create:framed_glass` — Framed Glass
+- [ ] `block:create:framed_glass_door` — Framed Glass Door
+- [ ] `block:create:framed_glass_pane` — Framed Glass Pane
+- [ ] `block:create:framed_glass_trapdoor` — Framed Glass Trapdoor
+- [ ] `block:create:granite_pillar` — Granite Pillar
+- [ ] `block:create:gray_table_cloth` — Gray Table Cloth
+- [ ] `block:create:green_table_cloth` — Green Table Cloth
+- [ ] `block:create:honey` — Honey
+- [ ] `block:create:horizontal_framed_glass` — Horizontal Framed Glass
+- [ ] `block:create:horizontal_framed_glass_pane` — Horizontal Framed Glass Pane
+- [ ] `block:create:industrial_iron_block` — Block of Industrial Iron
+- [ ] `block:create:industrial_iron_window` — Industrial Iron Window
+- [ ] `block:create:industrial_iron_window_pane` — Industrial Iron Window Pane
+- [ ] `block:create:jungle_window` — Jungle Window
+- [ ] `block:create:jungle_window_pane` — Jungle Window Pane
+- [ ] `block:create:layered_andesite` — Layered Andesite
+- [ ] `block:create:layered_asurine` — Layered Asurine
+- [ ] `block:create:layered_calcite` — Layered Calcite
+- [ ] `block:create:layered_crimsite` — Layered Crimsite
+- [ ] `block:create:layered_deepslate` — Layered Deepslate
+- [ ] `block:create:layered_diorite` — Layered Diorite
+- [ ] `block:create:layered_dripstone` — Layered Dripstone
+- [ ] `block:create:layered_granite` — Layered Granite
+- [ ] `block:create:layered_limestone` — Layered Limestone
+- [ ] `block:create:layered_ochrum` — Layered Ochrum
+- [ ] `block:create:layered_scorchia` — Layered Scorchia
+- [ ] `block:create:layered_scoria` — Layered Scoria
+- [ ] `block:create:layered_tuff` — Layered Tuff
+- [ ] `block:create:layered_veridium` — Layered Veridium
+- [ ] `block:create:light_blue_table_cloth` — Light Blue Table Cloth
+- [ ] `block:create:light_gray_table_cloth` — Light Gray Table Cloth
+- [ ] `block:create:lime_table_cloth` — Lime Table Cloth
+- [ ] `block:create:limestone` — Limestone
+- [ ] `block:create:limestone_pillar` — Limestone Pillar
+- [ ] `block:create:magenta_table_cloth` — Magenta Table Cloth
+- [ ] `block:create:mangrove_window` — Mangrove Window
+- [ ] `block:create:mangrove_window_pane` — Mangrove Window Pane
+- [ ] `block:create:metal_girder` — Metal Girder
+- [ ] `block:create:metal_girder_encased_shaft` — Metal Girder Encased Shaft
+- [ ] `block:create:oak_window` — Oak Window
+- [ ] `block:create:oak_window_pane` — Oak Window Pane
+- [ ] `block:create:ochrum` — Ochrum
+- [ ] `block:create:ochrum_pillar` — Ochrum Pillar
+- [ ] `block:create:orange_table_cloth` — Orange Table Cloth
+- [ ] `block:create:ornate_iron_window` — Ornate Iron Window
+- [ ] `block:create:ornate_iron_window_pane` — Ornate Iron Window Pane
+- [ ] `block:create:oxidized_copper_shingle_slab` — Oxidized Copper Shingle Slab
+- [ ] `block:create:oxidized_copper_shingle_stairs` — Oxidized Copper Shingle Stairs
+- [ ] `block:create:oxidized_copper_shingles` — Oxidized Copper Shingles
+- [ ] `block:create:oxidized_copper_tile_slab` — Oxidized Copper Tile Slab
+- [ ] `block:create:oxidized_copper_tile_stairs` — Oxidized Copper Tile Stairs
+- [ ] `block:create:oxidized_copper_tiles` — Oxidized Copper Tiles
+- [ ] `block:create:pink_table_cloth` — Pink Table Cloth
+- [ ] `block:create:polished_cut_andesite` — Polished Cut Andesite
+- [ ] `block:create:polished_cut_andesite_slab` — Polished Cut Andesite Slab
+- [ ] `block:create:polished_cut_andesite_stairs` — Polished Cut Andesite Stairs
+- [ ] `block:create:polished_cut_andesite_wall` — Polished Cut Andesite Wall
+- [ ] `block:create:polished_cut_asurine` — Polished Cut Asurine
+- [ ] `block:create:polished_cut_asurine_slab` — Polished Cut Asurine Slab
+- [ ] `block:create:polished_cut_asurine_stairs` — Polished Cut Asurine Stairs
+- [ ] `block:create:polished_cut_asurine_wall` — Polished Cut Asurine Wall
+- [ ] `block:create:polished_cut_calcite` — Polished Cut Calcite
+- [ ] `block:create:polished_cut_calcite_slab` — Polished Cut Calcite Slab
+- [ ] `block:create:polished_cut_calcite_stairs` — Polished Cut Calcite Stairs
+- [ ] `block:create:polished_cut_calcite_wall` — Polished Cut Calcite Wall
+- [ ] `block:create:polished_cut_crimsite` — Polished Cut Crimsite
+- [ ] `block:create:polished_cut_crimsite_slab` — Polished Cut Crimsite Slab
+- [ ] `block:create:polished_cut_crimsite_stairs` — Polished Cut Crimsite Stairs
+- [ ] `block:create:polished_cut_crimsite_wall` — Polished Cut Crimsite Wall
+- [ ] `block:create:polished_cut_deepslate` — Polished Cut Deepslate
+- [ ] `block:create:polished_cut_deepslate_slab` — Polished Cut Deepslate Slab
+- [ ] `block:create:polished_cut_deepslate_stairs` — Polished Cut Deepslate Stairs
+- [ ] `block:create:polished_cut_deepslate_wall` — Polished Cut Deepslate Wall
+- [ ] `block:create:polished_cut_diorite` — Polished Cut Diorite
+- [ ] `block:create:polished_cut_diorite_slab` — Polished Cut Diorite Slab
+- [ ] `block:create:polished_cut_diorite_stairs` — Polished Cut Diorite Stairs
+- [ ] `block:create:polished_cut_diorite_wall` — Polished Cut Diorite Wall
+- [ ] `block:create:polished_cut_dripstone` — Polished Cut Dripstone
+- [ ] `block:create:polished_cut_dripstone_slab` — Polished Cut Dripstone Slab
+- [ ] `block:create:polished_cut_dripstone_stairs` — Polished Cut Dripstone Stairs
+- [ ] `block:create:polished_cut_dripstone_wall` — Polished Cut Dripstone Wall
+- [ ] `block:create:polished_cut_granite` — Polished Cut Granite
+- [ ] `block:create:polished_cut_granite_slab` — Polished Cut Granite Slab
+- [ ] `block:create:polished_cut_granite_stairs` — Polished Cut Granite Stairs
+- [ ] `block:create:polished_cut_granite_wall` — Polished Cut Granite Wall
+- [ ] `block:create:polished_cut_limestone` — Polished Cut Limestone
+- [ ] `block:create:polished_cut_limestone_slab` — Polished Cut Limestone Slab
+- [ ] `block:create:polished_cut_limestone_stairs` — Polished Cut Limestone Stairs
+- [ ] `block:create:polished_cut_limestone_wall` — Polished Cut Limestone Wall
+- [ ] `block:create:polished_cut_ochrum` — Polished Cut Ochrum
+- [ ] `block:create:polished_cut_ochrum_slab` — Polished Cut Ochrum Slab
+- [ ] `block:create:polished_cut_ochrum_stairs` — Polished Cut Ochrum Stairs
+- [ ] `block:create:polished_cut_ochrum_wall` — Polished Cut Ochrum Wall
+- [ ] `block:create:polished_cut_scorchia` — Polished Cut Scorchia
+- [ ] `block:create:polished_cut_scorchia_slab` — Polished Cut Scorchia Slab
+- [ ] `block:create:polished_cut_scorchia_stairs` — Polished Cut Scorchia Stairs
+- [ ] `block:create:polished_cut_scorchia_wall` — Polished Cut Scorchia Wall
+- [ ] `block:create:polished_cut_scoria` — Polished Cut Scoria
+- [ ] `block:create:polished_cut_scoria_slab` — Polished Cut Scoria Slab
+- [ ] `block:create:polished_cut_scoria_stairs` — Polished Cut Scoria Stairs
+- [ ] `block:create:polished_cut_scoria_wall` — Polished Cut Scoria Wall
+- [ ] `block:create:polished_cut_tuff` — Polished Cut Tuff
+- [ ] `block:create:polished_cut_tuff_slab` — Polished Cut Tuff Slab
+- [ ] `block:create:polished_cut_tuff_stairs` — Polished Cut Tuff Stairs
+- [ ] `block:create:polished_cut_tuff_wall` — Polished Cut Tuff Wall
+- [ ] `block:create:polished_cut_veridium` — Polished Cut Veridium
+- [ ] `block:create:polished_cut_veridium_slab` — Polished Cut Veridium Slab
+- [ ] `block:create:polished_cut_veridium_stairs` — Polished Cut Veridium Stairs
+- [ ] `block:create:polished_cut_veridium_wall` — Polished Cut Veridium Wall
+- [ ] `block:create:purple_table_cloth` — Purple Table Cloth
+- [ ] `block:create:raw_zinc_block` — Block of Raw Zinc
+- [ ] `block:create:red_table_cloth` — Red Table Cloth
+- [ ] `block:create:rose_quartz_block` — Block of Rose Quartz
+- [ ] `block:create:rose_quartz_tiles` — Rose Quartz Tiles
+- [ ] `block:create:scorchia` — Scorchia
+- [ ] `block:create:scorchia_pillar` — Scorchia Pillar
+- [ ] `block:create:scoria` — Scoria
+- [ ] `block:create:scoria_pillar` — Scoria Pillar
+- [ ] `block:create:small_andesite_brick_slab` — Small Andesite Brick Slab
+- [ ] `block:create:small_andesite_brick_stairs` — Small Andesite Brick Stairs
+- [ ] `block:create:small_andesite_brick_wall` — Small Andesite Brick Wall
+- [ ] `block:create:small_andesite_bricks` — Small Andesite Bricks
+- [ ] `block:create:small_asurine_brick_slab` — Small Asurine Brick Slab
+- [ ] `block:create:small_asurine_brick_stairs` — Small Asurine Brick Stairs
+- [ ] `block:create:small_asurine_brick_wall` — Small Asurine Brick Wall
+- [ ] `block:create:small_asurine_bricks` — Small Asurine Bricks
+- [ ] `block:create:small_calcite_brick_slab` — Small Calcite Brick Slab
+- [ ] `block:create:small_calcite_brick_stairs` — Small Calcite Brick Stairs
+- [ ] `block:create:small_calcite_brick_wall` — Small Calcite Brick Wall
+- [ ] `block:create:small_calcite_bricks` — Small Calcite Bricks
+- [ ] `block:create:small_crimsite_brick_slab` — Small Crimsite Brick Slab
+- [ ] `block:create:small_crimsite_brick_stairs` — Small Crimsite Brick Stairs
+- [ ] `block:create:small_crimsite_brick_wall` — Small Crimsite Brick Wall
+- [ ] `block:create:small_crimsite_bricks` — Small Crimsite Bricks
+- [ ] `block:create:small_deepslate_brick_slab` — Small Deepslate Brick Slab
+- [ ] `block:create:small_deepslate_brick_stairs` — Small Deepslate Brick Stairs
+- [ ] `block:create:small_deepslate_brick_wall` — Small Deepslate Brick Wall
+- [ ] `block:create:small_deepslate_bricks` — Small Deepslate Bricks
+- [ ] `block:create:small_diorite_brick_slab` — Small Diorite Brick Slab
+- [ ] `block:create:small_diorite_brick_stairs` — Small Diorite Brick Stairs
+- [ ] `block:create:small_diorite_brick_wall` — Small Diorite Brick Wall
+- [ ] `block:create:small_diorite_bricks` — Small Diorite Bricks
+- [ ] `block:create:small_dripstone_brick_slab` — Small Dripstone Brick Slab
+- [ ] `block:create:small_dripstone_brick_stairs` — Small Dripstone Brick Stairs
+- [ ] `block:create:small_dripstone_brick_wall` — Small Dripstone Brick Wall
+- [ ] `block:create:small_dripstone_bricks` — Small Dripstone Bricks
+- [ ] `block:create:small_granite_brick_slab` — Small Granite Brick Slab
+- [ ] `block:create:small_granite_brick_stairs` — Small Granite Brick Stairs
+- [ ] `block:create:small_granite_brick_wall` — Small Granite Brick Wall
+- [ ] `block:create:small_granite_bricks` — Small Granite Bricks
+- [ ] `block:create:small_limestone_brick_slab` — Small Limestone Brick Slab
+- [ ] `block:create:small_limestone_brick_stairs` — Small Limestone Brick Stairs
+- [ ] `block:create:small_limestone_brick_wall` — Small Limestone Brick Wall
+- [ ] `block:create:small_limestone_bricks` — Small Limestone Bricks
+- [ ] `block:create:small_ochrum_brick_slab` — Small Ochrum Brick Slab
+- [ ] `block:create:small_ochrum_brick_stairs` — Small Ochrum Brick Stairs
+- [ ] `block:create:small_ochrum_brick_wall` — Small Ochrum Brick Wall
+- [ ] `block:create:small_ochrum_bricks` — Small Ochrum Bricks
+- [ ] `block:create:small_rose_quartz_tiles` — Small Rose Quartz Tiles
+- [ ] `block:create:small_scorchia_brick_slab` — Small Scorchia Brick Slab
+- [ ] `block:create:small_scorchia_brick_stairs` — Small Scorchia Brick Stairs
+- [ ] `block:create:small_scorchia_brick_wall` — Small Scorchia Brick Wall
+- [ ] `block:create:small_scorchia_bricks` — Small Scorchia Bricks
+- [ ] `block:create:small_scoria_brick_slab` — Small Scoria Brick Slab
+- [ ] `block:create:small_scoria_brick_stairs` — Small Scoria Brick Stairs
+- [ ] `block:create:small_scoria_brick_wall` — Small Scoria Brick Wall
+- [ ] `block:create:small_scoria_bricks` — Small Scoria Bricks
+- [ ] `block:create:small_tuff_brick_slab` — Small Tuff Brick Slab
+- [ ] `block:create:small_tuff_brick_stairs` — Small Tuff Brick Stairs
+- [ ] `block:create:small_tuff_brick_wall` — Small Tuff Brick Wall
+- [ ] `block:create:small_tuff_bricks` — Small Tuff Bricks
+- [ ] `block:create:small_veridium_brick_slab` — Small Veridium Brick Slab
+- [ ] `block:create:small_veridium_brick_stairs` — Small Veridium Brick Stairs
+- [ ] `block:create:small_veridium_brick_wall` — Small Veridium Brick Wall
+- [ ] `block:create:small_veridium_bricks` — Small Veridium Bricks
+- [ ] `block:create:spruce_window` — Spruce Window
+- [ ] `block:create:spruce_window_pane` — Spruce Window Pane
+- [ ] `block:create:tiled_glass` — Tiled Glass
+- [ ] `block:create:tiled_glass_pane` — Tiled Glass Pane
+- [ ] `block:create:train_door` — Train Door
+- [ ] `block:create:train_trapdoor` — Train Trapdoor
+- [ ] `block:create:tuff_pillar` — Tuff Pillar
+- [ ] `block:create:veridium` — Veridium
+- [ ] `block:create:veridium_pillar` — Veridium Pillar
+- [ ] `block:create:vertical_framed_glass` — Vertical Framed Glass
+- [ ] `block:create:vertical_framed_glass_pane` — Vertical Framed Glass Pane
+- [ ] `block:create:warped_window` — Warped Window
+- [ ] `block:create:warped_window_pane` — Warped Window Pane
+- [ ] `block:create:waxed_copper_shingle_slab` — Waxed Copper Shingle Slab
+- [ ] `block:create:waxed_copper_shingle_stairs` — Waxed Copper Shingle Stairs
+- [ ] `block:create:waxed_copper_shingles` — Waxed Copper Shingles
+- [ ] `block:create:waxed_copper_tile_slab` — Waxed Copper Tile Slab
+- [ ] `block:create:waxed_copper_tile_stairs` — Waxed Copper Tile Stairs
+- [ ] `block:create:waxed_copper_tiles` — Waxed Copper Tiles
+- [ ] `block:create:waxed_exposed_copper_shingle_slab` — Waxed Exposed Copper Shingle Slab
+- [ ] `block:create:waxed_exposed_copper_shingle_stairs` — Waxed Exposed Copper Shingle Stairs
+- [ ] `block:create:waxed_exposed_copper_shingles` — Waxed Exposed Copper Shingles
+- [ ] `block:create:waxed_exposed_copper_tile_slab` — Waxed Exposed Copper Tile Slab
+- [ ] `block:create:waxed_exposed_copper_tile_stairs` — Waxed Exposed Copper Tile Stairs
+- [ ] `block:create:waxed_exposed_copper_tiles` — Waxed Exposed Copper Tiles
+- [ ] `block:create:waxed_oxidized_copper_shingle_slab` — Waxed Oxidized Copper Shingle Slab
+- [ ] `block:create:waxed_oxidized_copper_shingle_stairs` — Waxed Oxidized Copper Shingle Stairs
+- [ ] `block:create:waxed_oxidized_copper_shingles` — Waxed Oxidized Copper Shingles
+- [ ] `block:create:waxed_oxidized_copper_tile_slab` — Waxed Oxidized Copper Tile Slab
+- [ ] `block:create:waxed_oxidized_copper_tile_stairs` — Waxed Oxidized Copper Tile Stairs
+- [ ] `block:create:waxed_oxidized_copper_tiles` — Waxed Oxidized Copper Tiles
+- [ ] `block:create:waxed_weathered_copper_shingle_slab` — Waxed Weathered Copper Shingle Slab
+- [ ] `block:create:waxed_weathered_copper_shingle_stairs` — Waxed Weathered Copper Shingle Stairs
+- [ ] `block:create:waxed_weathered_copper_shingles` — Waxed Weathered Copper Shingles
+- [ ] `block:create:waxed_weathered_copper_tile_slab` — Waxed Weathered Copper Tile Slab
+- [ ] `block:create:waxed_weathered_copper_tile_stairs` — Waxed Weathered Copper Tile Stairs
+- [ ] `block:create:waxed_weathered_copper_tiles` — Waxed Weathered Copper Tiles
+- [ ] `block:create:weathered_copper_shingle_slab` — Weathered Copper Shingle Slab
+- [ ] `block:create:weathered_copper_shingle_stairs` — Weathered Copper Shingle Stairs
+- [ ] `block:create:weathered_copper_shingles` — Weathered Copper Shingles
+- [ ] `block:create:weathered_copper_tile_slab` — Weathered Copper Tile Slab
+- [ ] `block:create:weathered_copper_tile_stairs` — Weathered Copper Tile Stairs
+- [ ] `block:create:weathered_copper_tiles` — Weathered Copper Tiles
+- [ ] `block:create:weathered_iron_block` — Block of Weathered Iron
+- [ ] `block:create:weathered_iron_window` — Weathered Iron Window
+- [ ] `block:create:weathered_iron_window_pane` — Weathered Iron Window Pane
+- [ ] `block:create:white_table_cloth` — White Table Cloth
+- [ ] `block:create:yellow_table_cloth` — Yellow Table Cloth
+- [ ] `block:create:zinc_block` — Block of Zinc
+- [ ] `block:create:zinc_ore` — Zinc Ore
+
+## Objets (687)
+
+### Kinetics (63)
+- [ ] `item:create:adjustable_chain_gearshift` — Adjustable Chain Gearshift
+- [ ] `item:create:andesite_encased_cogwheel` — Andesite Encased Cogwheel
+- [ ] `item:create:andesite_encased_large_cogwheel` — Andesite Encased Large Cogwheel
+- [ ] `item:create:andesite_encased_shaft` — Andesite Encased Shaft
+- [ ] `item:create:basin` — Basin
+- [ ] `item:create:belt_connector` — Mechanical Belt
+- [ ] `item:create:blaze_burner` — Blaze Burner
+- [ ] `item:create:brass_encased_cogwheel` — Brass Encased Cogwheel
+- [ ] `item:create:brass_encased_large_cogwheel` — Brass Encased Large Cogwheel
+- [ ] `item:create:brass_encased_shaft` — Brass Encased Shaft
+- [ ] `item:create:cardboard_boots` — Cardboard Boots
+- [ ] `item:create:cardboard_chestplate` — Cardboard Chestplate
+- [ ] `item:create:cardboard_helmet` — Cardboard Helmet
+- [ ] `item:create:cardboard_leggings` — Cardboard Leggings
+- [ ] `item:create:chain_conveyor` — Chain Conveyor
+- [ ] `item:create:chest_minecart_contraption` — Chest Minecart Contraption
+- [ ] `item:create:chute` — Chute
+- [ ] `item:create:clutch` — Clutch
+- [ ] `item:create:cogwheel` — Cogwheel
+- [ ] `item:create:copper_backtank` — Copper Backtank
+- [ ] `item:create:copper_backtank_placeable` — Copper Backtank Placeable
+- [ ] `item:create:copper_diving_boots` — Copper Diving Boots
+- [ ] `item:create:copper_diving_helmet` — Copper Diving Helmet
+- [ ] `item:create:crafting_blueprint` — Crafting Blueprint
+- [ ] `item:create:creative_motor` — Creative Motor
+- [ ] `item:create:crushing_wheel` — Crushing Wheel
+- [ ] `item:create:cuckoo_clock` — Cuckoo Clock
+- [ ] `item:create:depot` — Depot
+- [ ] `item:create:empty_blaze_burner` — Empty Blaze Burner
+- [ ] `item:create:encased_chain_drive` — Encased Chain Drive
+- [ ] `item:create:encased_fan` — Encased Fan
+- [ ] `item:create:furnace_minecart_contraption` — Furnace Minecart Contraption
+- [ ] `item:create:gearbox` — Gearbox
+- [ ] `item:create:gearshift` — Gearshift
+- [ ] `item:create:goggles` — Engineer's Goggles
+- [ ] `item:create:hand_crank` — Hand Crank
+- [ ] `item:create:large_cogwheel` — Large Cogwheel
+- [ ] `item:create:large_water_wheel` — Large Water Wheel
+- [ ] `item:create:mechanical_mixer` — Mechanical Mixer
+- [ ] `item:create:mechanical_press` — Mechanical Press
+- [ ] `item:create:metal_bracket` — Metal Bracket
+- [ ] `item:create:millstone` — Millstone
+- [ ] `item:create:minecart_contraption` — Minecart Contraption
+- [ ] `item:create:minecart_coupling` — Minecart Coupling
+- [ ] `item:create:mysterious_cuckoo_clock` — Cuckoo Clock
+- [ ] `item:create:netherite_backtank` — Netherite Backtank
+- [ ] `item:create:netherite_backtank_placeable` — Netherite Backtank Placeable
+- [ ] `item:create:netherite_diving_boots` — Netherite Diving Boots
+- [ ] `item:create:netherite_diving_helmet` — Netherite Diving Helmet
+- [ ] `item:create:nozzle` — Nozzle
+- [ ] `item:create:red_sand_paper` — Red Sand Paper
+- [ ] `item:create:sand_paper` — Sand Paper
+- [ ] `item:create:shaft` — Shaft
+- [ ] `item:create:smart_chute` — Smart Chute
+- [ ] `item:create:speedometer` — Speedometer
+- [ ] `item:create:stressometer` — Stressometer
+- [ ] `item:create:super_glue` — Super Glue
+- [ ] `item:create:turntable` — Turntable
+- [ ] `item:create:vertical_gearbox` — Vertical Gearbox
+- [ ] `item:create:water_wheel` — Water Wheel
+- [ ] `item:create:weighted_ejector` — Weighted Ejector
+- [ ] `item:create:wooden_bracket` — Wooden Bracket
+- [ ] `item:create:wrench` — Wrench
+
+### Materials (56)
+- [ ] `item:create:andesite_alloy` — Andesite Alloy
+- [ ] `item:create:bar_of_chocolate` — Bar of Chocolate
+- [ ] `item:create:blaze_cake` — Blaze Cake
+- [ ] `item:create:blaze_cake_base` — Blaze Cake Base
+- [ ] `item:create:brass_hand` — Brass Hand
+- [ ] `item:create:brass_ingot` — Brass Ingot
+- [ ] `item:create:brass_nugget` — Brass Nugget
+- [ ] `item:create:brass_sheet` — Brass Sheet
+- [ ] `item:create:builders_tea` — Builder's Tea
+- [ ] `item:create:cardboard` — Cardboard
+- [ ] `item:create:cardboard_sword` — Cardboard Sword
+- [ ] `item:create:chocolate_glazed_berries` — Chocolate Glazed Berries
+- [ ] `item:create:chromatic_compound` — Chromatic Compound
+- [ ] `item:create:cinder_flour` — Cinder Flour
+- [ ] `item:create:copper_nugget` — Copper Nugget
+- [ ] `item:create:copper_sheet` — Copper Sheet
+- [ ] `item:create:crafter_slot_cover` — Crafter Slot Cover
+- [ ] `item:create:creative_blaze_cake` — Creative Blaze Cake
+- [ ] `item:create:crushed_raw_aluminum` — Crushed Raw Aluminum
+- [ ] `item:create:crushed_raw_copper` — Crushed Raw Copper
+- [ ] `item:create:crushed_raw_gold` — Crushed Raw Gold
+- [ ] `item:create:crushed_raw_iron` — Crushed Raw Iron
+- [ ] `item:create:crushed_raw_lead` — Crushed Raw Lead
+- [ ] `item:create:crushed_raw_nickel` — Crushed Raw Nickel
+- [ ] `item:create:crushed_raw_osmium` — Crushed Raw Osmium
+- [ ] `item:create:crushed_raw_platinum` — Crushed Raw Platinum
+- [ ] `item:create:crushed_raw_quicksilver` — Crushed Raw Quicksilver
+- [ ] `item:create:crushed_raw_silver` — Crushed Raw Silver
+- [ ] `item:create:crushed_raw_tin` — Crushed Raw Tin
+- [ ] `item:create:crushed_raw_uranium` — Crushed Raw Uranium
+- [ ] `item:create:crushed_raw_zinc` — Crushed Raw Zinc
+- [ ] `item:create:dough` — Dough
+- [ ] `item:create:electron_tube` — Electron Tube
+- [ ] `item:create:experience_nugget` — Nugget of Experience
+- [ ] `item:create:golden_sheet` — Golden Sheet
+- [ ] `item:create:honeyed_apple` — Honeyed Apple
+- [ ] `item:create:incomplete_precision_mechanism` — Incomplete Precision Mechanism
+- [ ] `item:create:incomplete_track` — Incomplete Track
+- [ ] `item:create:iron_sheet` — Iron Sheet
+- [ ] `item:create:polished_rose_quartz` — Polished Rose Quartz
+- [ ] `item:create:powdered_obsidian` — Powdered Obsidian
+- [ ] `item:create:precision_mechanism` — Precision Mechanism
+- [ ] `item:create:propeller` — Propeller
+- [ ] `item:create:pulp` — Pulp
+- [ ] `item:create:raw_zinc` — Raw Zinc
+- [ ] `item:create:refined_radiance` — Refined Radiance
+- [ ] `item:create:rose_quartz` — Rose Quartz
+- [ ] `item:create:shadow_steel` — Shadow Steel
+- [ ] `item:create:sturdy_sheet` — Sturdy Sheet
+- [ ] `item:create:sweet_roll` — Sweet Roll
+- [ ] `item:create:transmitter` — Transmitter
+- [ ] `item:create:unprocessed_obsidian_sheet` — Unprocessed Obsidian Sheet
+- [ ] `item:create:wheat_flour` — Wheat Flour
+- [ ] `item:create:whisk` — Whisk
+- [ ] `item:create:zinc_ingot` — Zinc Ingot
+- [ ] `item:create:zinc_nugget` — Zinc Nugget
+
+### Logistics (59)
+- [ ] `item:create:analog_lever` — Analog Lever
+- [ ] `item:create:andesite_funnel` — Andesite Funnel
+- [ ] `item:create:andesite_table_cloth` — Andesite Table Cover
+- [ ] `item:create:andesite_tunnel` — Andesite Tunnel
+- [ ] `item:create:attribute_filter` — Attribute Filter
+- [ ] `item:create:black_postbox` — Black Postbox
+- [ ] `item:create:blue_postbox` — Blue Postbox
+- [ ] `item:create:brass_funnel` — Brass Funnel
+- [ ] `item:create:brass_table_cloth` — Brass Table Cover
+- [ ] `item:create:brass_tunnel` — Brass Tunnel
+- [ ] `item:create:brown_postbox` — Brown Postbox
+- [ ] `item:create:content_observer` — Smart Observer
+- [ ] `item:create:controls` — Train Controls
+- [ ] `item:create:copper_table_cloth` — Copper Table Cover
+- [ ] `item:create:creative_crate` — Creative Crate
+- [ ] `item:create:cyan_postbox` — Cyan Postbox
+- [ ] `item:create:display_board` — Display Board
+- [ ] `item:create:display_link` — Display Link
+- [ ] `item:create:factory_gauge` — Factory Gauge
+- [ ] `item:create:filter` — List Filter
+- [ ] `item:create:gray_postbox` — Gray Postbox
+- [ ] `item:create:green_postbox` — Green Postbox
+- [ ] `item:create:item_hatch` — Item Hatch
+- [ ] `item:create:item_vault` — Item Vault
+- [ ] `item:create:light_blue_postbox` — Light Blue Postbox
+- [ ] `item:create:light_gray_postbox` — Light Gray Postbox
+- [ ] `item:create:lime_postbox` — Lime Postbox
+- [ ] `item:create:magenta_postbox` — Magenta Postbox
+- [ ] `item:create:mechanical_arm` — Mechanical Arm
+- [ ] `item:create:nixie_tube` — Nixie Tube
+- [ ] `item:create:orange_postbox` — Orange Postbox
+- [ ] `item:create:package_filter` — Package Filter
+- [ ] `item:create:package_frogport` — Package Frogport
+- [ ] `item:create:packager` — Packager
+- [ ] `item:create:pink_postbox` — Pink Postbox
+- [ ] `item:create:placard` — Placard
+- [ ] `item:create:powered_latch` — Powered Latch
+- [ ] `item:create:powered_toggle_latch` — Powered Toggle Latch
+- [ ] `item:create:pulse_extender` — Pulse Extender
+- [ ] `item:create:pulse_repeater` — Pulse Repeater
+- [ ] `item:create:pulse_timer` — Pulse Timer
+- [ ] `item:create:purple_postbox` — Purple Postbox
+- [ ] `item:create:railway_casing` — Train Casing
+- [ ] `item:create:red_postbox` — Red Postbox
+- [ ] `item:create:redstone_link` — Redstone Link
+- [ ] `item:create:redstone_requester` — Redstone Requester
+- [ ] `item:create:repackager` — Re-Packager
+- [ ] `item:create:rose_quartz_lamp` — Rose Quartz Lamp
+- [ ] `item:create:schedule` — Train Schedule
+- [ ] `item:create:shopping_list` — Shopping List
+- [ ] `item:create:stock_link` — Stock Link
+- [ ] `item:create:stock_ticker` — Stock Ticker
+- [ ] `item:create:stockpile_switch` — Threshold Switch
+- [ ] `item:create:track` — Train Track
+- [ ] `item:create:track_observer` — Train Observer
+- [ ] `item:create:track_signal` — Train Signal
+- [ ] `item:create:track_station` — Train Station
+- [ ] `item:create:white_postbox` — White Postbox
+- [ ] `item:create:yellow_postbox` — Yellow Postbox
+
+### Fluids (29)
+- [ ] `item:create:black_valve_handle` — Black Valve Handle
+- [ ] `item:create:blue_valve_handle` — Blue Valve Handle
+- [ ] `item:create:brown_valve_handle` — Brown Valve Handle
+- [ ] `item:create:copper_valve_handle` — Copper Valve Handle
+- [ ] `item:create:creative_fluid_tank` — Creative Fluid Tank
+- [ ] `item:create:cyan_valve_handle` — Cyan Valve Handle
+- [ ] `item:create:fluid_pipe` — Fluid Pipe
+- [ ] `item:create:fluid_tank` — Fluid Tank
+- [ ] `item:create:fluid_valve` — Fluid Valve
+- [ ] `item:create:gray_valve_handle` — Gray Valve Handle
+- [ ] `item:create:green_valve_handle` — Green Valve Handle
+- [ ] `item:create:hose_pulley` — Hose Pulley
+- [ ] `item:create:item_drain` — Item Drain
+- [ ] `item:create:light_blue_valve_handle` — Light Blue Valve Handle
+- [ ] `item:create:light_gray_valve_handle` — Light Gray Valve Handle
+- [ ] `item:create:lime_valve_handle` — Lime Valve Handle
+- [ ] `item:create:magenta_valve_handle` — Magenta Valve Handle
+- [ ] `item:create:mechanical_pump` — Mechanical Pump
+- [ ] `item:create:orange_valve_handle` — Orange Valve Handle
+- [ ] `item:create:pink_valve_handle` — Pink Valve Handle
+- [ ] `item:create:portable_fluid_interface` — Portable Fluid Interface
+- [ ] `item:create:purple_valve_handle` — Purple Valve Handle
+- [ ] `item:create:red_valve_handle` — Red Valve Handle
+- [ ] `item:create:smart_fluid_pipe` — Smart Fluid Pipe
+- [ ] `item:create:spout` — Spout
+- [ ] `item:create:steam_engine` — Steam Engine
+- [ ] `item:create:steam_whistle` — Steam Whistle
+- [ ] `item:create:white_valve_handle` — White Valve Handle
+- [ ] `item:create:yellow_valve_handle` — Yellow Valve Handle
+
+### Contraptions (53)
+- [ ] `item:create:andesite_casing` — Andesite Casing
+- [ ] `item:create:black_seat` — Black Seat
+- [ ] `item:create:blue_seat` — Blue Seat
+- [ ] `item:create:brass_casing` — Brass Casing
+- [ ] `item:create:brown_seat` — Brown Seat
+- [ ] `item:create:cart_assembler` — Cart Assembler
+- [ ] `item:create:clockwork_bearing` — Clockwork Bearing
+- [ ] `item:create:contraption_controls` — Contraption Controls
+- [ ] `item:create:controller_rail` — Controller Rail
+- [ ] `item:create:copper_casing` — Copper Casing
+- [ ] `item:create:cyan_seat` — Cyan Seat
+- [ ] `item:create:deployer` — Deployer
+- [ ] `item:create:elevator_contact` — Elevator Contact
+- [ ] `item:create:elevator_pulley` — Elevator Pulley
+- [ ] `item:create:flywheel` — Flywheel
+- [ ] `item:create:gantry_carriage` — Gantry Carriage
+- [ ] `item:create:gantry_shaft` — Gantry Shaft
+- [ ] `item:create:gray_seat` — Gray Seat
+- [ ] `item:create:green_seat` — Green Seat
+- [ ] `item:create:light_blue_seat` — Light Blue Seat
+- [ ] `item:create:light_gray_seat` — Light Gray Seat
+- [ ] `item:create:lime_seat` — Lime Seat
+- [ ] `item:create:linear_chassis` — Linear Chassis
+- [ ] `item:create:magenta_seat` — Magenta Seat
+- [ ] `item:create:mechanical_bearing` — Mechanical Bearing
+- [ ] `item:create:mechanical_crafter` — Mechanical Crafter
+- [ ] `item:create:mechanical_drill` — Mechanical Drill
+- [ ] `item:create:mechanical_harvester` — Mechanical Harvester
+- [ ] `item:create:mechanical_piston` — Mechanical Piston
+- [ ] `item:create:mechanical_plough` — Mechanical Plough
+- [ ] `item:create:mechanical_roller` — Mechanical Roller
+- [ ] `item:create:mechanical_saw` — Mechanical Saw
+- [ ] `item:create:orange_seat` — Orange Seat
+- [ ] `item:create:pink_seat` — Pink Seat
+- [ ] `item:create:piston_extension_pole` — Piston Extension Pole
+- [ ] `item:create:portable_storage_interface` — Portable Storage Interface
+- [ ] `item:create:purple_seat` — Purple Seat
+- [ ] `item:create:radial_chassis` — Radial Chassis
+- [ ] `item:create:red_seat` — Red Seat
+- [ ] `item:create:redstone_contact` — Redstone Contact
+- [ ] `item:create:refined_radiance_casing` — Radiant Casing
+- [ ] `item:create:rope_pulley` — Rope Pulley
+- [ ] `item:create:rotation_speed_controller` — Rotation Speed Controller
+- [ ] `item:create:sail_frame` — Windmill Sail Frame
+- [ ] `item:create:secondary_linear_chassis` — Secondary Linear Chassis
+- [ ] `item:create:sequenced_gearshift` — Sequenced Gearshift
+- [ ] `item:create:shadow_steel_casing` — Shadow Casing
+- [ ] `item:create:sticker` — Sticker
+- [ ] `item:create:sticky_mechanical_piston` — Sticky Mechanical Piston
+- [ ] `item:create:white_sail` — Windmill Sail
+- [ ] `item:create:white_seat` — White Seat
+- [ ] `item:create:windmill_bearing` — Windmill Bearing
+- [ ] `item:create:yellow_seat` — Yellow Seat
+
+### Schematics (5)
+- [ ] `item:create:empty_schematic` — Empty Schematic
+- [ ] `item:create:schematic` — Schematic
+- [ ] `item:create:schematic_and_quill` — Schematic And Quill
+- [ ] `item:create:schematic_table` — Schematic Table
+- [ ] `item:create:schematicannon` — Schematicannon
+
+### Curiosities (30)
+- [ ] `item:create:black_toolbox` — Black Toolbox
+- [ ] `item:create:blue_toolbox` — Blue Toolbox
+- [ ] `item:create:brown_toolbox` — Brown Toolbox
+- [ ] `item:create:chocolate_bucket` — Chocolate Bucket
+- [ ] `item:create:clipboard` — Clipboard
+- [ ] `item:create:cyan_toolbox` — Cyan Toolbox
+- [ ] `item:create:desk_bell` — Desk Bell
+- [ ] `item:create:extendo_grip` — Extendo Grip
+- [ ] `item:create:gray_toolbox` — Gray Toolbox
+- [ ] `item:create:green_toolbox` — Green Toolbox
+- [ ] `item:create:handheld_worldshaper` — Creative Worldshaper
+- [ ] `item:create:haunted_bell` — Haunted Bell
+- [ ] `item:create:honey_bucket` — Honey Bucket
+- [ ] `item:create:light_blue_toolbox` — Light Blue Toolbox
+- [ ] `item:create:light_gray_toolbox` — Light Gray Toolbox
+- [ ] `item:create:lime_toolbox` — Lime Toolbox
+- [ ] `item:create:linked_controller` — Linked Controller
+- [ ] `item:create:magenta_toolbox` — Magenta Toolbox
+- [ ] `item:create:orange_toolbox` — Orange Toolbox
+- [ ] `item:create:package` — Cardboard Package
+- [ ] `item:create:peculiar_bell` — Peculiar Bell
+- [ ] `item:create:pink_toolbox` — Pink Toolbox
+- [ ] `item:create:potato_cannon` — Potato Cannon
+- [ ] `item:create:purple_toolbox` — Purple Toolbox
+- [ ] `item:create:rare_package` — Rare Package
+- [ ] `item:create:red_toolbox` — Red Toolbox
+- [ ] `item:create:tree_fertilizer` — Tree Fertilizer
+- [ ] `item:create:wand_of_symmetry` — Wand Of Symmetry
+- [ ] `item:create:white_toolbox` — White Toolbox
+- [ ] `item:create:yellow_toolbox` — Yellow Toolbox
+
+### Palettes (392)
+- [ ] `item:create:acacia_window` — Acacia Window
+- [ ] `item:create:acacia_window_pane` — Acacia Window Pane
+- [ ] `item:create:andesite_alloy_block` — Block of Andesite Alloy
+- [ ] `item:create:andesite_bars` — Andesite Bars
+- [ ] `item:create:andesite_door` — Andesite Door
+- [ ] `item:create:andesite_ladder` — Andesite Ladder
+- [ ] `item:create:andesite_pillar` — Andesite Pillar
+- [ ] `item:create:andesite_scaffolding` — Andesite Scaffolding
+- [ ] `item:create:asurine` — Asurine
+- [ ] `item:create:asurine_pillar` — Asurine Pillar
+- [ ] `item:create:bamboo_window` — Bamboo Window
+- [ ] `item:create:bamboo_window_pane` — Bamboo Window Pane
+- [ ] `item:create:birch_window` — Birch Window
+- [ ] `item:create:birch_window_pane` — Birch Window Pane
+- [ ] `item:create:black_table_cloth` — Black Table Cloth
+- [ ] `item:create:blue_table_cloth` — Blue Table Cloth
+- [ ] `item:create:bound_cardboard_block` — Bound Block of Cardboard
+- [ ] `item:create:brass_bars` — Brass Bars
+- [ ] `item:create:brass_block` — Block of Brass
+- [ ] `item:create:brass_door` — Brass Door
+- [ ] `item:create:brass_ladder` — Brass Ladder
+- [ ] `item:create:brass_scaffolding` — Brass Scaffolding
+- [ ] `item:create:brown_table_cloth` — Brown Table Cloth
+- [ ] `item:create:calcite_pillar` — Calcite Pillar
+- [ ] `item:create:cardboard_block` — Block of Cardboard
+- [ ] `item:create:cherry_window` — Cherry Window
+- [ ] `item:create:cherry_window_pane` — Cherry Window Pane
+- [ ] `item:create:copper_bars` — Copper Bars
+- [ ] `item:create:copper_door` — Copper Door
+- [ ] `item:create:copper_ladder` — Copper Ladder
+- [ ] `item:create:copper_scaffolding` — Copper Scaffolding
+- [ ] `item:create:copper_shingle_slab` — Copper Shingle Slab
+- [ ] `item:create:copper_shingle_stairs` — Copper Shingle Stairs
+- [ ] `item:create:copper_shingles` — Copper Shingles
+- [ ] `item:create:copper_tile_slab` — Copper Tile Slab
+- [ ] `item:create:copper_tile_stairs` — Copper Tile Stairs
+- [ ] `item:create:copper_tiles` — Copper Tiles
+- [ ] `item:create:copycat_panel` — Copycat Panel
+- [ ] `item:create:copycat_step` — Copycat Step
+- [ ] `item:create:crimsite` — Crimsite
+- [ ] `item:create:crimsite_pillar` — Crimsite Pillar
+- [ ] `item:create:crimson_window` — Crimson Window
+- [ ] `item:create:crimson_window_pane` — Crimson Window Pane
+- [ ] `item:create:cut_andesite` — Cut Andesite
+- [ ] `item:create:cut_andesite_brick_slab` — Cut Andesite Brick Slab
+- [ ] `item:create:cut_andesite_brick_stairs` — Cut Andesite Brick Stairs
+- [ ] `item:create:cut_andesite_brick_wall` — Cut Andesite Brick Wall
+- [ ] `item:create:cut_andesite_bricks` — Cut Andesite Bricks
+- [ ] `item:create:cut_andesite_slab` — Cut Andesite Slab
+- [ ] `item:create:cut_andesite_stairs` — Cut Andesite Stairs
+- [ ] `item:create:cut_andesite_wall` — Cut Andesite Wall
+- [ ] `item:create:cut_asurine` — Cut Asurine
+- [ ] `item:create:cut_asurine_brick_slab` — Cut Asurine Brick Slab
+- [ ] `item:create:cut_asurine_brick_stairs` — Cut Asurine Brick Stairs
+- [ ] `item:create:cut_asurine_brick_wall` — Cut Asurine Brick Wall
+- [ ] `item:create:cut_asurine_bricks` — Cut Asurine Bricks
+- [ ] `item:create:cut_asurine_slab` — Cut Asurine Slab
+- [ ] `item:create:cut_asurine_stairs` — Cut Asurine Stairs
+- [ ] `item:create:cut_asurine_wall` — Cut Asurine Wall
+- [ ] `item:create:cut_calcite` — Cut Calcite
+- [ ] `item:create:cut_calcite_brick_slab` — Cut Calcite Brick Slab
+- [ ] `item:create:cut_calcite_brick_stairs` — Cut Calcite Brick Stairs
+- [ ] `item:create:cut_calcite_brick_wall` — Cut Calcite Brick Wall
+- [ ] `item:create:cut_calcite_bricks` — Cut Calcite Bricks
+- [ ] `item:create:cut_calcite_slab` — Cut Calcite Slab
+- [ ] `item:create:cut_calcite_stairs` — Cut Calcite Stairs
+- [ ] `item:create:cut_calcite_wall` — Cut Calcite Wall
+- [ ] `item:create:cut_crimsite` — Cut Crimsite
+- [ ] `item:create:cut_crimsite_brick_slab` — Cut Crimsite Brick Slab
+- [ ] `item:create:cut_crimsite_brick_stairs` — Cut Crimsite Brick Stairs
+- [ ] `item:create:cut_crimsite_brick_wall` — Cut Crimsite Brick Wall
+- [ ] `item:create:cut_crimsite_bricks` — Cut Crimsite Bricks
+- [ ] `item:create:cut_crimsite_slab` — Cut Crimsite Slab
+- [ ] `item:create:cut_crimsite_stairs` — Cut Crimsite Stairs
+- [ ] `item:create:cut_crimsite_wall` — Cut Crimsite Wall
+- [ ] `item:create:cut_deepslate` — Cut Deepslate
+- [ ] `item:create:cut_deepslate_brick_slab` — Cut Deepslate Brick Slab
+- [ ] `item:create:cut_deepslate_brick_stairs` — Cut Deepslate Brick Stairs
+- [ ] `item:create:cut_deepslate_brick_wall` — Cut Deepslate Brick Wall
+- [ ] `item:create:cut_deepslate_bricks` — Cut Deepslate Bricks
+- [ ] `item:create:cut_deepslate_slab` — Cut Deepslate Slab
+- [ ] `item:create:cut_deepslate_stairs` — Cut Deepslate Stairs
+- [ ] `item:create:cut_deepslate_wall` — Cut Deepslate Wall
+- [ ] `item:create:cut_diorite` — Cut Diorite
+- [ ] `item:create:cut_diorite_brick_slab` — Cut Diorite Brick Slab
+- [ ] `item:create:cut_diorite_brick_stairs` — Cut Diorite Brick Stairs
+- [ ] `item:create:cut_diorite_brick_wall` — Cut Diorite Brick Wall
+- [ ] `item:create:cut_diorite_bricks` — Cut Diorite Bricks
+- [ ] `item:create:cut_diorite_slab` — Cut Diorite Slab
+- [ ] `item:create:cut_diorite_stairs` — Cut Diorite Stairs
+- [ ] `item:create:cut_diorite_wall` — Cut Diorite Wall
+- [ ] `item:create:cut_dripstone` — Cut Dripstone
+- [ ] `item:create:cut_dripstone_brick_slab` — Cut Dripstone Brick Slab
+- [ ] `item:create:cut_dripstone_brick_stairs` — Cut Dripstone Brick Stairs
+- [ ] `item:create:cut_dripstone_brick_wall` — Cut Dripstone Brick Wall
+- [ ] `item:create:cut_dripstone_bricks` — Cut Dripstone Bricks
+- [ ] `item:create:cut_dripstone_slab` — Cut Dripstone Slab
+- [ ] `item:create:cut_dripstone_stairs` — Cut Dripstone Stairs
+- [ ] `item:create:cut_dripstone_wall` — Cut Dripstone Wall
+- [ ] `item:create:cut_granite` — Cut Granite
+- [ ] `item:create:cut_granite_brick_slab` — Cut Granite Brick Slab
+- [ ] `item:create:cut_granite_brick_stairs` — Cut Granite Brick Stairs
+- [ ] `item:create:cut_granite_brick_wall` — Cut Granite Brick Wall
+- [ ] `item:create:cut_granite_bricks` — Cut Granite Bricks
+- [ ] `item:create:cut_granite_slab` — Cut Granite Slab
+- [ ] `item:create:cut_granite_stairs` — Cut Granite Stairs
+- [ ] `item:create:cut_granite_wall` — Cut Granite Wall
+- [ ] `item:create:cut_limestone` — Cut Limestone
+- [ ] `item:create:cut_limestone_brick_slab` — Cut Limestone Brick Slab
+- [ ] `item:create:cut_limestone_brick_stairs` — Cut Limestone Brick Stairs
+- [ ] `item:create:cut_limestone_brick_wall` — Cut Limestone Brick Wall
+- [ ] `item:create:cut_limestone_bricks` — Cut Limestone Bricks
+- [ ] `item:create:cut_limestone_slab` — Cut Limestone Slab
+- [ ] `item:create:cut_limestone_stairs` — Cut Limestone Stairs
+- [ ] `item:create:cut_limestone_wall` — Cut Limestone Wall
+- [ ] `item:create:cut_ochrum` — Cut Ochrum
+- [ ] `item:create:cut_ochrum_brick_slab` — Cut Ochrum Brick Slab
+- [ ] `item:create:cut_ochrum_brick_stairs` — Cut Ochrum Brick Stairs
+- [ ] `item:create:cut_ochrum_brick_wall` — Cut Ochrum Brick Wall
+- [ ] `item:create:cut_ochrum_bricks` — Cut Ochrum Bricks
+- [ ] `item:create:cut_ochrum_slab` — Cut Ochrum Slab
+- [ ] `item:create:cut_ochrum_stairs` — Cut Ochrum Stairs
+- [ ] `item:create:cut_ochrum_wall` — Cut Ochrum Wall
+- [ ] `item:create:cut_scorchia` — Cut Scorchia
+- [ ] `item:create:cut_scorchia_brick_slab` — Cut Scorchia Brick Slab
+- [ ] `item:create:cut_scorchia_brick_stairs` — Cut Scorchia Brick Stairs
+- [ ] `item:create:cut_scorchia_brick_wall` — Cut Scorchia Brick Wall
+- [ ] `item:create:cut_scorchia_bricks` — Cut Scorchia Bricks
+- [ ] `item:create:cut_scorchia_slab` — Cut Scorchia Slab
+- [ ] `item:create:cut_scorchia_stairs` — Cut Scorchia Stairs
+- [ ] `item:create:cut_scorchia_wall` — Cut Scorchia Wall
+- [ ] `item:create:cut_scoria` — Cut Scoria
+- [ ] `item:create:cut_scoria_brick_slab` — Cut Scoria Brick Slab
+- [ ] `item:create:cut_scoria_brick_stairs` — Cut Scoria Brick Stairs
+- [ ] `item:create:cut_scoria_brick_wall` — Cut Scoria Brick Wall
+- [ ] `item:create:cut_scoria_bricks` — Cut Scoria Bricks
+- [ ] `item:create:cut_scoria_slab` — Cut Scoria Slab
+- [ ] `item:create:cut_scoria_stairs` — Cut Scoria Stairs
+- [ ] `item:create:cut_scoria_wall` — Cut Scoria Wall
+- [ ] `item:create:cut_tuff` — Cut Tuff
+- [ ] `item:create:cut_tuff_brick_slab` — Cut Tuff Brick Slab
+- [ ] `item:create:cut_tuff_brick_stairs` — Cut Tuff Brick Stairs
+- [ ] `item:create:cut_tuff_brick_wall` — Cut Tuff Brick Wall
+- [ ] `item:create:cut_tuff_bricks` — Cut Tuff Bricks
+- [ ] `item:create:cut_tuff_slab` — Cut Tuff Slab
+- [ ] `item:create:cut_tuff_stairs` — Cut Tuff Stairs
+- [ ] `item:create:cut_tuff_wall` — Cut Tuff Wall
+- [ ] `item:create:cut_veridium` — Cut Veridium
+- [ ] `item:create:cut_veridium_brick_slab` — Cut Veridium Brick Slab
+- [ ] `item:create:cut_veridium_brick_stairs` — Cut Veridium Brick Stairs
+- [ ] `item:create:cut_veridium_brick_wall` — Cut Veridium Brick Wall
+- [ ] `item:create:cut_veridium_bricks` — Cut Veridium Bricks
+- [ ] `item:create:cut_veridium_slab` — Cut Veridium Slab
+- [ ] `item:create:cut_veridium_stairs` — Cut Veridium Stairs
+- [ ] `item:create:cut_veridium_wall` — Cut Veridium Wall
+- [ ] `item:create:cyan_table_cloth` — Cyan Table Cloth
+- [ ] `item:create:dark_oak_window` — Dark Oak Window
+- [ ] `item:create:dark_oak_window_pane` — Dark Oak Window Pane
+- [ ] `item:create:deepslate_pillar` — Deepslate Pillar
+- [ ] `item:create:deepslate_zinc_ore` — Deepslate Zinc Ore
+- [ ] `item:create:diorite_pillar` — Diorite Pillar
+- [ ] `item:create:dripstone_pillar` — Dripstone Pillar
+- [ ] `item:create:experience_block` — Block of Experience
+- [ ] `item:create:exposed_copper_shingle_slab` — Exposed Copper Shingle Slab
+- [ ] `item:create:exposed_copper_shingle_stairs` — Exposed Copper Shingle Stairs
+- [ ] `item:create:exposed_copper_shingles` — Exposed Copper Shingles
+- [ ] `item:create:exposed_copper_tile_slab` — Exposed Copper Tile Slab
+- [ ] `item:create:exposed_copper_tile_stairs` — Exposed Copper Tile Stairs
+- [ ] `item:create:exposed_copper_tiles` — Exposed Copper Tiles
+- [ ] `item:create:framed_glass` — Framed Glass
+- [ ] `item:create:framed_glass_door` — Framed Glass Door
+- [ ] `item:create:framed_glass_pane` — Framed Glass Pane
+- [ ] `item:create:framed_glass_trapdoor` — Framed Glass Trapdoor
+- [ ] `item:create:granite_pillar` — Granite Pillar
+- [ ] `item:create:gray_table_cloth` — Gray Table Cloth
+- [ ] `item:create:green_table_cloth` — Green Table Cloth
+- [ ] `item:create:horizontal_framed_glass` — Horizontal Framed Glass
+- [ ] `item:create:horizontal_framed_glass_pane` — Horizontal Framed Glass Pane
+- [ ] `item:create:industrial_iron_block` — Block of Industrial Iron
+- [ ] `item:create:industrial_iron_window` — Industrial Iron Window
+- [ ] `item:create:industrial_iron_window_pane` — Industrial Iron Window Pane
+- [ ] `item:create:jungle_window` — Jungle Window
+- [ ] `item:create:jungle_window_pane` — Jungle Window Pane
+- [ ] `item:create:layered_andesite` — Layered Andesite
+- [ ] `item:create:layered_asurine` — Layered Asurine
+- [ ] `item:create:layered_calcite` — Layered Calcite
+- [ ] `item:create:layered_crimsite` — Layered Crimsite
+- [ ] `item:create:layered_deepslate` — Layered Deepslate
+- [ ] `item:create:layered_diorite` — Layered Diorite
+- [ ] `item:create:layered_dripstone` — Layered Dripstone
+- [ ] `item:create:layered_granite` — Layered Granite
+- [ ] `item:create:layered_limestone` — Layered Limestone
+- [ ] `item:create:layered_ochrum` — Layered Ochrum
+- [ ] `item:create:layered_scorchia` — Layered Scorchia
+- [ ] `item:create:layered_scoria` — Layered Scoria
+- [ ] `item:create:layered_tuff` — Layered Tuff
+- [ ] `item:create:layered_veridium` — Layered Veridium
+- [ ] `item:create:light_blue_table_cloth` — Light Blue Table Cloth
+- [ ] `item:create:light_gray_table_cloth` — Light Gray Table Cloth
+- [ ] `item:create:lime_table_cloth` — Lime Table Cloth
+- [ ] `item:create:limestone` — Limestone
+- [ ] `item:create:limestone_pillar` — Limestone Pillar
+- [ ] `item:create:magenta_table_cloth` — Magenta Table Cloth
+- [ ] `item:create:mangrove_window` — Mangrove Window
+- [ ] `item:create:mangrove_window_pane` — Mangrove Window Pane
+- [ ] `item:create:metal_girder` — Metal Girder
+- [ ] `item:create:oak_window` — Oak Window
+- [ ] `item:create:oak_window_pane` — Oak Window Pane
+- [ ] `item:create:ochrum` — Ochrum
+- [ ] `item:create:ochrum_pillar` — Ochrum Pillar
+- [ ] `item:create:orange_table_cloth` — Orange Table Cloth
+- [ ] `item:create:ornate_iron_window` — Ornate Iron Window
+- [ ] `item:create:ornate_iron_window_pane` — Ornate Iron Window Pane
+- [ ] `item:create:oxidized_copper_shingle_slab` — Oxidized Copper Shingle Slab
+- [ ] `item:create:oxidized_copper_shingle_stairs` — Oxidized Copper Shingle Stairs
+- [ ] `item:create:oxidized_copper_shingles` — Oxidized Copper Shingles
+- [ ] `item:create:oxidized_copper_tile_slab` — Oxidized Copper Tile Slab
+- [ ] `item:create:oxidized_copper_tile_stairs` — Oxidized Copper Tile Stairs
+- [ ] `item:create:oxidized_copper_tiles` — Oxidized Copper Tiles
+- [ ] `item:create:pink_table_cloth` — Pink Table Cloth
+- [ ] `item:create:polished_cut_andesite` — Polished Cut Andesite
+- [ ] `item:create:polished_cut_andesite_slab` — Polished Cut Andesite Slab
+- [ ] `item:create:polished_cut_andesite_stairs` — Polished Cut Andesite Stairs
+- [ ] `item:create:polished_cut_andesite_wall` — Polished Cut Andesite Wall
+- [ ] `item:create:polished_cut_asurine` — Polished Cut Asurine
+- [ ] `item:create:polished_cut_asurine_slab` — Polished Cut Asurine Slab
+- [ ] `item:create:polished_cut_asurine_stairs` — Polished Cut Asurine Stairs
+- [ ] `item:create:polished_cut_asurine_wall` — Polished Cut Asurine Wall
+- [ ] `item:create:polished_cut_calcite` — Polished Cut Calcite
+- [ ] `item:create:polished_cut_calcite_slab` — Polished Cut Calcite Slab
+- [ ] `item:create:polished_cut_calcite_stairs` — Polished Cut Calcite Stairs
+- [ ] `item:create:polished_cut_calcite_wall` — Polished Cut Calcite Wall
+- [ ] `item:create:polished_cut_crimsite` — Polished Cut Crimsite
+- [ ] `item:create:polished_cut_crimsite_slab` — Polished Cut Crimsite Slab
+- [ ] `item:create:polished_cut_crimsite_stairs` — Polished Cut Crimsite Stairs
+- [ ] `item:create:polished_cut_crimsite_wall` — Polished Cut Crimsite Wall
+- [ ] `item:create:polished_cut_deepslate` — Polished Cut Deepslate
+- [ ] `item:create:polished_cut_deepslate_slab` — Polished Cut Deepslate Slab
+- [ ] `item:create:polished_cut_deepslate_stairs` — Polished Cut Deepslate Stairs
+- [ ] `item:create:polished_cut_deepslate_wall` — Polished Cut Deepslate Wall
+- [ ] `item:create:polished_cut_diorite` — Polished Cut Diorite
+- [ ] `item:create:polished_cut_diorite_slab` — Polished Cut Diorite Slab
+- [ ] `item:create:polished_cut_diorite_stairs` — Polished Cut Diorite Stairs
+- [ ] `item:create:polished_cut_diorite_wall` — Polished Cut Diorite Wall
+- [ ] `item:create:polished_cut_dripstone` — Polished Cut Dripstone
+- [ ] `item:create:polished_cut_dripstone_slab` — Polished Cut Dripstone Slab
+- [ ] `item:create:polished_cut_dripstone_stairs` — Polished Cut Dripstone Stairs
+- [ ] `item:create:polished_cut_dripstone_wall` — Polished Cut Dripstone Wall
+- [ ] `item:create:polished_cut_granite` — Polished Cut Granite
+- [ ] `item:create:polished_cut_granite_slab` — Polished Cut Granite Slab
+- [ ] `item:create:polished_cut_granite_stairs` — Polished Cut Granite Stairs
+- [ ] `item:create:polished_cut_granite_wall` — Polished Cut Granite Wall
+- [ ] `item:create:polished_cut_limestone` — Polished Cut Limestone
+- [ ] `item:create:polished_cut_limestone_slab` — Polished Cut Limestone Slab
+- [ ] `item:create:polished_cut_limestone_stairs` — Polished Cut Limestone Stairs
+- [ ] `item:create:polished_cut_limestone_wall` — Polished Cut Limestone Wall
+- [ ] `item:create:polished_cut_ochrum` — Polished Cut Ochrum
+- [ ] `item:create:polished_cut_ochrum_slab` — Polished Cut Ochrum Slab
+- [ ] `item:create:polished_cut_ochrum_stairs` — Polished Cut Ochrum Stairs
+- [ ] `item:create:polished_cut_ochrum_wall` — Polished Cut Ochrum Wall
+- [ ] `item:create:polished_cut_scorchia` — Polished Cut Scorchia
+- [ ] `item:create:polished_cut_scorchia_slab` — Polished Cut Scorchia Slab
+- [ ] `item:create:polished_cut_scorchia_stairs` — Polished Cut Scorchia Stairs
+- [ ] `item:create:polished_cut_scorchia_wall` — Polished Cut Scorchia Wall
+- [ ] `item:create:polished_cut_scoria` — Polished Cut Scoria
+- [ ] `item:create:polished_cut_scoria_slab` — Polished Cut Scoria Slab
+- [ ] `item:create:polished_cut_scoria_stairs` — Polished Cut Scoria Stairs
+- [ ] `item:create:polished_cut_scoria_wall` — Polished Cut Scoria Wall
+- [ ] `item:create:polished_cut_tuff` — Polished Cut Tuff
+- [ ] `item:create:polished_cut_tuff_slab` — Polished Cut Tuff Slab
+- [ ] `item:create:polished_cut_tuff_stairs` — Polished Cut Tuff Stairs
+- [ ] `item:create:polished_cut_tuff_wall` — Polished Cut Tuff Wall
+- [ ] `item:create:polished_cut_veridium` — Polished Cut Veridium
+- [ ] `item:create:polished_cut_veridium_slab` — Polished Cut Veridium Slab
+- [ ] `item:create:polished_cut_veridium_stairs` — Polished Cut Veridium Stairs
+- [ ] `item:create:polished_cut_veridium_wall` — Polished Cut Veridium Wall
+- [ ] `item:create:purple_table_cloth` — Purple Table Cloth
+- [ ] `item:create:raw_zinc_block` — Block of Raw Zinc
+- [ ] `item:create:red_table_cloth` — Red Table Cloth
+- [ ] `item:create:rose_quartz_block` — Block of Rose Quartz
+- [ ] `item:create:rose_quartz_tiles` — Rose Quartz Tiles
+- [ ] `item:create:scorchia` — Scorchia
+- [ ] `item:create:scorchia_pillar` — Scorchia Pillar
+- [ ] `item:create:scoria` — Scoria
+- [ ] `item:create:scoria_pillar` — Scoria Pillar
+- [ ] `item:create:small_andesite_brick_slab` — Small Andesite Brick Slab
+- [ ] `item:create:small_andesite_brick_stairs` — Small Andesite Brick Stairs
+- [ ] `item:create:small_andesite_brick_wall` — Small Andesite Brick Wall
+- [ ] `item:create:small_andesite_bricks` — Small Andesite Bricks
+- [ ] `item:create:small_asurine_brick_slab` — Small Asurine Brick Slab
+- [ ] `item:create:small_asurine_brick_stairs` — Small Asurine Brick Stairs
+- [ ] `item:create:small_asurine_brick_wall` — Small Asurine Brick Wall
+- [ ] `item:create:small_asurine_bricks` — Small Asurine Bricks
+- [ ] `item:create:small_calcite_brick_slab` — Small Calcite Brick Slab
+- [ ] `item:create:small_calcite_brick_stairs` — Small Calcite Brick Stairs
+- [ ] `item:create:small_calcite_brick_wall` — Small Calcite Brick Wall
+- [ ] `item:create:small_calcite_bricks` — Small Calcite Bricks
+- [ ] `item:create:small_crimsite_brick_slab` — Small Crimsite Brick Slab
+- [ ] `item:create:small_crimsite_brick_stairs` — Small Crimsite Brick Stairs
+- [ ] `item:create:small_crimsite_brick_wall` — Small Crimsite Brick Wall
+- [ ] `item:create:small_crimsite_bricks` — Small Crimsite Bricks
+- [ ] `item:create:small_deepslate_brick_slab` — Small Deepslate Brick Slab
+- [ ] `item:create:small_deepslate_brick_stairs` — Small Deepslate Brick Stairs
+- [ ] `item:create:small_deepslate_brick_wall` — Small Deepslate Brick Wall
+- [ ] `item:create:small_deepslate_bricks` — Small Deepslate Bricks
+- [ ] `item:create:small_diorite_brick_slab` — Small Diorite Brick Slab
+- [ ] `item:create:small_diorite_brick_stairs` — Small Diorite Brick Stairs
+- [ ] `item:create:small_diorite_brick_wall` — Small Diorite Brick Wall
+- [ ] `item:create:small_diorite_bricks` — Small Diorite Bricks
+- [ ] `item:create:small_dripstone_brick_slab` — Small Dripstone Brick Slab
+- [ ] `item:create:small_dripstone_brick_stairs` — Small Dripstone Brick Stairs
+- [ ] `item:create:small_dripstone_brick_wall` — Small Dripstone Brick Wall
+- [ ] `item:create:small_dripstone_bricks` — Small Dripstone Bricks
+- [ ] `item:create:small_granite_brick_slab` — Small Granite Brick Slab
+- [ ] `item:create:small_granite_brick_stairs` — Small Granite Brick Stairs
+- [ ] `item:create:small_granite_brick_wall` — Small Granite Brick Wall
+- [ ] `item:create:small_granite_bricks` — Small Granite Bricks
+- [ ] `item:create:small_limestone_brick_slab` — Small Limestone Brick Slab
+- [ ] `item:create:small_limestone_brick_stairs` — Small Limestone Brick Stairs
+- [ ] `item:create:small_limestone_brick_wall` — Small Limestone Brick Wall
+- [ ] `item:create:small_limestone_bricks` — Small Limestone Bricks
+- [ ] `item:create:small_ochrum_brick_slab` — Small Ochrum Brick Slab
+- [ ] `item:create:small_ochrum_brick_stairs` — Small Ochrum Brick Stairs
+- [ ] `item:create:small_ochrum_brick_wall` — Small Ochrum Brick Wall
+- [ ] `item:create:small_ochrum_bricks` — Small Ochrum Bricks
+- [ ] `item:create:small_rose_quartz_tiles` — Small Rose Quartz Tiles
+- [ ] `item:create:small_scorchia_brick_slab` — Small Scorchia Brick Slab
+- [ ] `item:create:small_scorchia_brick_stairs` — Small Scorchia Brick Stairs
+- [ ] `item:create:small_scorchia_brick_wall` — Small Scorchia Brick Wall
+- [ ] `item:create:small_scorchia_bricks` — Small Scorchia Bricks
+- [ ] `item:create:small_scoria_brick_slab` — Small Scoria Brick Slab
+- [ ] `item:create:small_scoria_brick_stairs` — Small Scoria Brick Stairs
+- [ ] `item:create:small_scoria_brick_wall` — Small Scoria Brick Wall
+- [ ] `item:create:small_scoria_bricks` — Small Scoria Bricks
+- [ ] `item:create:small_tuff_brick_slab` — Small Tuff Brick Slab
+- [ ] `item:create:small_tuff_brick_stairs` — Small Tuff Brick Stairs
+- [ ] `item:create:small_tuff_brick_wall` — Small Tuff Brick Wall
+- [ ] `item:create:small_tuff_bricks` — Small Tuff Bricks
+- [ ] `item:create:small_veridium_brick_slab` — Small Veridium Brick Slab
+- [ ] `item:create:small_veridium_brick_stairs` — Small Veridium Brick Stairs
+- [ ] `item:create:small_veridium_brick_wall` — Small Veridium Brick Wall
+- [ ] `item:create:small_veridium_bricks` — Small Veridium Bricks
+- [ ] `item:create:spruce_window` — Spruce Window
+- [ ] `item:create:spruce_window_pane` — Spruce Window Pane
+- [ ] `item:create:tiled_glass` — Tiled Glass
+- [ ] `item:create:tiled_glass_pane` — Tiled Glass Pane
+- [ ] `item:create:train_door` — Train Door
+- [ ] `item:create:train_trapdoor` — Train Trapdoor
+- [ ] `item:create:tuff_pillar` — Tuff Pillar
+- [ ] `item:create:veridium` — Veridium
+- [ ] `item:create:veridium_pillar` — Veridium Pillar
+- [ ] `item:create:vertical_framed_glass` — Vertical Framed Glass
+- [ ] `item:create:vertical_framed_glass_pane` — Vertical Framed Glass Pane
+- [ ] `item:create:warped_window` — Warped Window
+- [ ] `item:create:warped_window_pane` — Warped Window Pane
+- [ ] `item:create:waxed_copper_shingle_slab` — Waxed Copper Shingle Slab
+- [ ] `item:create:waxed_copper_shingle_stairs` — Waxed Copper Shingle Stairs
+- [ ] `item:create:waxed_copper_shingles` — Waxed Copper Shingles
+- [ ] `item:create:waxed_copper_tile_slab` — Waxed Copper Tile Slab
+- [ ] `item:create:waxed_copper_tile_stairs` — Waxed Copper Tile Stairs
+- [ ] `item:create:waxed_copper_tiles` — Waxed Copper Tiles
+- [ ] `item:create:waxed_exposed_copper_shingle_slab` — Waxed Exposed Copper Shingle Slab
+- [ ] `item:create:waxed_exposed_copper_shingle_stairs` — Waxed Exposed Copper Shingle Stairs
+- [ ] `item:create:waxed_exposed_copper_shingles` — Waxed Exposed Copper Shingles
+- [ ] `item:create:waxed_exposed_copper_tile_slab` — Waxed Exposed Copper Tile Slab
+- [ ] `item:create:waxed_exposed_copper_tile_stairs` — Waxed Exposed Copper Tile Stairs
+- [ ] `item:create:waxed_exposed_copper_tiles` — Waxed Exposed Copper Tiles
+- [ ] `item:create:waxed_oxidized_copper_shingle_slab` — Waxed Oxidized Copper Shingle Slab
+- [ ] `item:create:waxed_oxidized_copper_shingle_stairs` — Waxed Oxidized Copper Shingle Stairs
+- [ ] `item:create:waxed_oxidized_copper_shingles` — Waxed Oxidized Copper Shingles
+- [ ] `item:create:waxed_oxidized_copper_tile_slab` — Waxed Oxidized Copper Tile Slab
+- [ ] `item:create:waxed_oxidized_copper_tile_stairs` — Waxed Oxidized Copper Tile Stairs
+- [ ] `item:create:waxed_oxidized_copper_tiles` — Waxed Oxidized Copper Tiles
+- [ ] `item:create:waxed_weathered_copper_shingle_slab` — Waxed Weathered Copper Shingle Slab
+- [ ] `item:create:waxed_weathered_copper_shingle_stairs` — Waxed Weathered Copper Shingle Stairs
+- [ ] `item:create:waxed_weathered_copper_shingles` — Waxed Weathered Copper Shingles
+- [ ] `item:create:waxed_weathered_copper_tile_slab` — Waxed Weathered Copper Tile Slab
+- [ ] `item:create:waxed_weathered_copper_tile_stairs` — Waxed Weathered Copper Tile Stairs
+- [ ] `item:create:waxed_weathered_copper_tiles` — Waxed Weathered Copper Tiles
+- [ ] `item:create:weathered_copper_shingle_slab` — Weathered Copper Shingle Slab
+- [ ] `item:create:weathered_copper_shingle_stairs` — Weathered Copper Shingle Stairs
+- [ ] `item:create:weathered_copper_shingles` — Weathered Copper Shingles
+- [ ] `item:create:weathered_copper_tile_slab` — Weathered Copper Tile Slab
+- [ ] `item:create:weathered_copper_tile_stairs` — Weathered Copper Tile Stairs
+- [ ] `item:create:weathered_copper_tiles` — Weathered Copper Tiles
+- [ ] `item:create:weathered_iron_block` — Block of Weathered Iron
+- [ ] `item:create:weathered_iron_window` — Weathered Iron Window
+- [ ] `item:create:weathered_iron_window_pane` — Weathered Iron Window Pane
+- [ ] `item:create:white_table_cloth` — White Table Cloth
+- [ ] `item:create:yellow_table_cloth` — Yellow Table Cloth
+- [ ] `item:create:zinc_block` — Block of Zinc
+- [ ] `item:create:zinc_ore` — Zinc Ore
+
+## Block entities (114)
+
+- [ ] `block_entity:create:adjustable_chain_gearshift`
+- [ ] `block_entity:create:analog_lever`
+- [ ] `block_entity:create:andesite_tunnel`
+- [ ] `block_entity:create:backtank`
+- [ ] `block_entity:create:basin`
+- [ ] `block_entity:create:belt`
+- [ ] `block_entity:create:blaze_heater`
+- [ ] `block_entity:create:bogey`
+- [ ] `block_entity:create:brass_tunnel`
+- [ ] `block_entity:create:cart_assembler`
+- [ ] `block_entity:create:chain_conveyor`
+- [ ] `block_entity:create:chassis`
+- [ ] `block_entity:create:chute`
+- [ ] `block_entity:create:clipboard`
+- [ ] `block_entity:create:clockwork_bearing`
+- [ ] `block_entity:create:clutch`
+- [ ] `block_entity:create:content_observer`
+- [ ] `block_entity:create:contraption_controls`
+- [ ] `block_entity:create:copycat`
+- [ ] `block_entity:create:creative_crate`
+- [ ] `block_entity:create:creative_fluid_tank`
+- [ ] `block_entity:create:crushing_wheel`
+- [ ] `block_entity:create:crushing_wheel_controller`
+- [ ] `block_entity:create:cuckoo_clock`
+- [ ] `block_entity:create:cursed_bell`
+- [ ] `block_entity:create:deployer`
+- [ ] `block_entity:create:depot`
+- [ ] `block_entity:create:desk_bell`
+- [ ] `block_entity:create:display_link`
+- [ ] `block_entity:create:drill`
+- [ ] `block_entity:create:elevator_contact`
+- [ ] `block_entity:create:elevator_pulley`
+- [ ] `block_entity:create:encased_cogwheel`
+- [ ] `block_entity:create:encased_fan`
+- [ ] `block_entity:create:encased_fluid_pipe`
+- [ ] `block_entity:create:encased_large_cogwheel`
+- [ ] `block_entity:create:encased_shaft`
+- [ ] `block_entity:create:factory_panel`
+- [ ] `block_entity:create:fake_track`
+- [ ] `block_entity:create:flap_display`
+- [ ] `block_entity:create:fluid_pipe`
+- [ ] `block_entity:create:fluid_tank`
+- [ ] `block_entity:create:fluid_valve`
+- [ ] `block_entity:create:flywheel`
+- [ ] `block_entity:create:funnel`
+- [ ] `block_entity:create:gantry_pinion`
+- [ ] `block_entity:create:gantry_shaft`
+- [ ] `block_entity:create:gearbox`
+- [ ] `block_entity:create:gearshift`
+- [ ] `block_entity:create:glass_fluid_pipe`
+- [ ] `block_entity:create:hand_crank`
+- [ ] `block_entity:create:harvester`
+- [ ] `block_entity:create:hose_pulley`
+- [ ] `block_entity:create:item_drain`
+- [ ] `block_entity:create:item_hatch`
+- [ ] `block_entity:create:item_vault`
+- [ ] `block_entity:create:large_water_wheel`
+- [ ] `block_entity:create:lectern_controller`
+- [ ] `block_entity:create:mechanical_arm`
+- [ ] `block_entity:create:mechanical_bearing`
+- [ ] `block_entity:create:mechanical_crafter`
+- [ ] `block_entity:create:mechanical_mixer`
+- [ ] `block_entity:create:mechanical_piston`
+- [ ] `block_entity:create:mechanical_press`
+- [ ] `block_entity:create:mechanical_pump`
+- [ ] `block_entity:create:mechanical_roller`
+- [ ] `block_entity:create:millstone`
+- [ ] `block_entity:create:motor`
+- [ ] `block_entity:create:nixie_tube`
+- [ ] `block_entity:create:nozzle`
+- [ ] `block_entity:create:package_frogport`
+- [ ] `block_entity:create:package_postbox`
+- [ ] `block_entity:create:packager`
+- [ ] `block_entity:create:packager_link`
+- [ ] `block_entity:create:peculiar_bell`
+- [ ] `block_entity:create:placard`
+- [ ] `block_entity:create:portable_fluid_interface`
+- [ ] `block_entity:create:portable_storage_interface`
+- [ ] `block_entity:create:powered_shaft`
+- [ ] `block_entity:create:pulse_extender`
+- [ ] `block_entity:create:pulse_repeater`
+- [ ] `block_entity:create:pulse_timer`
+- [ ] `block_entity:create:redstone_link`
+- [ ] `block_entity:create:redstone_requester`
+- [ ] `block_entity:create:repackager`
+- [ ] `block_entity:create:rope_pulley`
+- [ ] `block_entity:create:rotation_speed_controller`
+- [ ] `block_entity:create:saw`
+- [ ] `block_entity:create:schematic_table`
+- [ ] `block_entity:create:schematicannon`
+- [ ] `block_entity:create:sequenced_gearshift`
+- [ ] `block_entity:create:simple_kinetic`
+- [ ] `block_entity:create:sliding_door`
+- [ ] `block_entity:create:smart_chute`
+- [ ] `block_entity:create:smart_fluid_pipe`
+- [ ] `block_entity:create:speedometer`
+- [ ] `block_entity:create:spout`
+- [ ] `block_entity:create:steam_engine`
+- [ ] `block_entity:create:steam_whistle`
+- [ ] `block_entity:create:sticker`
+- [ ] `block_entity:create:stock_ticker`
+- [ ] `block_entity:create:stockpile_switch`
+- [ ] `block_entity:create:stressometer`
+- [ ] `block_entity:create:table_cloth`
+- [ ] `block_entity:create:toolbox`
+- [ ] `block_entity:create:track`
+- [ ] `block_entity:create:track_observer`
+- [ ] `block_entity:create:track_signal`
+- [ ] `block_entity:create:track_station`
+- [ ] `block_entity:create:turntable`
+- [ ] `block_entity:create:valve_handle`
+- [ ] `block_entity:create:water_wheel`
+- [ ] `block_entity:create:weighted_ejector`
+- [ ] `block_entity:create:windmill_bearing`
+
+## Entités (9)
+
+- [ ] `entity_type:create:carriage_contraption`
+- [ ] `entity_type:create:contraption`
+- [ ] `entity_type:create:crafting_blueprint`
+- [ ] `entity_type:create:gantry_contraption`
+- [ ] `entity_type:create:package`
+- [ ] `entity_type:create:potato_projectile`
+- [ ] `entity_type:create:seat`
+- [ ] `entity_type:create:stationary_contraption`
+- [ ] `entity_type:create:super_glue`
+
+## Menus (14)
+
+- [ ] `menu_type:create:attribute_filter`
+- [ ] `menu_type:create:crafting_blueprint`
+- [ ] `menu_type:create:factory_panel_set_item`
+- [ ] `menu_type:create:filter`
+- [ ] `menu_type:create:linked_controller`
+- [ ] `menu_type:create:package_filter`
+- [ ] `menu_type:create:package_port`
+- [ ] `menu_type:create:redstone_requester`
+- [ ] `menu_type:create:schedule`
+- [ ] `menu_type:create:schematic_table`
+- [ ] `menu_type:create:schematicannon`
+- [ ] `menu_type:create:stock_keeper_category`
+- [ ] `menu_type:create:stock_keeper_request`
+- [ ] `menu_type:create:toolbox`
+
+## Types de recettes (19)
+
+- [ ] `recipe_type:create:conversion`
+- [ ] `recipe_type:create:crushing`
+- [ ] `recipe_type:create:cutting`
+- [ ] `recipe_type:create:milling`
+- [ ] `recipe_type:create:basin`
+- [ ] `recipe_type:create:mixing`
+- [ ] `recipe_type:create:compacting`
+- [ ] `recipe_type:create:pressing`
+- [ ] `recipe_type:create:sandpaper_polishing`
+- [ ] `recipe_type:create:splashing`
+- [ ] `recipe_type:create:haunting`
+- [ ] `recipe_type:create:deploying`
+- [ ] `recipe_type:create:filling`
+- [ ] `recipe_type:create:emptying`
+- [ ] `recipe_type:create:item_application`
+- [ ] `recipe_type:create:mechanical_crafting`
+- [ ] `recipe_type:create:sequenced_assembly`
+- [ ] `recipe_type:create:toolbox_dyeing`
+- [ ] `recipe_type:create:item_copying`
+
+## Fluides (4)
+
+- [ ] `fluid:create:chocolate`
+- [ ] `fluid:create:honey`
+- [ ] `fluid:create:potion`
+- [ ] `fluid:create:tea`
+
+## Sources d'affichage (26)
+
+- [ ] `display_source:create:accumulate_items`
+- [ ] `display_source:create:boiler`
+- [ ] `display_source:create:computer`
+- [ ] `display_source:create:count_fluids`
+- [ ] `display_source:create:count_items`
+- [ ] `display_source:create:current_floor`
+- [ ] `display_source:create:death_count`
+- [ ] `display_source:create:enchant_power`
+- [ ] `display_source:create:entity_name`
+- [ ] `display_source:create:fill_level`
+- [ ] `display_source:create:gauge_status`
+- [ ] `display_source:create:item_names`
+- [ ] `display_source:create:item_throughput`
+- [ ] `display_source:create:kinetic_speed`
+- [ ] `display_source:create:kinetic_stress`
+- [ ] `display_source:create:list_fluids`
+- [ ] `display_source:create:list_items`
+- [ ] `display_source:create:nixie_tube`
+- [ ] `display_source:create:observed_train_name`
+- [ ] `display_source:create:read_package_address`
+- [ ] `display_source:create:redstone_power`
+- [ ] `display_source:create:scoreboard`
+- [ ] `display_source:create:station_summary`
+- [ ] `display_source:create:stopwatch`
+- [ ] `display_source:create:time_of_day`
+- [ ] `display_source:create:train_status`
+
+## Cibles d'affichage (4)
+
+- [ ] `display_target:create:display_board`
+- [ ] `display_target:create:lectern`
+- [ ] `display_target:create:nixie_tube`
+- [ ] `display_target:create:sign`
