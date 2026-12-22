@@ -32,7 +32,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:brass_encased_shaft` — Brass Encased Shaft
 - [ ] `block:create:chain_conveyor` — Chain Conveyor
 - [ ] `block:create:chute` — Chute
-- [ ] `block:create:clutch` — Clutch
+- [x] `block:create:clutch` — Clutch
 - [x] `block:create:cogwheel` — Cogwheel
 - [x] `block:create:creative_motor` — Creative Motor
 - [ ] `block:create:crushing_wheel` — Crushing Wheel
@@ -41,8 +41,8 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:depot` — Depot
 - [ ] `block:create:encased_chain_drive` — Encased Chain Drive
 - [ ] `block:create:encased_fan` — Encased Fan
-- [ ] `block:create:gearbox` — Gearbox
-- [ ] `block:create:gearshift` — Gearshift
+- [x] `block:create:gearbox` — Gearbox
+- [x] `block:create:gearshift` — Gearshift
 - [ ] `block:create:hand_crank` — Hand Crank
 - [x] `block:create:large_cogwheel` — Large Cogwheel
 - [ ] `block:create:large_water_wheel` — Large Water Wheel
@@ -696,7 +696,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:chain_conveyor` — Chain Conveyor
 - [ ] `item:create:chest_minecart_contraption` — Chest Minecart Contraption
 - [ ] `item:create:chute` — Chute
-- [ ] `item:create:clutch` — Clutch
+- [x] `item:create:clutch` — Clutch
 - [x] `item:create:cogwheel` — Cogwheel
 - [ ] `item:create:copper_backtank` — Copper Backtank
 - [ ] `item:create:copper_backtank_placeable` — Copper Backtank Placeable
@@ -711,8 +711,8 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:encased_chain_drive` — Encased Chain Drive
 - [ ] `item:create:encased_fan` — Encased Fan
 - [ ] `item:create:furnace_minecart_contraption` — Furnace Minecart Contraption
-- [ ] `item:create:gearbox` — Gearbox
-- [ ] `item:create:gearshift` — Gearshift
+- [x] `item:create:gearbox` — Gearbox
+- [x] `item:create:gearshift` — Gearshift
 - [ ] `item:create:goggles` — Engineer's Goggles
 - [ ] `item:create:hand_crank` — Hand Crank
 - [x] `item:create:large_cogwheel` — Large Cogwheel
@@ -737,7 +737,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:stressometer` — Stressometer
 - [ ] `item:create:super_glue` — Super Glue
 - [ ] `item:create:turntable` — Turntable
-- [ ] `item:create:vertical_gearbox` — Vertical Gearbox
+- [x] `item:create:vertical_gearbox` — Vertical Gearbox
 - [ ] `item:create:water_wheel` — Water Wheel
 - [ ] `item:create:weighted_ejector` — Weighted Ejector
 - [ ] `item:create:wooden_bracket` — Wooden Bracket
@@ -1398,7 +1398,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block_entity:create:chute`
 - [ ] `block_entity:create:clipboard`
 - [ ] `block_entity:create:clockwork_bearing`
-- [ ] `block_entity:create:clutch`
+- [x] `block_entity:create:clutch`
 - [ ] `block_entity:create:content_observer`
 - [ ] `block_entity:create:contraption_controls`
 - [ ] `block_entity:create:copycat`
@@ -1430,8 +1430,8 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block_entity:create:funnel`
 - [ ] `block_entity:create:gantry_pinion`
 - [ ] `block_entity:create:gantry_shaft`
-- [ ] `block_entity:create:gearbox`
-- [ ] `block_entity:create:gearshift`
+- [x] `block_entity:create:gearbox`
+- [x] `block_entity:create:gearshift`
 - [ ] `block_entity:create:glass_fluid_pipe`
 - [ ] `block_entity:create:hand_crank`
 - [ ] `block_entity:create:harvester`

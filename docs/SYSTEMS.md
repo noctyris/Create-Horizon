@@ -7,28 +7,30 @@ Cette liste complète l'inventaire des blocs et objets. Un système n'est valid�
 - [x] Manifeste du mod, build natif épinglé et chargement dans Horizon.
 - [ ] Registre de contenu : blocs, objets, block entities, entités, menus, fluides, recettes.
 - [ ] Sauvegarde et rechargement des block entities, des inventaires et des données du monde.
-- [ ] Synchronisation client/serveur des états, vitesses, valeurs et inventaires.
+- [ ] Synchronisation client/serveur des états, vitesses, valeurs et inventaires (vitesses et `InputFace` des blocs cinétiques vérifiés ; reste les autres valeurs et inventaires).
 - [ ] Inventaires : items, fluides, limites de pile, insertion/extraction, comparateurs.
-- [ ] Redstone : signaux, changements de voisins, alimentation, verrouillage.
+- [ ] Redstone : signaux, changements de voisins, alimentation, verrouillage (alimentation de gearshift et clutch vérifiée ; reste le reste).
 - [ ] Pipeline d'assets local depuis le JAR (textures, modèles, langues, sons, polices), sans versionner les assets.
-- [ ] Chargement des recettes, tags, tables de butin et données générées de Create 6.0.10.
+- [ ] Chargement des recettes, tags, tables de butin et données générées de Create 6.0.10 (tables de butin des sept blocs cinétiques vérifiées et tags de minage complétés ; reste le reste).
 - [ ] Rendu : modèles JSON, blockstates, modèles partiels, rendu cinétique (Flywheel), rendu des entités, particules, animations.
 - [ ] Interface : écrans de conteneurs, Value Settings, filtres, schémas, listes, boîtes à outils, presse-papiers, contrôleur lié, horaires, panneaux d'usine.
 - [ ] Infobulles de lunettes, Ponder, sons, commandes, configuration.
 - [x] Orientation de base validée en jeu : axe d'arbre/engrenage par face cliquée, facing du moteur selon le regard et l'accroupissement.
-- [ ] Placement : alignement automatique sur les raccords, aperçu fantôme, ponts de bloc, pose multiple.
+- [x] Placement aligné sur les raccords voisins validé en jeu (arbre, engrenages, boîte verticale, gearshift, clutch, moteur), y compris le placement accroupi.
+- [ ] Placement : aperçu fantôme, ponts de bloc, pose multiple.
 
 ## 2. Cinétique
 
 - [ ] Solveur du réseau cinétique complet : stress, surcharge, caches, boîtes de vitesses, variateurs, chaînes.
-- [x] Réseau cinétique minimal validé en jeu : arbre, petit/grand engrenage, moteur créatif (vitesses, sens, rapports, casse, sauvegarde/rechargement).
+- [x] Réseau cinétique local validé en jeu : arbre, petit/grand engrenage, moteur créatif, boîte, inverseur et embrayage (vitesses, sens, rapports, inversion, coupure, casse, sauvegarde/rechargement).
 - [ ] Stress : sources, consommateurs, impact, surcharge, vitesses maximales.
 - [x] Arbre, petit engrenage et grand engrenage.
-- [ ] Boîte de vitesses, boîte de vitesses verticale.
+- [x] Boîte de vitesses et boîte de vitesses verticale (`create:gearbox`, objet `create:vertical_gearbox`) : alignement, quatre côtés, axes Y et Z, rendu, butin de base ; butin `vertical_gearbox` non spécialisé.
 - [ ] Arbres et engrenages blindés (andésite, laiton, bois), caissons et textures connectées.
 - [x] Moteur créatif.
 - [ ] Roue à eau, roue à aubes, manivelle, roulement à vent et voiles.
-- [ ] Embrayage, inverseur, inverseur à chaîne réglable, variateur de vitesse, variateur de rotation.
+- [x] Embrayage et inverseur (`create:clutch`, `create:gearshift`) : alignement, redstone, coupure, inversion, `InputFace`, rendu et butin.
+- [ ] Inverseur à chaîne réglable, variateur de vitesse, variateur de rotation.
 - [ ] Compteur de vitesse, stressomètre, tachymètre.
 - [ ] Volant d'inertie, table tournante, arbre motorisé, arbre de transmission.
 - [ ] Courroies : pose, connexion, verticales, mouvement des objets, entonnoirs de courroie, physics des objets.

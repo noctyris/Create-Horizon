@@ -2,6 +2,9 @@
   "values": [
     "create:andesite_casing",
     "create:cogwheel",
-    "create:large_cogwheel"
+    "create:large_cogwheel",
+    "create:gearbox",
+    "create:gearshift",
+    "create:clutch"
   ]
 }

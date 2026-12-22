@@ -4,6 +4,9 @@
     "create:shaft",
     "create:cogwheel",
     "create:large_cogwheel",
-    "create:creative_motor"
+    "create:creative_motor",
+    "create:gearbox",
+    "create:gearshift",
+    "create:clutch"
   ]
 }

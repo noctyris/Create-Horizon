@@ -19,9 +19,10 @@ Chaque jalon se termine par un test en jeu sur l'instance `create-test`. Un él�
 ## M2 — Cinétique, placement et réglages (en cours)
 
 - Validé en jeu (tranche 1) : `create:shaft`, `create:cogwheel`, `create:large_cogwheel` et `create:creative_motor` — placement orienté, réseau cinétique minimal (moteur 16 RPM, transmission coaxiale, rapports petit/petit et petit/grand), rendu animé, butin et sauvegarde/rechargement. Détails et écarts dans le README.
-- Réseau cinétique : arbres, engrenages, vitesses, sens, stress et surcharge.
-- Blocs : arbre, engrenages, boîtes de vitesses, embrayages, inverseurs, variateur, moteur créatif, roues à eau, moulins, manivelle, jauges, arbres et engrenages blindés.
-- Placement automatique sur les raccords existants, aperçu fantôme, orientation.
+- Validé en jeu (tranche 2) : `create:gearbox`, l'objet `create:vertical_gearbox`, `create:gearshift` et `create:clutch` — alignement sur les raccords voisins, inversion/coupure redstone, `InputFace`, rendu et butin. Détails et écarts dans le README.
+- Réseau cinétique complet : stress, surcharge, caches, solveur global ; le réseau local minimal avec boîte, inverseur et embrayage de base est fait.
+- Blocs restants : variateur, roues à eau, moulins, manivelle, jauges, arbres et engrenages blindés, etc.
+- Placement automatique sur les raccords existants : fait pour arbre, engrenages, boîte verticale, gearshift, clutch et moteur ; reste l'aperçu fantôme, la pose multiple et les autres blocs.
 - Écran de réglage des valeurs (Value Settings) et boîtes de valeurs pour tous les blocs concernés.
 - Courroies, tunnels, entonnoirs et dépôts (système de convoyage de base).
 

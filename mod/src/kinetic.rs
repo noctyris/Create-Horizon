@@ -1,20 +1,25 @@
-//! Minimal kinetic network: shaft, cogwheel, large cogwheel and creative motor.
+//! Minimal kinetic network: shafts, cogwheels, gearbox, gearshift, clutch and
+//! creative motor.
 //!
 //! Each ticking block entity derives its own speed from the block states around it:
-//! motors generate 16 RPM, shafts and cogwheels transmit it coaxially, and cogwheels
-//! mesh with their neighbours. A later milestone can move this to a cached network.
+//! motors generate 16 RPM, shafts and cogwheels transmit it coaxially, cogwheels
+//! mesh with their neighbours, a gearbox turns its four side shafts by face, a
+//! powered gearshift reverses one end, and a powered clutch takes rotation from one
+//! side only. A later milestone can move this to a cached network.
 
 use std::collections::{HashMap, VecDeque};
 use std::sync::RwLock;
 
 use mod_api::{
     BlockEntityEvent, BlockEntityPart, BlockEntitySubmitEvent, BlockEntityTickEvent,
-    BlockEntityTickReply, BlockEntityTicksEvent, BlockEntityUpdateTagEvent, BlockPart, BlockState,
-    ClientHost, Compound, Direction, Host, Identifier, LevelHost, LevelRef, LevelSide, ModelRef,
-    Registrar, ServerHost, StandaloneModelsEvent, StateForPlacementEvent, Tag,
+    BlockEntityTickReply, BlockEntityTicksEvent, BlockEntityUpdateTagEvent, BlockFace, BlockPart,
+    BlockState, ClientHost, Compound, Direction, Host, Identifier, ItemPart, LevelHost, LevelRef,
+    LevelSide, ModelRef, OnBlockPlacedByEvent, Registrar, ServerHost, StandaloneModelsEvent,
+    StateForPlacementEvent, Tag,
 };
 
 const SPEED_KEY: &str = "Speed";
+const INPUT_KEY: &str = "InputFace";
 const MOTOR_RPM: f32 = 16.0;
 const MAX_COMPONENT_NODES: usize = 512;
 const SHAFT_HALF_MODEL: &str = "create:block/shaft_half";
@@ -28,6 +33,9 @@ enum Kind {
     Cogwheel,
     LargeCogwheel,
     Motor,
+    Gearbox,
+    Gearshift,
+    Clutch,
 }
 
 impl Kind {
@@ -37,6 +45,9 @@ impl Kind {
             "create:cogwheel" => Some(Self::Cogwheel),
             "create:large_cogwheel" => Some(Self::LargeCogwheel),
             "create:creative_motor" => Some(Self::Motor),
+            "create:gearbox" => Some(Self::Gearbox),
+            "create:gearshift" => Some(Self::Gearshift),
+            "create:clutch" => Some(Self::Clutch),
             _ => None,
         }
     }
@@ -51,12 +62,14 @@ struct Node {
     kind: Kind,
     axis: usize,
     facing: Direction,
+    powered: bool,
 }
 
 impl Node {
     fn has_shaft_towards(self, face: Direction) -> bool {
         match self.kind {
             Kind::Motor => face == self.facing,
+            Kind::Gearbox => face_axis(face) != self.axis,
             _ => face_axis(face) == self.axis,
         }
     }
@@ -106,6 +119,43 @@ fn face_name(face: Direction) -> &'static str {
     }
 }
 
+fn face_from_name(name: &str) -> Option<Direction> {
+    Direction::ALL
+        .into_iter()
+        .find(|direction| face_name(*direction) == name)
+}
+
+fn face_sign_value(face: Direction) -> f32 {
+    match face {
+        Direction::East | Direction::Up | Direction::South => 1.0,
+        _ => -1.0,
+    }
+}
+
+fn block_face_direction(face: BlockFace) -> Direction {
+    match face {
+        BlockFace::Down => Direction::Down,
+        BlockFace::Up => Direction::Up,
+        BlockFace::North => Direction::North,
+        BlockFace::South => Direction::South,
+        BlockFace::West => Direction::West,
+        BlockFace::East => Direction::East,
+        _ => Direction::South,
+    }
+}
+
+fn axis_faces(axis: usize) -> [Direction; 2] {
+    match axis {
+        0 => [Direction::West, Direction::East],
+        1 => [Direction::Down, Direction::Up],
+        _ => [Direction::North, Direction::South],
+    }
+}
+
+fn bool_name(value: bool) -> &'static str {
+    if value { "true" } else { "false" }
+}
+
 fn add(a: [i32; 3], b: [i32; 3]) -> [i32; 3] {
     [a[0] + b[0], a[1] + b[1], a[2] + b[2]]
 }
@@ -126,19 +176,25 @@ fn parse_node(text: &str) -> Option<Node> {
     match kind {
         Kind::Motor => {
             let name = property(properties, "facing")?;
-            let facing = Direction::ALL
-                .into_iter()
-                .find(|direction| face_name(*direction) == name)?;
+            let facing = face_from_name(name)?;
             Some(Node {
                 kind,
                 axis: face_axis(facing),
                 facing,
+                powered: false,
             })
         }
+        Kind::Gearshift | Kind::Clutch => Some(Node {
+            kind,
+            axis: axis_index(property(properties, "axis")?)?,
+            facing: Direction::South,
+            powered: property(properties, "powered") == Some("true"),
+        }),
         _ => Some(Node {
             kind,
             axis: axis_index(property(properties, "axis")?)?,
             facing: Direction::South,
+            powered: false,
         }),
     }
 }
@@ -153,6 +209,23 @@ fn motor_speed(facing: Direction) -> f32 {
     match facing {
         Direction::East | Direction::Up | Direction::South => MOTOR_RPM,
         _ => -MOTOR_RPM,
+    }
+}
+
+/// How the shaft end on `face` turns relative to the block's own speed.
+fn face_sign(node: Node, face: Direction) -> f32 {
+    match node.kind {
+        Kind::Gearbox => {
+            let first = if node.axis == 0 { 1 } else { 0 };
+            let sign = face_sign_value(face);
+            if face_axis(face) == first {
+                sign
+            } else {
+                -sign
+            }
+        }
+        Kind::Gearshift if node.powered => face_sign_value(face),
+        _ => 1.0,
     }
 }
 
@@ -173,7 +246,7 @@ fn modifier(from: Node, to: Node, diff: [i32; 3]) -> Option<f32> {
             .into_iter()
             .find(|direction| direction.normal() == diff)?;
         if from.has_shaft_towards(direction) && to.has_shaft_towards(direction.opposite()) {
-            return Some(1.0);
+            return Some(face_sign(from, direction) * face_sign(to, direction.opposite()));
         }
     }
 
@@ -268,12 +341,14 @@ fn neighbours(
     out
 }
 
-/// Solve the connected kinetic component containing `origin`.
-fn solve_speed(host: &dyn Host, origin: [i32; 3]) -> f32 {
-    let Some(level) = host.level(host.dimension()) else {
+/// Solve the ordinary connected kinetic component containing `origin`. A powered
+/// clutch stops propagation: it is part of the network that reaches it, but nothing
+/// crosses it to the other side.
+fn solve_network(host: &dyn Host, level: LevelRef, origin: [i32; 3]) -> f32 {
+    let Some(origin_node) = node_at(host, level, origin) else {
         return 0.0;
     };
-    if node_at(host, level, origin).is_none() {
+    if origin_node.kind == Kind::Clutch && origin_node.powered {
         return 0.0;
     }
 
@@ -292,6 +367,9 @@ fn solve_speed(host: &dyn Host, origin: [i32; 3]) -> f32 {
         let Some(node) = node_at(host, level, pos) else {
             continue;
         };
+        if node.kind == Kind::Clutch && node.powered {
+            continue;
+        }
         let ratio = rel[&pos];
         if node.kind == Kind::Motor {
             let speed = motor_speed(node.facing) / ratio;
@@ -323,6 +401,118 @@ fn solve_speed(host: &dyn Host, origin: [i32; 3]) -> f32 {
     }
 }
 
+/// A powered clutch takes rotation from the side that reaches it and passes none to
+/// the other side. The side it used last time wins a tie, as the clutch stays
+/// attached to its source.
+fn solve_clutch(
+    host: &dyn Host,
+    level: LevelRef,
+    origin: [i32; 3],
+    node: Node,
+    previous_input: Option<Direction>,
+) -> (f32, Option<Direction>) {
+    let mut matches: Vec<(Direction, f32)> = Vec::new();
+    for face in axis_faces(node.axis) {
+        let next = add(origin, face.normal());
+        let Some(neighbor) = node_at(host, level, next) else {
+            continue;
+        };
+        if !neighbor.has_shaft_towards(face.opposite()) {
+            continue;
+        }
+        let neighbor_speed = solve_network(host, level, next);
+        let speed = neighbor_speed * face_sign(neighbor, face.opposite());
+        if speed.abs() > 0.0001 {
+            matches.push((face, speed));
+        }
+    }
+    if let Some(previous) = previous_input
+        && let Some((face, speed)) = matches.iter().find(|(face, _)| *face == previous)
+    {
+        return (*speed, Some(*face));
+    }
+    if let Some((face, speed)) = matches.first() {
+        return (*speed, Some(*face));
+    }
+    (0.0, None)
+}
+
+fn solve_speed(
+    host: &dyn Host,
+    origin: [i32; 3],
+    previous_input: Option<Direction>,
+) -> (f32, Option<Direction>) {
+    let Some(level) = host.level(host.dimension()) else {
+        return (0.0, None);
+    };
+    let Some(node) = node_at(host, level, origin) else {
+        return (0.0, None);
+    };
+    if node.kind == Kind::Clutch && node.powered {
+        return solve_clutch(host, level, origin, node, previous_input);
+    }
+    (solve_network(host, level, origin), None)
+}
+
+/// Create's `RotatedPillarKineticBlock.getPreferredAxis` / `DirectionalKineticBlock.getPreferredFacing`:
+/// the side of a shaft end pointing into `pos`, when all such ends share one axis.
+fn preferred_shaft(host: &dyn Host, level: LevelRef, pos: [i32; 3]) -> Option<Direction> {
+    let mut first_axis = None;
+    let mut preferred = None;
+    for side in Direction::ALL {
+        let next = add(pos, side.normal());
+        let Some(neighbor) = node_at(host, level, next) else {
+            continue;
+        };
+        if !neighbor.has_shaft_towards(side.opposite()) {
+            continue;
+        }
+        let axis = face_axis(side);
+        match first_axis {
+            Some(first) if first != axis => return None,
+            _ => first_axis = Some(axis),
+        }
+        preferred = Some(side);
+    }
+    preferred
+}
+
+/// The `axis` of a gearbox placed by the Vertical Gearbox item:
+/// `VerticalGearboxItem.updateCustomBlockEntityTag`.
+fn vertical_gearbox_axis(host: &dyn Host, level: LevelRef, pos: [i32; 3], yaw: f32) -> usize {
+    let mut preferred_axis: Option<usize> = None;
+    for side in [
+        Direction::North,
+        Direction::South,
+        Direction::West,
+        Direction::East,
+    ] {
+        let next = add(pos, side.normal());
+        let Some(neighbor) = node_at(host, level, next) else {
+            continue;
+        };
+        if !neighbor.has_shaft_towards(side.opposite()) {
+            continue;
+        }
+        let axis = face_axis(side);
+        match preferred_axis {
+            Some(previous) if previous != axis => {
+                preferred_axis = None;
+                break;
+            }
+            _ => preferred_axis = Some(axis),
+        }
+    }
+    match preferred_axis {
+        None => {
+            let facing = looking(yaw, 0.0);
+            if face_axis(facing) == 2 { 0 } else { 2 }
+        }
+        Some(0) => 2,
+        Some(_) => 0,
+    }
+}
+
 fn speed_of(nbt: &Compound) -> f32 {
     match nbt.get(&SPEED_KEY.into()) {
         Some(Tag::Float(bits)) => f32::from_bits(*bits),
@@ -332,6 +522,18 @@ fn speed_of(nbt: &Compound) -> f32 {
 
 fn set_speed(nbt: &mut Compound, speed: f32) {
     nbt.insert(SPEED_KEY.into(), Tag::Float(speed.to_bits()));
+}
+
+fn input_of(nbt: &Compound) -> Option<Direction> {
+    match nbt.get(&INPUT_KEY.into()) {
+        Some(Tag::String(name)) => face_from_name(&name.to_string_lossy()),
+        _ => None,
+    }
+}
+
+fn set_input(nbt: &mut Compound, input: Option<Direction>) {
+    let name = input.map(face_name).unwrap_or("");
+    nbt.insert(INPUT_KEY.into(), Tag::String(name.into()));
 }
 
 fn rotation_phase(pos: [i32; 3], axis: usize, large: bool) -> f32 {
@@ -381,6 +583,24 @@ fn face_south(draw: &mut dyn mod_api::BlockEntityDrawContext, face: Direction) {
     }
 }
 
+fn draw_half(
+    draw: &mut dyn mod_api::BlockEntityDrawContext,
+    face: Direction,
+    turn: f32,
+    phase: f32,
+) {
+    draw.spin(axis_unit(face_axis(face)), CENTRE, turn, phase);
+    draw.push();
+    face_south(draw, face);
+    if let Some(model) = *SHAFT_HALF
+        .read()
+        .unwrap_or_else(|poison| poison.into_inner())
+    {
+        let _ = draw.model(model, 0xFFFF_FFFF);
+    }
+    draw.pop();
+}
+
 fn draw_entity(host: &dyn ClientHost, event: &mut BlockEntitySubmitEvent<'_>) {
     let Some(kind) = Kind::of(event.block) else {
         return;
@@ -393,6 +613,7 @@ fn draw_entity(host: &dyn ClientHost, event: &mut BlockEntitySubmitEvent<'_>) {
     };
     let speed = speed_of(&event.entity.nbt);
     let turn = speed * 0.3;
+    let phase = rotation_phase(event.pos, node.axis, kind == Kind::LargeCogwheel);
     let draw = &mut *event.draw;
 
     match kind {
@@ -400,12 +621,7 @@ fn draw_entity(host: &dyn ClientHost, event: &mut BlockEntitySubmitEvent<'_>) {
             let Some(key) = host.block_state_id(event.block).map(|state| state.block()) else {
                 return;
             };
-            draw.spin(
-                axis_unit(node.axis),
-                CENTRE,
-                turn,
-                rotation_phase(event.pos, node.axis, kind == Kind::LargeCogwheel),
-            );
+            draw.spin(axis_unit(node.axis), CENTRE, turn, phase);
             let _ = draw.block(key, &[("axis", axis_name(node.axis))]);
         }
         Kind::Motor => {
@@ -416,21 +632,32 @@ fn draw_entity(host: &dyn ClientHost, event: &mut BlockEntitySubmitEvent<'_>) {
                 return;
             };
             let _ = draw.block(key, &[("facing", face_name(node.facing))]);
-            draw.spin(
-                axis_unit(node.axis),
-                CENTRE,
-                turn,
-                rotation_phase(event.pos, node.axis, false),
-            );
-            draw.push();
-            face_south(draw, node.facing);
-            if let Some(model) = *SHAFT_HALF
-                .read()
-                .unwrap_or_else(|poison| poison.into_inner())
-            {
-                let _ = draw.model(model, 0xFFFF_FFFF);
+            draw_half(draw, node.facing, turn, phase);
+        }
+        Kind::Gearbox => {
+            let Some(key) = host.block_state_id(event.block).map(|state| state.block()) else {
+                return;
+            };
+            let _ = draw.block(key, &[("axis", axis_name(node.axis))]);
+            for face in Direction::ALL {
+                if face_axis(face) == node.axis {
+                    continue;
+                }
+                draw_half(draw, face, turn * face_sign(node, face), phase);
             }
-            draw.pop();
+        }
+        Kind::Gearshift | Kind::Clutch => {
+            let input = input_of(&event.entity.nbt);
+            for face in axis_faces(node.axis) {
+                let modifier = match kind {
+                    Kind::Gearshift if node.powered => face_sign(node, face),
+                    Kind::Clutch if node.powered => {
+                        if input == Some(face) { 1.0 } else { 0.0 }
+                    }
+                    _ => 1.0,
+                };
+                draw_half(draw, face, turn * modifier, phase);
+            }
         }
     }
     draw.still();
@@ -459,7 +686,13 @@ impl BlockPart for KineticBlock {
                 };
                 ("facing", face_name(facing))
             }
-            _ => ("axis", axis_name(face_axis(context.face))),
+            // GearboxBlock.getStateForPlacement always starts on the Y axis; the
+            // Vertical Gearbox item corrects it right after placement.
+            Kind::Gearbox => ("axis", "y"),
+            _ => {
+                let axis = face_axis(looking(context.yaw, context.pitch));
+                ("axis", axis_name(axis))
+            }
         };
         level.state_with_property(event.state, key, value).map(Some)
     }
@@ -483,14 +716,45 @@ impl BlockEntityPart for KineticEntity {
     }
 
     fn block_entity_tick(&self, host: &mut dyn ServerHost, event: &mut BlockEntityTickEvent<'_>) {
-        let previous = speed_of(&event.entity.nbt);
-        let speed = solve_speed(&*host, event.pos);
-        if (speed - previous).abs() < 0.001 {
+        let pos = event.pos;
+        let previous_speed = speed_of(&event.entity.nbt);
+        let previous_input = input_of(&event.entity.nbt);
+        let Some(level) = host.level(host.dimension()) else {
+            *event.reply = BlockEntityTickReply::Unchanged;
+            return;
+        };
+        let Some(mut node) = node_at(&*host, level, pos) else {
+            *event.reply = BlockEntityTickReply::Unchanged;
+            return;
+        };
+
+        let mut changed = false;
+        if matches!(node.kind, Kind::Gearshift | Kind::Clutch) {
+            let powered = level.has_neighbor_signal(&*host, pos);
+            if powered != node.powered {
+                let _ = host.set_block_property(pos, "powered", bool_name(powered));
+                node.powered = powered;
+                changed = true;
+            }
+        }
+
+        let (speed, input) = solve_speed(&*host, pos, previous_input);
+        if (speed - previous_speed).abs() >= 0.001 {
+            set_speed(&mut event.entity.nbt, speed);
+            changed = true;
+        }
+        if node.kind == Kind::Clutch {
+            let input = if node.powered { input } else { None };
+            if input != previous_input {
+                set_input(&mut event.entity.nbt, input);
+                changed = true;
+            }
+        }
+        if !changed {
             *event.reply = BlockEntityTickReply::Unchanged;
             return;
         }
-        set_speed(&mut event.entity.nbt, speed);
-        host.block_entity_sync(event.pos);
+        host.block_entity_sync(pos);
     }
 
     fn block_entity_update_tag(
@@ -499,6 +763,9 @@ impl BlockEntityPart for KineticEntity {
     ) -> Option<Compound> {
         let mut tag = Compound::new();
         set_speed(&mut tag, speed_of(&event.entity.nbt));
+        if event.entity.id() == "create:clutch" {
+            set_input(&mut tag, input_of(&event.entity.nbt));
+        }
         Some(tag)
     }
 
@@ -507,11 +774,81 @@ impl BlockEntityPart for KineticEntity {
     }
 }
 
-const BLOCKS: [(&str, Kind); 4] = [
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+enum PlacementKind {
+    Axis,
+    Motor,
+    VerticalGearbox,
+}
+
+struct PlaceItem {
+    kind: PlacementKind,
+}
+
+#[mod_api::horizon_part]
+impl ItemPart for PlaceItem {
+    fn on_block_placed_by(
+        &self,
+        host: &mut dyn ServerHost,
+        event: &mut OnBlockPlacedByEvent<'_>,
+    ) {
+        let sneaking = event
+            .placer
+            .and_then(|player| player.entity().is_shift_key_down(&*host))
+            .unwrap_or(false);
+        let Some(level) = host.level(host.dimension()) else {
+            return;
+        };
+        let Some(node) = node_at(&*host, level, event.pos) else {
+            return;
+        };
+        match self.kind {
+            PlacementKind::Axis => {
+                let Some(preferred) = preferred_shaft(&*host, level, event.pos) else {
+                    return;
+                };
+                let axis = if sneaking {
+                    face_axis(block_face_direction(event.face))
+                } else {
+                    face_axis(preferred)
+                };
+                if node.axis != axis {
+                    let _ = host.set_block_property(event.pos, "axis", axis_name(axis));
+                }
+            }
+            PlacementKind::Motor => {
+                if sneaking {
+                    return;
+                }
+                let Some(preferred) = preferred_shaft(&*host, level, event.pos) else {
+                    return;
+                };
+                if node.facing != preferred {
+                    let _ = host.set_block_property(event.pos, "facing", face_name(preferred));
+                }
+            }
+            PlacementKind::VerticalGearbox => {
+                let yaw = event
+                    .placer
+                    .and_then(|player| player.entity().body_yaw(&*host))
+                    .unwrap_or(0.0);
+                let axis = vertical_gearbox_axis(&*host, level, event.pos, yaw);
+                if node.axis != axis {
+                    let _ = host.set_block_property(event.pos, "axis", axis_name(axis));
+                }
+            }
+        }
+    }
+}
+
+const BLOCKS: [(&str, Kind); 7] = [
     ("create:shaft", Kind::Shaft),
     ("create:cogwheel", Kind::Cogwheel),
     ("create:large_cogwheel", Kind::LargeCogwheel),
     ("create:creative_motor", Kind::Motor),
+    ("create:gearbox", Kind::Gearbox),
+    ("create:gearshift", Kind::Gearshift),
+    ("create:clutch", Kind::Clutch),
 ];
 
 pub fn register(r: &mut dyn Registrar) {
@@ -533,6 +870,25 @@ pub fn register(r: &mut dyn Registrar) {
         .build();
     r.block_entity_part(&motor, KineticEntity)
         .expect("native motor block entity");
+
+    for id in ["create:gearbox", "create:gearshift", "create:clutch"] {
+        let kind = r.block_entity_type(id).blocks(&[id]).build();
+        r.block_entity_part(&kind, KineticEntity)
+            .expect("native transmission block entity");
+    }
+
+    for (id, kind) in [
+        ("create:shaft", PlacementKind::Axis),
+        ("create:cogwheel", PlacementKind::Axis),
+        ("create:large_cogwheel", PlacementKind::Axis),
+        ("create:gearshift", PlacementKind::Axis),
+        ("create:clutch", PlacementKind::Axis),
+        ("create:creative_motor", PlacementKind::Motor),
+        ("create:vertical_gearbox", PlacementKind::VerticalGearbox),
+    ] {
+        let item = r.item_key(id);
+        r.item_part(item, PlaceItem { kind });
+    }
 }
 
 pub fn standalone_models(event: &mut StandaloneModelsEvent<'_>) {
