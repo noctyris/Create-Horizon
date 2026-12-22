@@ -1,5 +1,7 @@
 {
   "values": [
-    "create:andesite_casing"
+    "create:andesite_casing",
+    "create:cogwheel",
+    "create:large_cogwheel"
   ]
 }

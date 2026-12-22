@@ -1,5 +1,9 @@
 {
   "values": [
-    "create:andesite_casing"
+    "create:andesite_casing",
+    "create:shaft",
+    "create:cogwheel",
+    "create:large_cogwheel",
+    "create:creative_motor"
   ]
 }

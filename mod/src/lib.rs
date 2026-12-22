@@ -1,12 +1,14 @@
 //! Create for Horizon — clean rewrite.
 //!
-//! Milestone M1: one real Create block proves the content, asset and hook pipeline
-//! before the kinetics work starts.
+//! Milestone M1: one real Create block proves the content, asset and hook pipeline.
+//! Milestone M2: first kinetic blocks (shaft, cogwheels, creative motor).
 
 use mod_api::{
     BlockPart, Hooks, InteractionResult, Registrar, RegistrationContext, ServerHost, Text,
     UseWithoutItemEvent,
 };
+
+mod kinetic;
 
 const TEST_BLOCK: &str = "create:andesite_casing";
 
@@ -42,5 +44,22 @@ impl Hooks for Mod {
     fn register(&self, r: &mut dyn Registrar, _: &RegistrationContext) {
         let block = r.block_key(TEST_BLOCK);
         r.block_part(block, CasingTest);
+        kinetic::register(r);
+    }
+
+    fn standalone_models(
+        &self,
+        _: &RegistrationContext,
+        event: &mut mod_api::StandaloneModelsEvent<'_>,
+    ) {
+        kinetic::standalone_models(event);
+    }
+
+    fn model_baking_completed(
+        &self,
+        host: &mut dyn mod_api::ClientHost,
+        _: &mut mod_api::ModelBakingCompletedEvent,
+    ) {
+        kinetic::models_baked(host);
     }
 }

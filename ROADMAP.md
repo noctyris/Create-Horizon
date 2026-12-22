@@ -16,8 +16,9 @@ Chaque jalon se termine par un test en jeu sur l'instance `create-test`. Un él�
 - Premier bloc test placé, cassé et sauvegardé/rechargé en jeu.
 - Validé en jeu : `create:andesite_casing` (placement, interaction main vide, rendu et icône, nom français, minage au diamant avec butin et ramassage, minage sans bon outil sans butin, tags, sauvegarde/rechargement). Détails et écarts dans le README.
 
-## M2 — Cinétique, placement et réglages
+## M2 — Cinétique, placement et réglages (en cours)
 
+- Validé en jeu (tranche 1) : `create:shaft`, `create:cogwheel`, `create:large_cogwheel` et `create:creative_motor` — placement orienté, réseau cinétique minimal (moteur 16 RPM, transmission coaxiale, rapports petit/petit et petit/grand), rendu animé, butin et sauvegarde/rechargement. Détails et écarts dans le README.
 - Réseau cinétique : arbres, engrenages, vitesses, sens, stress et surcharge.
 - Blocs : arbre, engrenages, boîtes de vitesses, embrayages, inverseurs, variateur, moteur créatif, roues à eau, moulins, manivelle, jauges, arbres et engrenages blindés.
 - Placement automatique sur les raccords existants, aperçu fantôme, orientation.

@@ -15,15 +15,19 @@ Cette liste complète l'inventaire des blocs et objets. Un système n'est valid�
 - [ ] Rendu : modèles JSON, blockstates, modèles partiels, rendu cinétique (Flywheel), rendu des entités, particules, animations.
 - [ ] Interface : écrans de conteneurs, Value Settings, filtres, schémas, listes, boîtes à outils, presse-papiers, contrôleur lié, horaires, panneaux d'usine.
 - [ ] Infobulles de lunettes, Ponder, sons, commandes, configuration.
-- [ ] Placement : orientation, alignement automatique sur les raccords, aperçu fantôme, ponts de bloc, pose multiple.
+- [x] Orientation de base validée en jeu : axe d'arbre/engrenage par face cliquée, facing du moteur selon le regard et l'accroupissement.
+- [ ] Placement : alignement automatique sur les raccords, aperçu fantôme, ponts de bloc, pose multiple.
 
 ## 2. Cinétique
 
-- [ ] Solveur du réseau cinétique : arbres, engrenages, boîtes de vitesses, vitesses, sens, chaînes.
+- [ ] Solveur du réseau cinétique complet : stress, surcharge, caches, boîtes de vitesses, variateurs, chaînes.
+- [x] Réseau cinétique minimal validé en jeu : arbre, petit/grand engrenage, moteur créatif (vitesses, sens, rapports, casse, sauvegarde/rechargement).
 - [ ] Stress : sources, consommateurs, impact, surcharge, vitesses maximales.
-- [ ] Arbre, engrenages, grand engrenage, boîte de vitesses, boîte de vitesses verticale.
+- [x] Arbre, petit engrenage et grand engrenage.
+- [ ] Boîte de vitesses, boîte de vitesses verticale.
 - [ ] Arbres et engrenages blindés (andésite, laiton, bois), caissons et textures connectées.
-- [ ] Roue à eau, roue à aubes, manivelle, moteur créatif, roulement à vent et voiles.
+- [x] Moteur créatif.
+- [ ] Roue à eau, roue à aubes, manivelle, roulement à vent et voiles.
 - [ ] Embrayage, inverseur, inverseur à chaîne réglable, variateur de vitesse, variateur de rotation.
 - [ ] Compteur de vitesse, stressomètre, tachymètre.
 - [ ] Volant d'inertie, table tournante, arbre motorisé, arbre de transmission.

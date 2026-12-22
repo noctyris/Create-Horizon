@@ -33,8 +33,8 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:chain_conveyor` — Chain Conveyor
 - [ ] `block:create:chute` — Chute
 - [ ] `block:create:clutch` — Clutch
-- [ ] `block:create:cogwheel` — Cogwheel
-- [ ] `block:create:creative_motor` — Creative Motor
+- [x] `block:create:cogwheel` — Cogwheel
+- [x] `block:create:creative_motor` — Creative Motor
 - [ ] `block:create:crushing_wheel` — Crushing Wheel
 - [ ] `block:create:crushing_wheel_controller` — Crushing Wheel Controller
 - [ ] `block:create:cuckoo_clock` — Cuckoo Clock
@@ -44,7 +44,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:gearbox` — Gearbox
 - [ ] `block:create:gearshift` — Gearshift
 - [ ] `block:create:hand_crank` — Hand Crank
-- [ ] `block:create:large_cogwheel` — Large Cogwheel
+- [x] `block:create:large_cogwheel` — Large Cogwheel
 - [ ] `block:create:large_water_wheel` — Large Water Wheel
 - [ ] `block:create:lit_blaze_burner` — Lit Blaze Burner
 - [ ] `block:create:mechanical_mixer` — Mechanical Mixer
@@ -53,7 +53,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:millstone` — Millstone
 - [ ] `block:create:mysterious_cuckoo_clock` — Cuckoo Clock
 - [ ] `block:create:nozzle` — Nozzle
-- [ ] `block:create:shaft` — Shaft
+- [x] `block:create:shaft` — Shaft
 - [ ] `block:create:smart_chute` — Smart Chute
 - [ ] `block:create:speedometer` — Speedometer
 - [ ] `block:create:stressometer` — Stressometer
@@ -697,13 +697,13 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:chest_minecart_contraption` — Chest Minecart Contraption
 - [ ] `item:create:chute` — Chute
 - [ ] `item:create:clutch` — Clutch
-- [ ] `item:create:cogwheel` — Cogwheel
+- [x] `item:create:cogwheel` — Cogwheel
 - [ ] `item:create:copper_backtank` — Copper Backtank
 - [ ] `item:create:copper_backtank_placeable` — Copper Backtank Placeable
 - [ ] `item:create:copper_diving_boots` — Copper Diving Boots
 - [ ] `item:create:copper_diving_helmet` — Copper Diving Helmet
 - [ ] `item:create:crafting_blueprint` — Crafting Blueprint
-- [ ] `item:create:creative_motor` — Creative Motor
+- [x] `item:create:creative_motor` — Creative Motor
 - [ ] `item:create:crushing_wheel` — Crushing Wheel
 - [ ] `item:create:cuckoo_clock` — Cuckoo Clock
 - [ ] `item:create:depot` — Depot
@@ -715,7 +715,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:gearshift` — Gearshift
 - [ ] `item:create:goggles` — Engineer's Goggles
 - [ ] `item:create:hand_crank` — Hand Crank
-- [ ] `item:create:large_cogwheel` — Large Cogwheel
+- [x] `item:create:large_cogwheel` — Large Cogwheel
 - [ ] `item:create:large_water_wheel` — Large Water Wheel
 - [ ] `item:create:mechanical_mixer` — Mechanical Mixer
 - [ ] `item:create:mechanical_press` — Mechanical Press
@@ -731,7 +731,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:nozzle` — Nozzle
 - [ ] `item:create:red_sand_paper` — Red Sand Paper
 - [ ] `item:create:sand_paper` — Sand Paper
-- [ ] `item:create:shaft` — Shaft
+- [x] `item:create:shaft` — Shaft
 - [ ] `item:create:smart_chute` — Smart Chute
 - [ ] `item:create:speedometer` — Speedometer
 - [ ] `item:create:stressometer` — Stressometer
@@ -1450,7 +1450,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block_entity:create:mechanical_pump`
 - [ ] `block_entity:create:mechanical_roller`
 - [ ] `block_entity:create:millstone`
-- [ ] `block_entity:create:motor`
+- [x] `block_entity:create:motor`
 - [ ] `block_entity:create:nixie_tube`
 - [ ] `block_entity:create:nozzle`
 - [ ] `block_entity:create:package_frogport`
@@ -1474,7 +1474,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block_entity:create:schematic_table`
 - [ ] `block_entity:create:schematicannon`
 - [ ] `block_entity:create:sequenced_gearshift`
-- [ ] `block_entity:create:simple_kinetic`
+- [x] `block_entity:create:simple_kinetic`
 - [ ] `block_entity:create:sliding_door`
 - [ ] `block_entity:create:smart_chute`
 - [ ] `block_entity:create:smart_fluid_pipe`
