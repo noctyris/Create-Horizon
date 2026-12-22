@@ -8,12 +8,13 @@ Chaque jalon se termine par un test en jeu sur l'instance `create-test`. Un él�
 - Inventaire généré : [coverage/CHECKLIST.md](coverage/CHECKLIST.md).
 - Liste des systèmes : [docs/SYSTEMS.md](docs/SYSTEMS.md).
 
-## M1 — Socle Horizon
+## M1 — Socle Horizon (fait)
 
 - Nouveau module Rust vide qui compile et se charge dans Horizon avec le build natif épinglé.
 - Registre de contenu : blocs, objets, block entities, blocs de base.
 - Pipeline d'assets locaux depuis le JAR (textures, modèles, langues), sans livrer les assets de Create.
 - Premier bloc test placé, cassé et sauvegardé/rechargé en jeu.
+- Validé en jeu : `create:andesite_casing` (placement, interaction main vide, rendu et icône, nom français, minage au diamant avec butin et ramassage, minage sans bon outil sans butin, tags, sauvegarde/rechargement). Détails et écarts dans le README.
 
 ## M2 — Cinétique, placement et réglages
 

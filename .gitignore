@@ -1,4 +1,5 @@
 target/
+mod/assets/create/items/
 __pycache__/
 *.pyc
 *.hmod

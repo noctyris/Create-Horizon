@@ -4,7 +4,7 @@ Cette liste complète l'inventaire des blocs et objets. Un système n'est valid�
 
 ## 1. Socle
 
-- [ ] Manifeste du mod, build natif épinglé et chargement dans Horizon.
+- [x] Manifeste du mod, build natif épinglé et chargement dans Horizon.
 - [ ] Registre de contenu : blocs, objets, block entities, entités, menus, fluides, recettes.
 - [ ] Sauvegarde et rechargement des block entities, des inventaires et des données du monde.
 - [ ] Synchronisation client/serveur des états, vitesses, valeurs et inventaires.

@@ -1,0 +1,25 @@
+id = "create_rewrite"
+name = "Create for Horizon — Rewrite"
+version = "0.1.0"
+description = "Clean Rust rewrite of Create 6.0.10 for Horizon."
+authors = ["Noctyris"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+namespaces = ["create"]
+
+# Create's art (models, textures, blockstates, sounds, language) belongs to the Creators of
+# Create and is All Rights Reserved. It stays in the player's own copy of the official JAR;
+# this package carries none of it. Only the assets/create prefixes are layered, and the
+# small item definitions under assets/create/items are derived locally by tools/derive_assets.py.
+[[jar]]
+id = "create"
+version = "6.0.10"
+sha512 = "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b"
+take = ["assets/create"]
+
+[native]
+game = "26.3"
+horizon = "11cd4438f756aa5ed1fb90802dfde0cf7a9e38be"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"

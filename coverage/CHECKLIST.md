@@ -176,7 +176,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `block:create:yellow_valve_handle` — Yellow Valve Handle
 
 ### Contraptions (72)
-- [ ] `block:create:andesite_casing` — Andesite Casing
+- [x] `block:create:andesite_casing` — Andesite Casing
 - [ ] `block:create:black_sail` — Black Sail
 - [ ] `block:create:black_seat` — Black Seat
 - [ ] `block:create:blue_sail` — Blue Sail
@@ -894,7 +894,7 @@ Générée par `tools/inventory.py`. Ne cocher un élément qu'après un test en
 - [ ] `item:create:yellow_valve_handle` — Yellow Valve Handle
 
 ### Contraptions (53)
-- [ ] `item:create:andesite_casing` — Andesite Casing
+- [x] `item:create:andesite_casing` — Andesite Casing
 - [ ] `item:create:black_seat` — Black Seat
 - [ ] `item:create:blue_seat` — Blue Seat
 - [ ] `item:create:brass_casing` — Brass Casing
